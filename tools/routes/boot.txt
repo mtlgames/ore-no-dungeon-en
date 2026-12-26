@@ -1,0 +1,4 @@
+# Cold boot, start pressed after the logos. The smoke run fails on a flat (black) last frame.
+900 -
+6 start
+300 -

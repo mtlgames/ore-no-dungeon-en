@@ -1,2 +1,2 @@
 # SHA-1 of the supported dump, in sha1sum format (`sha1sum -c rom.sha1` works too). One line per file for discs.
-<sha1>  rom/<file>
+548edf172e886f6e91c472fe215c25cd3911d394  rom/Ore no Dungeon.iso
