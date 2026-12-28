@@ -436,7 +436,7 @@ CASES = {
     'floors': floors,
     **{f'movie_{m}': (lambda t, m=m: movie(t, m)) for m in ('8e', '8f', '90', '91', '92', '93')},
     'title': walk('title', 'S.du'),
-    'name_entry': walk('name_entry', 'Lorooooo.Roo..'),
+    'name_entry': walk('name_entry', 'orrrrrorodo.LooRoo..'),
     'town': walk('town', 'rrrrdddlllluuu'),
     'shop': walk('shop', 'oooo dduu ooo ooo xx', True),
     'sell': walk('shop', 'oooo r oooo oo xx dooo', True),

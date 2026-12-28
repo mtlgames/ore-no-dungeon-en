@@ -6,6 +6,11 @@ import extract
 import latin
 
 PLAQUE = 0xDDC5C  # pointer to the first line of the town's Item Storage plaque
+GRID = 0xDDB70  # name entry: 40 pointers to rows of five letters. Page 1 left, page 1 right, page 2 left, page 2 right
+LOWER = "ａｂｃｄｅｆｇｈｉｊｋｌｍｎｏｐｑｒｓｔｕｖｗｘｙｚ"
+NEW = LOWER.replace("ｓ", "").replace("ｖ", "")  # the game's font already loads these two
+SPARE = 872  # first of 24 atlas glyphs, all kanji that no text on the English disc uses
+SJIS, UNICODE = (at + 2 * SPARE for at in (0x8F270, 0xB6F40))  # the same glyphs in the atlas's two character lists
 
 
 def raw(row, text):
@@ -24,6 +29,19 @@ def title(sfo, text):
         if extract.word(sfo, header + 12) + extract.word(sfo, 12) == pos:
             engine.put(sfo, header + 4, len(text) + 1)
     return sfo
+
+
+def keyboard(boot, extra):
+    """Name entry: A-Z, a-z, digits and small kana on page 1, the other kana on page 2. Names stay two-byte codes."""
+    for at, codec in ((SJIS, "cp932"), (UNICODE, "utf-16le")):
+        boot[at:at + 2 * len(NEW)] = NEW.encode(codec)
+    old = struct.unpack_from("<40I", boot, GRID)
+    added = []
+    for i in range(0, 35, 5):
+        added.append(engine.BASE + len(extra))
+        extra.extend(LOWER[i:i + 5].ljust(5, "\u3000").encode("cp932") + b"\0\0")
+    grid = old[12:20] + old[10:12] + (*added, added[-1]) + old[30:32] + old[:10] + old[20:30]
+    struct.pack_into("<40I", boot, GRID, *grid)
 
 
 def link(files, texts):
@@ -59,4 +77,5 @@ def link(files, texts):
         if (key, text) == ("0B0D64", "Items"):   # the town's plaque shares the pause menu's word: "Item / Storage"
             boot[pos + 6:pos + 11] = latin.encode_script("Item") + b"\0"
             engine.put(boot, PLAQUE, target + 6)
+    keyboard(boot, extra)
     return engine.extend(boot, extra), index

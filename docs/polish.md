@@ -10,13 +10,12 @@ Minor review findings, ticked when fixed or waived with a reason. `tools/check.p
 - [x] j4b, j6, e14b, 0ADDEC, 0AE0F8, 0B04FC - wording from the second story pass: fixed
 - [x] o23, j10, e8, e15, 0ADFC0, 0AE130, 0B230C - waived: taste only, meaning and voice pass; "No." before a number is kept
 - [x] 0CC78C, 0D0654 "Lord types" - waived: the Japanese says only ロード族
-- [x] 08E828, 08E830 kana page labels - waived: 7-byte slots of the kana grid kept below
+- [x] 08E828, 08E830 page labels - now "Kana" and "ABC", the page that L opens
 - [x] trial movie (93) captions over 20 characters a second - shortened to 18.2 or less; look at them in phase 8
 - [x] 08F010 CLIMAX in full-width Latin - waived: the name entry edits names two bytes at a time
-- [x] the name entry grid keeps its kana - waived: both pages already offer A-Z and digits, the game's glyph atlas has no
-  full-width lowercase, and saves store the two-byte codes
+- [x] the name entry grid had no lowercase - fixed: letters and digits on page 1, kana on page 2 (docs/re/text.md, Name
+  entry); saves still store the two-byte codes
 - [x] 0E1BA0 — Fixed the tablet clue. “Cut down that sucker for blood sports” hints at the Bloodsucker and retains the sports joke.
 - [x] 0AF4A8, 0AF5B4 — Fixed the Luxury Perfume name and clarified how the trap roulette wheel works.
 - [x] 0AFED4, 0AFF58, 0B02D0 — Standardized Monster M, Trap M and Element M in the lessons.
-- [x] 08E828, 08E830 — Waived for the seven-byte keyboard slots as above.
 - [x] 0B0F2C, 0B0F70 — Waived. EXP and BGM preserve the actual Latin labels from the original and match the compact status and options layouts. The options help spells out what BGM does.

@@ -13,7 +13,15 @@
 - The game's own PGF font in `data.pck` at 0x1b0d800, drawn through libfont (`sceLibFont`).
 - Glyphs are pre-rendered at load (vaddr 0x2d500) into an atlas from the SJIS character list at vaddr 0x8f1f0
   (pointer at 0xb75e8, 913 characters), with a SJIS-code -> glyph-index table (pointer at 0xb7614).
-- The [marker build](marker.md) appends an original 6px English font and preserves the Japanese input grid.
+- The [marker build](marker.md) appends an original 6px English font.
+
+## Name entry (vaddr 0x9c00-0xb660, from the disassembly)
+- The grid is 40 row pointers at file 0xDDB70, five two-byte letters each: page 1 left, page 1 right, page 2 left,
+  page 2 right, ten rows per block. L flips the page (scene +0x2c). Circle copies the letter under the cursor (+0x34)
+  into the name (+0x3c, six letters); ゛ and ゜ change the letter before the cursor instead. A blank cell types a space.
+- `insert.keyboard` puts A-Z, a-z, digits and small kana on page 1 and the other kana on page 2. The atlas had only ｓ
+  and ｖ in lowercase; the other 24 take the slots of kanji 872-895, which no text on the English disc uses.
+  `tests/test_build.py` checks both. A name with lowercase has no glyphs on the Japanese disc.
 
 ## Extracted script (verified against the original ISO by tests/test_extract.py)
 
@@ -45,7 +53,7 @@ The one exception is `SFO_000158`, the UTF-8 TITLE in PSP_GAME/PARAM.SFO (128 by
 `max` is the in-place byte budget excluding NUL, including verified zero padding. `box` is provisional until
 the marker tour. Keep every ID even when strings repeat. For batch translation use `status=todo` (2,466 entries).
 Use `tools/windows.py` for the measured layouts. The 98 `unused` entries are documented in [marker.md](marker.md).
-Handle `layout` (32 rows of five selectable glyphs) with the name input code. Keep `control` (3 strings of parser
+`insert.keyboard` rearranges `layout` (32 rows of five selectable glyphs). Keep `control` (3 strings of parser
 commands) and `data` (29 placeholders, comparison strings, kana conversions, save identifier and logs) intact.
 The save/load routines all pass 吉ダン to 0x4cd34, so treat it as an identifier pending in-game verification.
 

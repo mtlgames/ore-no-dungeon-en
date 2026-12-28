@@ -48,7 +48,8 @@ Standing non-bugs, `ok`:
   the original;
 - centring that is off by up to 3 px (6 px on a sheet): text sits on the engine's 6 px grid;
 - a hairline beside a letter in the savedata warnings (`warnings*`): the emulator's own system font;
-- the name-entry keyboard: its kana pages are the original's; letters and digits are on the page as well.
+- the name-entry keyboard: kana on page 2 and small kana at the foot of page 1 are intentional, and so is the grid
+  differing from the Japanese disc's.
 
 ## Verdicts
 One line per sheet: `id<TAB>ok|issue<TAB>what and where` (for an issue: which row, which text, what is wrong).

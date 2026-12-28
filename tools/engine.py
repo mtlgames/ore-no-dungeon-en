@@ -156,6 +156,8 @@ def patch(boot):
     branch(0x2D23C, 0x2D430)
     emit(0x2D240, "addiu $s1, $s1, -1")
     emit(0x2D414, "ori $a3, $zero, 12")
+    # Glyphs were drawn only as tall as a capital. 4 more rows show the tails of lowercase letters in names.
+    emit(0x2D44C, "addiu $t0, $t0, 4")
     branch(0x2D49C, 0x2D878)
     emit(0x2D878, """
         lw $a0, 4($sp)

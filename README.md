@@ -18,7 +18,7 @@ helps most.
 | Menus, items, monsters, system messages | English |
 | Movies | English captions in place of the Japanese ones |
 | Graphics with text | English, except the title logo, which stays Japanese |
-| Name entry | Letters and digits, beside the original kana pages |
+| Name entry | Capital and lowercase letters and digits first; the kana are on the second page |
 | Audio | Original audio throughout. No separate song lyrics or staff roll were found in the survey. |
 
 Names you enter use wide letters. Ad hoc play with a second PSP is untested.

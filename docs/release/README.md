@@ -34,7 +34,7 @@ If the patcher reports a wrong checksum, your ISO is a different dump (or a CSO:
 | Menus, items, monsters, system messages | English |
 | Movies | English captions in place of the Japanese ones |
 | Text drawn as graphics | English, except the title logo, which stays Japanese |
-| Name entry | Letters, digits and the original kana pages |
+| Name entry | Capital and lowercase letters and digits first; L switches to the kana |
 | Audio | Original audio throughout. No separate song lyrics or staff roll were found in the survey. |
 
 ## Known issues

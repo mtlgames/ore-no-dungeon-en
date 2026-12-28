@@ -2,7 +2,12 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 9. Complete. Release 1.0 built and verified locally on 2026-12-28. Unpublished.
+- **Phase:** 9. Release 1.0 built and verified locally on 2026-12-28. Unpublished.
+- **After 1.0 (not packaged):** name entry has lowercase letters: page 1 letters and digits, page 2 kana; glyphs draw 4
+  rows taller for the tails (`insert.keyboard`, `engine.py` 0x2D44C, [text.md](re/text.md)). `check.py` passes. Tour cases
+  name_entry, pause and save_load reran and were looked at; a lowercase name saves, loads and shows in dialogue.
+  `build/ore-no-dungeon_en.iso` is this build, so the package, hashes, tour, verdicts and marker disc below are 1.0's.
+  Next: full tour with sheets and verdicts, marker build and tour, then `tools/release.py`.
 - **Package:** `release/Ore_no_Dungeon_EN_v1.0.zip` (12,997,811 bytes) contains the xdelta patch and README.
   The release command passed, including the PPSSPP smoke test, clean reapplication and patch audit.
   Reapplying the ZIP's own patch also reproduced the English ISO byte for byte. Publishing is the user's call.

@@ -1,4 +1,5 @@
 """The English files, built in memory from the current sources: nothing outside the declared ranges, every string reachable."""
+import json
 import sys
 from pathlib import Path
 
@@ -57,6 +58,7 @@ def test_elf_ranges(built):
         blank = bytearray(fill * len(old))
         engine.patch(blank)
         ranges += [(i, i + 1) for i, b in enumerate(blank) if b != fill[0]]
+    ranges += [(insert.GRID, insert.GRID + 160), (insert.SJIS, insert.SJIS + 48), (insert.UNICODE, insert.UNICODE + 48)]
     for row, _ in build.script():
         if row["codec"] == "utf8":
             continue
@@ -69,6 +71,25 @@ def test_elf_ranges(built):
     sections = extract.word(old, 32)
     offsets = {sections + 40 * i + 16 + j for i in range(62) for j in range(4)}
     assert all(a == b or i + CUT in offsets for i, (a, b) in enumerate(zip(old[CUT:], tail)))
+
+
+def test_name_grid(built):
+    original, _, elf = built
+    old = original[extract.BOOT]
+
+    def rows(boot):
+        return [boot[at:at + 10].decode("cp932") for at in
+                (extract.word(boot, insert.GRID + 4 * i) + engine.BIAS for i in range(40))]
+    was, now = rows(old), rows(elf)
+    assert "".join(now[10:16]).strip("\u3000") == insert.LOWER and now[0] == "ＡＢＣＤＥ"
+    assert set("".join(now)) == set("".join(was)) | set(insert.LOWER)  # every kana can still be typed
+    glyphs = elf[0x8F270:0x8F270 + 1826].decode("cp932")
+    assert glyphs == elf[0xB6F40:0xB6F40 + 1826].decode("utf-16le")
+    assert set("".join(now)) <= set(glyphs) and len(set(glyphs)) == 913
+    kept = "".join(r["jp"] for f in extract.SCRIPT.glob("*.json") for r in json.loads(f.read_text(encoding="utf-8"))
+                   if r["status"] != "done")
+    lost = set(old[insert.SJIS:insert.SJIS + 48].decode("cp932"))
+    assert len(lost) == 24 and not lost & set(kept)
 
 
 def test_every_string_is_reachable(built):

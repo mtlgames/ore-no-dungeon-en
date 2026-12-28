@@ -51,9 +51,9 @@ The tutorial includes a nine-line stress page. `warning` forces the low-space pa
 
 - English literals go through `latin.encode`. Reserve bytes 0x10–0x1e for literal spellings of command
   characters, including f. Keep the original unescaped control bytes. `marker.encode` takes braced
-  controls. Use ordinary ASCII and actual LF for firmware strings. The original 913 PGF glyphs remain
-  available to the keyboard, which already offers A–Z and digits on both pages. Preserve its five-glyph
-  arrays, kana comparisons, names and save compatibility. Translate the labels around the grid.
+  controls. Use ordinary ASCII and actual LF for firmware strings. The 913 PGF glyphs stay
+  for the keyboard and names, except 24 unused kanji that became lowercase letters ([text.md](text.md), Name
+  entry). Preserve the five-glyph rows, kana comparisons and two-byte names, so saves stay compatible.
 - The variable table built by 0x5b8b8 contains p, y, i, m, s, d, f, a and g. 0x2d0cc and 0x2d25c
   recursively measure and draw substitutions. The new fallback indexes the extra 128 atlas slots by
   single byte. Advance is 6px for English and 12px plus original spacing for two-byte characters.
