@@ -1,0 +1,36 @@
+# Strings the tour's text log misses (tools/tour.py check). Shots are work/qa/cover/en/CASE/NAME.png.
+0B0D9C	digit table of the number writer (0x6210), copied by strcpy; digits are on every screen (own_dungeon/00)
+0B0DA0	digit, as 0B0D9C
+0B0DA4	digit, as 0B0D9C
+0B0DA8	digit, as 0B0D9C
+0B0DAC	digit, as 0B0D9C
+0B0DB0	digit, as 0B0D9C
+0B0DB4	digit, as 0B0D9C
+0B0DB8	digit, as 0B0D9C
+0B0DBC	digit, as 0B0D9C
+0B0DC0	digit, as 0B0D9C
+0B0DC4	minus sign of the number writer, as 0B0D9C
+0B0DC8	dungeon name part that 0x14F58 puts in messages 29-3F; those messages are shown with a longer word (popups)
+0B0DD8	dungeon name part, as 0B0DC8
+0B0DE0	dungeon name part, as 0B0DC8
+0B0DE8	dungeon name part, as 0B0DC8
+0B0DF4	dungeon name part, as 0B0DC8
+0B0F90	no code reads its table entry (0xDE96C)
+0B11D0	no code reads its table entry (0xDEA10)
+0B11D4	inserted in 0B121C; on screen in plates/12l
+0B11E0	inserted in 0B121C; on screen in plates/08o
+0B11E8	inserted in 0B121C like the other five; the shortest but one of them
+0B11F4	inserted in 0B121C; on screen in plates/11l
+0B11FC	inserted in 0B121C; on screen in plates/13l
+0B1204	inserted in 0B121C; on screen in plates/10l
+0B121C	format string; on screen in plates/08o to 25u
+0BC714	quest 0's goal; "None" is on screen in pause/17o
+08E75C	savedata detail text, drawn only by the PSP's own menu (XMB)
+08E77C	savedata subtitle, drawn by the PSP's dialog; on screen in save_load/05o
+08E73C	savedata game title, drawn only by the PSP's own menu (XMB)
+08FE60	a blank
+090134	on screen in sold_out/05o
+090140	on screen in sold_out/05o
+090150	price suffix; on screen in sold_out/05o
+0AF900	on screen in lessons/lesson_3_3
+0B0E84	tab of the pane for items on the floor; no route to it found. Same drawing as BAG (own_dungeon), shorter than STORAGE

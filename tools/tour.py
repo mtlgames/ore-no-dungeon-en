@@ -2,6 +2,7 @@
 
     python -X utf8 tools/tour.py run [CASE..] [--lang en|jp] [--jobs 2] [--force]   skips cases already run on this disc
     python -X utf8 tools/tour.py sheets          work/qa/tour: English | Japanese contact sheets for the visual QA
+    python -X utf8 tools/tour.py check           phase 8's gate: tour, text coverage and verdicts, all on this disc
     python -X utf8 tools/tour.py work LANG CASE..          one emulator's share (used by run)
 
 Shots go to work/qa/cover/LANG/CASE/NAME.png, the addresses of the strings the game read to log.txt beside them
@@ -26,6 +27,7 @@ from PIL import Image, ImageChops, ImageDraw, ImageStat
 sys.path[:0] = ['tools', 'tools/debug']
 import build
 import extract
+import pmf
 import sequences
 import show
 import warp
@@ -46,7 +48,7 @@ SCENE = {'talk': 'elder_house', 'items': 'elder_house', 'alone': 'elder_house', 
          'quests': 'elder_house', 'lessons': 'elder_house', 'popups': 'shop', 'tablets': 'dungeon', 'tags': 'dungeon',
          'loading': 'dungeon', 'pause': 'dungeon', 'town': 'town', 'shop': 'town', 'sell': 'town',
          'elder': 'town', 'storage': 'town', 'own_dungeon': 'town', 'dungeons': 'town', 'save_load': 'town',
-         'warnings': 'town', 'sold_out': 'town'}
+         'warnings': 'town', 'sold_out': 'town', 'plates': 'town', 'floors': 'town'}
 
 
 def scene_of(case):
@@ -106,7 +108,7 @@ class Tour(show.Show):
 
     def fill(self):
         """The most a save can hold: a full name, 999,999,999 gold, level 99, the longest item names everywhere."""
-        self.write(PLAYER, ('Ｗ' * 5).encode('cp932') + b'\0')
+        self.write(PLAYER, ('Ｗ' * 6).encode('cp932') + b'\0')
         for offset, value in ((0x10, 99), (0x14, 8700), (0x28, 500), (0x2C, 500), (0x5C, 999999999)):
             self.write32(PLAYER + offset, value)
         names = sorted((r for r in self.rows.values() if r['box'] == 'item_name' and r['en']),
@@ -220,6 +222,8 @@ def popups(t, part):
 def tablets(t):
     """Riddles in the dungeon's tablet popup, monster names in its bar."""
     t.go('dungeon')
+    for hp in (0x28, 0x2C):     # the monster in the room keeps hitting
+        t.write32(PLAYER + hp, 500)
     t.step('600 -')
     windows = t.dungeon_windows()
     for n in range(60):
@@ -298,11 +302,10 @@ def lessons(t):
     t.step('30 -')
     t.shot('subjects')
     for subject, count in enumerate(counts):
-        elder(t, 3)
-        t.call(0x2AE34, cur, frames=20)
-        t.write32(cur + 0x34, subject)      # the cursor
-        t.step('2 circle')
-        t.text(6)
+        elder(t, 3, 1)
+        t.write32(cur + 0x34, subject)      # the cursor, which the list of that subject starts from
+        t.call(0x2B1F0, cur, frames=0)
+        t.text(2)
         t.step('30 -')
         t.shot(f'subject_{subject}')
         elder(t, 3, 2, 1)
@@ -318,14 +321,14 @@ def tags(t):
     """The status page: every tag, then one by one; at level 1 and 99."""
     obj = t.dungeon_windows()[0] - 0x7C268
     for n, mask in enumerate([0xFFF, 0, *(1 << bit for bit in range(12))]):
-        if n == 1:
+        t.load()
+        if n:
             t.fill()
         t.write32(obj + 0x732DC, 0x50000 | mask & 0x1F)     # five flags, then seven timers
         for k in range(7):
             t.write32(obj + 0x732C0 + 4 * k, 0x02580258 if mask >> 5 + k & 1 else 0)
-        t.step('6 triangle;60 -;' + ('' if n else '6 down;24 -;') + OK)
+        t.step(f'6 triangle;60 -;6 down;24 -;{OK}')
         t.shot(f'{n:02d}')
-        t.step(f'{BACK};{BACK}')
 
 
 def loading(t):
@@ -358,6 +361,28 @@ def sold_out(t):
     """The shop once every storage upgrade is bought."""
     t.write(PLAYER + 0x2DD, b'\5')
     walk('shop', 'oooooo dddd')(t)
+
+
+def plates(t):
+    """Build My Dungeon: put a Plate down, fill its spots with Materials, take it back."""
+    for item in (364, 104, 110, 81, 101, 170, 184, 185, 358):   # two Plates; monsters, traps, element, influence, rule
+        t.call(0x5064, item, 0)
+    walk('own_dungeon', 'ooooo oo o. l l l l l u u r r d d d l l u u o oo xx x')(t)
+
+
+def floors(t):
+    """The Plate list with every floor range in its first row."""
+    ranges = BASE + 0xDE9A0
+    t.go('own_dungeon')
+    t.step(f'300 -;{OK};60 -')
+    for n in range(20):
+        t.write32(ranges, t.read32(ranges + 4 * n))
+        t.run.press({'circle'})
+        t.step('6 circle')
+        t.text(4)
+        t.step('40 -')
+        t.shot(f'{n:02d}')
+        t.step(f'{BACK};30 -')
 
 
 def movie(t, number):
@@ -406,17 +431,18 @@ CASES = {
     **{f'items{i}': (lambda t, i=i: items(t, i)) for i in range(ITEMS)},
     'popups0': lambda t: popups(t, 0), 'popups1': lambda t: popups(t, 1),
     'alone': alone, 'tablets': tablets, 'monsters': monsters, 'quests': quests, 'lessons': lessons, 'dungeons': dungeons,
-    'tags': tags, 'loading': loading, 'warnings': warnings, 'sold_out': sold_out,
+    'tags': tags, 'loading': loading, 'warnings': warnings, 'sold_out': sold_out, 'plates': plates,
+    'floors': floors,
     **{f'movie_{m}': (lambda t, m=m: movie(t, m)) for m in ('8e', '8f', '90', '91', '92', '93')},
     'title': walk('title', 'S.du'),
     'name_entry': walk('name_entry', 'Lorooooo.Roo..'),
     'town': walk('town', 'rrrrdddlllluuu'),
     'shop': walk('shop', 'oooo dduu ooo ooo xx', True),
     'sell': walk('shop', 'oooo r oooo oo xx dooo', True),
-    'elder': walk('elder_house', 'oooooooooooo ooxxx rooo xx dooo'),
+    'elder': walk('elder_house', 'o.' * 11 + 'o.o.x.x.r.o.o.o.x.x.d.o.o.'),
     'storage': walk('storage', 'dddd ooo r ddooo r ddooo xx', True),
     'own_dungeon': walk('own_dungeon', 'oo x do r dr dr dr xx dd o d d d uuu oo xx', True),
-    'save_load': walk('save_load', '.o..o..xd.o..', True),
+    'save_load': walk('save_load', '.o..o..o...x...r.o..o...x....', True),
     'pause': walk('dungeon', 'to rr ddo x x do x do x do dddd o x', True),
 }
 
@@ -437,7 +463,7 @@ def work(lang, names):
                 f.seek(before)
                 if b'SIGSEGV' in f.read(100000):
                     raise RuntimeError(f'the game faulted, see {log}')
-            (t.dir / 'done.txt').write_text(key(lang))
+            (t.dir / 'done.txt').write_text(key(lang, name))
             print(f'{lang} {name} ok {time.time() - start:.0f} s', flush=True)
         except Exception as e:
             print(f'{lang} {name} FAILED {e!r}', flush=True)
@@ -451,10 +477,24 @@ def work(lang, names):
 
 
 @functools.cache
-def key(lang):
-    """The disc a run was made on. After editing a case, run it with --force."""
-    with DISCS[lang].open('rb') as f:
-        return hashlib.file_digest(f, 'sha1').hexdigest()
+def parts(lang):
+    """The program (plain: every signing differs), the textures and each movie of a disc."""
+    if lang == 'jp':
+        return {}
+    files = build.unpack(DISCS[lang])
+    pck, movies = bytearray(files[build.PCK]), {}
+    for offset, name in pmf.MOVIES.items():
+        movies[f'movie_{name}'] = pmf.movie(files[build.PCK], offset)
+        pck[offset:offset + len(movies[f'movie_{name}'])] = b''.ljust(len(movies[f'movie_{name}']), b'\0')
+    return {'': build.PLAIN.read_bytes() + pck, **movies}
+
+
+@functools.cache
+def key(lang, case=''):
+    """What a case showed: its movie, else the program and textures. After editing a case, run it with --force."""
+    if lang == 'jp':
+        return Path('rom.sha1').read_text().splitlines()[-1].split()[0]
+    return hashlib.sha1(parts(lang).get(case) or parts(lang)['']).hexdigest()
 
 
 def run(names, langs, jobs, force):
@@ -464,7 +504,7 @@ def run(names, langs, jobs, force):
         for old in (COVER / lang).glob('run_*'):
             shutil.rmtree(old, ignore_errors=True)
         done = {n: COVER / lang / n / 'done.txt' for n in names}
-        todo[lang] = [n for n in names if force or not done[n].exists() or done[n].read_text() != key(lang)]
+        todo[lang] = [n for n in names if force or not done[n].exists() or done[n].read_text() != key(lang, n)]
     if 'en' in langs:
         shutil.copyfile(build.STRINGS, COVER / 'en/strings.tsv')
     with ThreadPoolExecutor(jobs) as pool:
@@ -529,9 +569,20 @@ def sheets():
         sys.exit(f'no shots, run the tour: {missing}')
 
 
+def check():
+    """Phase 8's gate: every case ran on this disc, every string was shown or waived, every sheet has an ok verdict."""
+    stale = [n for n in CASES if not (p := COVER / 'en' / n / 'done.txt').exists() or p.read_text() != key('en', n)]
+    if stale:
+        sys.exit(f'not run on this disc: {stale}')
+    for args in (['textcover.py', str(COVER / 'en'), str(build.STRINGS), '--waive', 'docs/text_unshown.tsv'],
+                 ['qa_gate.py', 'check', 'work/qa/manifest.tsv', 'work/qa/verdicts']):
+        if subprocess.run([sys.executable, '-X', 'utf8', 'tools/skill.py', *args]).returncode:
+            sys.exit(1)
+
+
 if __name__ == '__main__':
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument('cmd', choices=['run', 'work', 'sheets'])
+    ap.add_argument('cmd', choices=['run', 'work', 'sheets', 'check'])
     ap.add_argument('names', nargs='*')
     ap.add_argument('--lang')
     ap.add_argument('--jobs', type=int, default=2, help='emulators per disc')
@@ -542,4 +593,4 @@ if __name__ == '__main__':
     elif a.cmd == 'run':
         run(a.names or list(CASES), [a.lang] if a.lang else ['en', 'jp'], a.jobs, a.force)
     else:
-        sheets()
+        {'sheets': sheets, 'check': check}[a.cmd]()

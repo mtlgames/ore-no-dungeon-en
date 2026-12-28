@@ -603,7 +603,7 @@
   "box": "menu",
   "status": "done",
   "notes": "",
-  "en": "        - Options -"
+  "en": "       - Options -"
  },
  {
   "id": "0B0F68",
@@ -1227,7 +1227,7 @@
   "box": "menu",
   "status": "done",
   "notes": "",
-  "en": "Monsters"
+  "en": "Monster"
  },
  {
   "id": "0B11E0",
@@ -1240,7 +1240,7 @@
   "box": "menu",
   "status": "done",
   "notes": "",
-  "en": "Rules"
+  "en": "Rule"
  },
  {
   "id": "0B11E8",
@@ -1253,7 +1253,7 @@
   "box": "menu",
   "status": "done",
   "notes": "",
-  "en": "Traps"
+  "en": "Trap"
  },
  {
   "id": "0B11F4",

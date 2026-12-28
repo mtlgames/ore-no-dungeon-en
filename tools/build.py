@@ -17,6 +17,8 @@ ROOT = Path(__file__).resolve().parents[1]
 ISO = ROOT / "rom/Ore no Dungeon.iso"
 OUTPUT = ROOT / "build/ore-no-dungeon_en.iso"
 STRINGS = ROOT / "build/strings.tsv"  # id, address the game reads it from (tools/tour.py, textcover.py)
+SLOTS = ROOT / "build/slots.txt"  # the same as offsets in PLAIN, for jp_left.py
+PLAIN = ROOT / "build/boot_en.elf"  # the program before signing (tools/tour.py, tools/release.py)
 PCK = "/PSP_GAME/USRDIR/data.pck"
 MOVIES = ROOT / "work/movies/en"
 
@@ -77,6 +79,7 @@ def english(files):
     elf, index = insert.link(files, script())
     STRINGS.parent.mkdir(exist_ok=True)
     STRINGS.write_text("".join(f"{key}\t{at:X}\n" for key, at in index.items()), encoding="utf-8", newline="\n")
+    SLOTS.write_text("".join(f"{at:X} {at + engine.BIAS:X}\n" for at in index.values()), encoding="utf-8", newline="\n")
     files[PCK] = archive(files[PCK])
     return elf
 
@@ -88,6 +91,7 @@ def build(output=OUTPUT):
     files[engine.EBOOT] = engine.signed(elf)
     write(output, files)
     verify(output, files, elf)
+    PLAIN.write_bytes(elf)
 
 
 def verify(iso, files, elf):

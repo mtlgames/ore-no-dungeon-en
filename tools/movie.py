@@ -74,7 +74,9 @@ def draw(name, yuv, sizes):
     sizes: the original bytes per frame."""
     changed = set()
     todo = cues(name)
-    finished = {c["full"]: yuv[c["full"], :H].copy() for c in todo}  # the complete Japanese lines
+    # the complete Japanese lines: a closing dash is still being drawn up to 10 frames after "full"
+    finished = {c["full"]: yuv[c["full"]:c["full"] + 1 if c["key"] in PLATE else min(c["full"] + 20, c["end"]), :H].max(0)
+                for c in todo}
     noise = np.random.default_rng(1).random((H // 2, W // 2)).repeat(2, 0).repeat(2, 1)
     for i, cue in enumerate(todo):
         size = SIZES.get(cue["key"], 16)
@@ -170,7 +172,8 @@ def encode(yuv, limits, label):
     """One GOP: its frames as access units no bigger than limits, their quantisers and the frames that lag behind.
     A frame still too big at a coarse quantiser takes only the leftmost part of its change (the wipe runs left to
     right) and shows the frame before it for the rest; the next ones catch up."""
-    shown, qps, share = yuv.copy(), [16] * len(yuv), np.ones(len(yuv))
+    # 17: at 16 the patch carried 16.8 MB of its own, over patchaudit.py's 16
+    shown, qps, share = yuv.copy(), [17] * len(yuv), np.ones(len(yuv))
     step = np.abs(np.diff(yuv.astype(np.int16), axis=0)) > 6
     moving = np.concatenate([[False], step[:, :BAND].any(1).mean(1) > 0.5])  # a picture must not tear: squeeze it instead
     for _ in range(150):

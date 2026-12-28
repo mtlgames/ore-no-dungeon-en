@@ -171,6 +171,10 @@ def patch(boot):
         emit(pc, "move $a0, $zero")
     # Status page: the tags start six cells in, less 14px. Six cells are now 36px, not 72: keep the original x of 220.
     emit(0x45F18, "addiu $a0, $a0, 22")
+    # Its numbers end 12 cells from the labels' edge: 18 of the 6px cells end at the same x, 306.
+    emit(0x45C80, "ori $s7, $zero, 18")
+    # My Dungeon: centre "Record So Far" in its plaque.
+    emit(0x40E20, "addiu $a2, $a2, 5")
 
     # q...|...q options: byte stride and lengths. Keep a 24px cursor gutter.
     emit(0x384F0, "addiu $a2, $a2, 4")

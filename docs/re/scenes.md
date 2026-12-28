@@ -28,6 +28,9 @@
 - Substitutions ({p} {i} {m} {s} {d} ..) are string pointers in the table at .bss 0x5a590, 32 bytes apart.
 - Save data in memory: .bss 0x57d68 (name; +0x10 level, +0x14 EXP, +0x28 and +0x2c HP, +0x58 cleared dungeons, +0x5c
   gold, +0x2f4 quest). 0x5064(item, place) adds an item: place 0 bag, 1 storage, 2 stock.
+- Save data +0x2dd counts storage upgrades; 5 is SOLD OUT. The savedata errors come from one error code: the free-space
+  check's `addiu` at 0x7f58 hands it to 0x7c38, which picks the text (codes in `tour.py` warnings).
+- Material editor: in the plate list, Circle twice on a placed Plate, then Place Materials (`tour.py` plates).
 - Dungeon ailments and floor effects: see the status tags in [graphics.md](graphics.md).
 - `tour.py` runs its cases from saved states made on the same disc (`work/states/tour/`), so a new build boots five
   scenes again; many cases share one emulator (`game.state.load`), because each new emulator waits for a slot.
