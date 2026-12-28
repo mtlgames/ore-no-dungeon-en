@@ -9,8 +9,9 @@ Updated at the end of every session. Keep it to what the next session needs; his
 - **Package:** `release/Ore_no_Dungeon_EN_v1.0.zip` (12,997,908 bytes), SHA-256
   `4f1ad5030c3fd34c038265bb5a232dc17671bffca95788120b2d9bef2ac2b4f5`: the xdelta patch and README. The release command
   passed, including the PPSSPP smoke test, clean reapplication and patch audit. Don't rerun it for 1.0: the ZIP changes.
-- **Disc:** `build/ore-no-dungeon_en.iso` (146,311,168 bytes), CRC32 `B6D0BF0B`,
-  SHA-1 `bb2cee3b2e05f3dc35c0ae8d12409942439e35b7`.
+- **Disc:** 146,311,168 bytes, CRC32 `B6D0BF0B`, SHA-1 `bb2cee3b2e05f3dc35c0ae8d12409942439e35b7`. `build/`, tour shots,
+  movies, emulator and scratch were cleaned after the release: to get this exact disc, apply the release patch to the
+  original (a rebuild signs differently). `fetch_emu.py` brings back xdelta3 and PPSSPP.
 - **Build:** `tools/build.py` = `insert.link` (engine patch, strings, PARAM.SFO) + `gfx.encode` + `pmf.swap`, signed, read
   back. BOOT.BIN on the disc stays the original; the game runs EBOOT.BIN. `tests/test_build.py` checks the write ranges
   and that every pointer reaches its English. Signing is random, so two builds differ; `build/boot_en.elf` doesn't.
