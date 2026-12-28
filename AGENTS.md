@@ -6,6 +6,7 @@ Skill: translate-retro-game; `python tools/skill.py` prints its folder. Read its
 - Clone setup: `git config core.hooksPath tools/hooks`
 - Build:    `python -X utf8 tools/build.py`  -> `build/ore-no-dungeon_en.iso` (checks the dump against `rom.sha1` first; written in phase 3)
 - Check:    `python -X utf8 tools/check.py`  (tests + lint; the pre-commit hook runs this)
+- Markers: `python -X utf8 tools/marker.py build`, smoke and tour per `docs/re/marker.md`, then `python -X utf8 tools/marker.py check`
 - Smoke:    `python -X utf8 "$(python tools/skill.py)/scripts/emu.py" build/ore-no-dungeon_en.iso --out work/qa/smoke --route tools/routes/boot.txt --smoke --timeout 3600` (before phase 3: `"rom/Ore no Dungeon.iso"`)
 - Debug:    `python -X utf8 tools/debug/warp.py regen` (every scene/menu/movie in `tools/debug/scenes.tsv`, states + shots); `... go NAME`, `... view ADDR,ADDR` (strings in the dialogue box); `--iso build/...`
 - Release:  `python -X utf8 tools/release.py --version X.Y` (patch + verify; never publish without the user; written in phase 9)

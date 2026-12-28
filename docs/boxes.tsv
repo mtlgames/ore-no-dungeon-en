@@ -1,0 +1,42 @@
+# group	wrap	line_max	shot	lines	geometry in native 480x272 pixels (6px cells unless px)
+dialogue	stored	68	work/qa/marker/page.png	2	Centered at 240. Ends at 444 before the x448 wait arrow.
+popup	px	240	work/qa/marker/purchase.png	2	Blue window x112..368. Keep 8px margins. Some JP originals use the wider bottom bar.
+choice	stored	28	work/qa/marker/choices.png	2	Two columns with four cells between for the moving cursor.
+answer	none	14	work/qa/marker/purchase.png	1	Yes and No share one string. Keep the second label at cell 8.
+name_heading	none	27	work/qa/marker/keyboard.png	1	Fixed start x84 to right edge x252.
+name_action	px	30	work/qa/marker/keyboard.png	1	Shortest button to next icon is 38px. JP uses wider spacing after R.
+player	none	12	work/qa/marker/own.png	1	Six full-width input glyphs. Also appears in the 88px left header.
+town_tag	none	12	work/qa/marker/town.png	1	One of two rows on x392..471 plaque.
+counter	none	6	work/qa/marker/dungeons.png	1	Centered numeric value plus unit inside 78px. Allow six digits.
+dungeon	none	30	work/qa/marker/dungeons.png	1	List x166..369 after the arrow.
+buttons	none	20	work/qa/marker/dungeons.png	1	Circle label x261, Cross x309. Four letters then four spaces.
+digit	px	6	work/qa/marker/buy.png	1	One ASCII digit per numeric slot. JP used 12px.
+shop	none	15	work/qa/marker/buy.png	1	Storage upgrade copied to shop+0x5f0 before the pointer at +0x600.
+currency	px	6	work/qa/marker/buy.png	1	One cell appended to the price.
+item_name	none	20	work/qa/marker/item.png	1	x149..269 before price x289. Also used in lists and dialogue.
+equipment	none	20	work/qa/marker/equip.png	1	HUD left name right-aligned to x140. Right begins x344.
+item_label	stored	14	work/qa/marker/equip.png	2	Blue stock panel x4..92, rows 12px apart.
+item_help	none	74	work/qa/marker/item.png	1	Centered bottom strip. No wait arrow. 18px margins.
+empty_slot	none	18	work/qa/marker/bag.png	1	Item list x194..302 clear of icons.
+vertical_tab	stored	2	work/qa/marker/storage.png	11	One 12px column. One letter per row, 12px pitch.
+dungeon_menu	none	15	work/qa/marker/menu.png	1	x210..300 before right edge x312.
+status	none	10	work/qa/marker/status.png	1	Labels begin x160 before values at x228.
+panel_title	none	24	work/qa/marker/status.png	1	Status and option headings inside 160px.
+option_name	none	9	work/qa/marker/options.png	1	Left x166..220 before cursor.
+toggle	px	18	work/qa/marker/options.png	1	Three cells per switch half. JP widths follow the original 12px pitch.
+quest_title	none	28	work/qa/marker/quest.png	1	x130..298 before difficulty at x305.
+difficulty	none	10	work/qa/marker/quest.png	1	x305..365 with right border at 375.
+quest_goal	none	36	work/qa/marker/quest.png	1	List footer and active quest parchment x142..358.
+quest_body	stored	36	work/qa/marker/accept.png	5	Parchment x142..358. Five 12px rows below objective.
+tutorial_category	none	38	work/qa/marker/tutorials.png	1	After cursor x130..358, eight entries.
+tutorial_index	none	38	work/qa/marker/index.png	1	Subtopic menu x130..358.
+tutorial	stored	40	work/qa/marker/lesson.png	9	Body x120..360. Nine 12px rows. 255 total bytes.
+own_menu	none	30	work/qa/marker/own.png	1	Main choices x166..346.
+record	none	14	work/qa/marker/own.png	1	Right record panel x388..476 with title centered.
+own_label	none	13	work/qa/marker/own.png	2	Side panels x8..92 and x388..476.
+own_stat	none	7	work/qa/marker/own.png	1	Left labels before the right-aligned total.
+floor_range	px	66	work/qa/marker/edit.png	1	Fixed x304..375. Keep a gap before the edge. JP range used all 72px.
+monster	none	16	work/qa/marker/variables.png	1	In-line substitution in the bottom bar. Reserve 96px of a line.
+riddle	stored	44	work/qa/marker/riddle.png	2	Tablet text uses the two-row message path.
+save_warning	px	360	work/qa/marker/warning.png	6	PSP utility proportional text. x40..440. Limit ASCII to 30 per row.
+save_detail	px	180	work/qa/marker/saving.png	1	PSP utility proportional file label under icon. 15 ASCII cells.

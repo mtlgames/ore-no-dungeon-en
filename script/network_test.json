@@ -11,8 +11,8 @@
   "jp": "アドホック通信のテスト　%s{lf}{lf}",
   "max": 31,
   "box": "network_test",
-  "status": "todo",
-  "notes": "",
+  "status": "unused",
+  "notes": "Unreachable developer network test",
   "en": ""
  },
  {
@@ -27,8 +27,8 @@
   "jp": "アドホック通信のテスト{lf}{lf}",
   "max": 27,
   "box": "network_test",
-  "status": "todo",
-  "notes": "",
+  "status": "unused",
+  "notes": "Unreachable developer network test",
   "en": ""
  },
  {
@@ -43,8 +43,8 @@
   "jp": "通信エラーが発生しました。",
   "max": 27,
   "box": "network_test",
-  "status": "todo",
-  "notes": "",
+  "status": "unused",
+  "notes": "Unreachable developer network test",
   "en": ""
  },
  {
@@ -59,8 +59,8 @@
   "jp": "アドホック通信をしますか？{lf}　○　はい{lf}　×　いいえ{lf}",
   "max": 51,
   "box": "network_test",
-  "status": "todo",
-  "notes": "",
+  "status": "unused",
+  "notes": "Unreachable developer network test",
   "en": ""
  },
  {
@@ -75,8 +75,8 @@
   "jp": "ワイヤレスＬＡＮ　スイッチがオフになっています。{lf}接続するには、スイッチをオンにしてください。",
   "max": 95,
   "box": "network_test",
-  "status": "todo",
-  "notes": "",
+  "status": "unused",
+  "notes": "Unreachable developer network test",
   "en": ""
  },
  {
@@ -91,8 +91,8 @@
   "jp": "　○　ダンジョンをもらう{lf}　×　ダンジョンをあげる{lf}",
   "max": 51,
   "box": "network_test",
-  "status": "todo",
-  "notes": "",
+  "status": "unused",
+  "notes": "Unreachable developer network test",
   "en": ""
  },
  {
@@ -107,8 +107,8 @@
   "jp": "通信中です。しばらくお待ちください。",
   "max": 39,
   "box": "network_test",
-  "status": "todo",
-  "notes": "",
+  "status": "unused",
+  "notes": "Unreachable developer network test",
   "en": ""
  },
  {
@@ -123,8 +123,8 @@
   "jp": "さんとつながりました。",
   "max": 23,
   "box": "network_test",
-  "status": "todo",
-  "notes": "",
+  "status": "unused",
+  "notes": "Unreachable developer network test",
   "en": ""
  },
  {
@@ -139,8 +139,8 @@
   "jp": "ダンジョンを渡しますか？{lf}　○　はい{lf}　×　いいえ{lf}",
   "max": 51,
   "box": "network_test",
-  "status": "todo",
-  "notes": "",
+  "status": "unused",
+  "notes": "Unreachable developer network test",
   "en": ""
  },
  {
@@ -155,8 +155,8 @@
   "jp": "ダンジョンをもらいますか？{lf}　○　はい{lf}　×　いいえ{lf}",
   "max": 51,
   "box": "network_test",
-  "status": "todo",
-  "notes": "",
+  "status": "unused",
+  "notes": "Unreachable developer network test",
   "en": ""
  },
  {
@@ -171,8 +171,8 @@
   "jp": "切断中です。しばらくお待ちください。",
   "max": 39,
   "box": "network_test",
-  "status": "todo",
-  "notes": "",
+  "status": "unused",
+  "notes": "Unreachable developer network test",
   "en": ""
  }
 ]

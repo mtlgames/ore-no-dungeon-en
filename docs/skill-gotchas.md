@@ -8,3 +8,6 @@ One line each: the skill file it belongs in, then the fact.
 - `references/emulator-qa.md` §Debug tool (PSP): a warp that forces the title scene out skips its audio shutdown and a movie started afterwards ends at once; reach movies through the title's own New Game with the movie id patched.
 - `references/platform-psp.md`: REA has no MIPS provider on Windows (Ghidra lane is PE only); capstone plus lui/addiu tracking over the PRX (base 0) is enough (`tools/mips.py` in ore-no-dungeon-en).
 - `references/platform-psp.md`: PRX relocations can group several HI16 sites before a shared LO16 (three at BOOT.BIN string 0x8fe34). Pair every pending high half with the signed low half, including across branches.
+- `references/pipeline.md` §Width gate. A heading clipped despite a complete draw object. Shortening unrelated list entries restored it. Check the shared per-frame sprite allocation (384 glyphs at 0x2d610 here).
+- `references/platform-psp.md` A shared string can pass slot and width checks but overflow a later strcpy. The shop copies 090134 to +0x5f0, immediately before a pointer at +0x600.
+- `references/pipeline.md` §Marker. A runtime substitution byte can be absent from the extracted script. The game registers ASCII f even though no source string uses it.

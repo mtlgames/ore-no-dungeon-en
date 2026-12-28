@@ -1,10 +1,9 @@
 # Text engine and strings (BOOT.BIN; file offset = vaddr + 0x80)
 
-## Encoding and draw (verified by disassembly; not yet by a breakpoint)
+## Original encoding and draw (verified by disassembly and the marker tour)
 - Shift-JIS, NUL-terminated. Draw routine at vaddr 0x2d25c (30 callers), line count 0x2d19c, widest line in bytes
   0x2d1ec, string width 0x2d0cc.
-- Newline is byte `0x0a` **or ASCII `n`** (all three routines). `e` ends a dialogue message (guess, from the data; not
-  handled in the draw routine).
+- Newline is byte `0x0a` **or ASCII `n`**. The message parser at 0x37e60 handles the `e` terminator.
 - A byte < 0x80 or 0xa0-0xdf is first looked up in a substitution list (pointer at vaddr 0xb760c, 0x20-byte entries,
   code at +0x1c) whose string is drawn recursively; otherwise the draw reads **two bytes** as one SJIS code. So ASCII
   does not draw as ASCII: English needs an engine patch.
@@ -14,8 +13,7 @@
 - The game's own PGF font in `data.pck` at 0x1b0d800, drawn through libfont (`sceLibFont`).
 - Glyphs are pre-rendered at load (vaddr 0x2d500) into an atlas from the SJIS character list at vaddr 0x8f1f0
   (pointer at 0xb75e8, 913 characters), with a SJIS-code -> glyph-index table (pointer at 0xb7614).
-- Plan (guess, phase 5): patch draw and the width routines to read ASCII as one byte and advance by glyph width,
-  add ASCII to the list, and replace `n`/`e` handling with non-letter codes.
+- The [marker build](marker.md) appends an original 6px English font and preserves the Japanese input grid.
 
 ## Extracted script (verified against the original ISO by tests/test_extract.py)
 
@@ -45,7 +43,8 @@ The one exception is `SFO_000158`, the UTF-8 TITLE in PSP_GAME/PARAM.SFO (128 by
 | 0xe28a8 | 8 | 48 | +4 dungeon name 32 |
 
 `max` is the in-place byte budget excluding NUL, including verified zero padding. `box` is provisional until
-the marker tour. Keep every ID even when strings repeat. For batch translation use `status=todo` (2,564 entries).
+the marker tour. Keep every ID even when strings repeat. For batch translation use `status=todo` (2,466 entries).
+Use `tools/windows.py` for the measured layouts. The 98 `unused` entries are documented in [marker.md](marker.md).
 Handle `layout` (32 rows of five selectable glyphs) with the name input code. Keep `control` (3 strings of parser
 commands) and `data` (29 placeholders, comparison strings, kana conversions, save identifier and logs) intact.
 The save/load routines all pass 吉ダン to 0x4cd34, so treat it as an identifier pending in-game verification.
@@ -73,5 +72,5 @@ runtime-assembled string. Check both in the marker build.
 - BOOT.BIN is the plain ELF of EBOOT.BIN; patch BOOT.BIN, re-sign with `pyeboot`, write to EBOOT.BIN.
 
 ## Free space
-- Fixed slots have only their zero padding. For longer pointer-referenced strings and new code, extend the ELF (a new
-  segment or the `.bss` segment with file bytes): see platform-psp.md "Growing it" (guess, unproven here).
+- Fixed slots have only their zero padding. The marker build backs the second segment with zeros through
+  vaddr 0x140f40, followed by 64 KiB of English glyphs and relocated strings. See `tools/engine.py`.

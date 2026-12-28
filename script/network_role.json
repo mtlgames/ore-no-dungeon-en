@@ -8,8 +8,8 @@
   "jp": "ちゃいるど",
   "max": 11,
   "box": "network_role",
-  "status": "todo",
-  "notes": "",
+  "status": "unused",
+  "notes": "Unreachable developer network test",
   "en": ""
  },
  {
@@ -21,8 +21,8 @@
   "jp": "ぺあれんと",
   "max": 11,
   "box": "network_role",
-  "status": "todo",
-  "notes": "",
+  "status": "unused",
+  "notes": "Unreachable developer network test",
   "en": ""
  }
 ]

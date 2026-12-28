@@ -8,8 +8,8 @@
   "jp": "シンプルにメッセージを表示{lf}{p}どうする？",
   "max": 39,
   "box": "message_test",
-  "status": "todo",
-  "notes": "",
+  "status": "unused",
+  "notes": "Unreachable developer message test",
   "en": ""
  },
  {
@@ -21,8 +21,8 @@
   "jp": "はい　いいえ",
   "max": 15,
   "box": "message_test",
-  "status": "todo",
-  "notes": "",
+  "status": "unused",
+  "notes": "Unreachable developer message test",
   "en": ""
  },
  {
@@ -34,8 +34,8 @@
   "jp": "あいうえお",
   "max": 11,
   "box": "message_test",
-  "status": "todo",
-  "notes": "",
+  "status": "unused",
+  "notes": "Unreachable developer message test",
   "en": ""
  },
  {
@@ -47,8 +47,8 @@
   "jp": "かきくけこ",
   "max": 11,
   "box": "message_test",
-  "status": "todo",
-  "notes": "",
+  "status": "unused",
+  "notes": "Unreachable developer message test",
   "en": ""
  },
  {
@@ -60,8 +60,8 @@
   "jp": "さしすせそ",
   "max": 11,
   "box": "message_test",
-  "status": "todo",
-  "notes": "",
+  "status": "unused",
+  "notes": "Unreachable developer message test",
   "en": ""
  },
  {
@@ -73,8 +73,8 @@
   "jp": "たちつてと",
   "max": 11,
   "box": "message_test",
-  "status": "todo",
-  "notes": "",
+  "status": "unused",
+  "notes": "Unreachable developer message test",
   "en": ""
  },
  {
@@ -86,8 +86,8 @@
   "jp": "なにぬねの",
   "max": 11,
   "box": "message_test",
-  "status": "todo",
-  "notes": "",
+  "status": "unused",
+  "notes": "Unreachable developer message test",
   "en": ""
  },
  {
@@ -99,8 +99,8 @@
   "jp": "はひふへほ",
   "max": 11,
   "box": "message_test",
-  "status": "todo",
-  "notes": "",
+  "status": "unused",
+  "notes": "Unreachable developer message test",
   "en": ""
  },
  {
@@ -112,8 +112,8 @@
   "jp": "まみむめも",
   "max": 11,
   "box": "message_test",
-  "status": "todo",
-  "notes": "",
+  "status": "unused",
+  "notes": "Unreachable developer message test",
   "en": ""
  },
  {
@@ -125,8 +125,8 @@
   "jp": "やゆよ",
   "max": 7,
   "box": "message_test",
-  "status": "todo",
-  "notes": "",
+  "status": "unused",
+  "notes": "Unreachable developer message test",
   "en": ""
  },
  {
@@ -138,8 +138,8 @@
   "jp": "らりるれろ",
   "max": 11,
   "box": "message_test",
-  "status": "todo",
-  "notes": "",
+  "status": "unused",
+  "notes": "Unreachable developer message test",
   "en": ""
  },
  {
@@ -151,8 +151,8 @@
   "jp": "わをん",
   "max": 7,
   "box": "message_test",
-  "status": "todo",
-  "notes": "",
+  "status": "unused",
+  "notes": "Unreachable developer message test",
   "en": ""
  }
 ]

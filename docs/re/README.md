@@ -13,7 +13,8 @@ Addresses are for the dump in `rom.sha1` unless a note says otherwise.
 | File | Covers | State |
 |---|---|---|
 | (this file, below) | first look at the disc during setup | mostly verified by reading the files |
-| [text.md](text.md) | text encoding, draw routine, font, string locations, free space | verified by disassembly, patch plan is a guess |
+| [text.md](text.md) | text encoding, draw routine, font, string locations, free space | verified by disassembly and signed marker tour |
+| [marker.md](marker.md) | width gate, control bytes, memory limits and test routes | measured in PPSSPP |
 | [data.md](data.md) | data.pck layout and 2D texture format | verified except sound bank |
 | [scenes.md](scenes.md) | scene manager, movies, dialogue pointers, debug tool | verified by warps |
 | [graphics.md](graphics.md) | every Japanese element drawn as graphics or video | static sweep, no on-screen tour yet |

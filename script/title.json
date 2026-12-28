@@ -8,8 +8,8 @@
   "jp": "ゲームスタート",
   "max": 15,
   "box": "title",
-  "status": "todo",
-  "notes": "",
+  "status": "unused",
+  "notes": "Unused text object. Title menu is a texture.",
   "en": ""
  },
  {
@@ -21,8 +21,8 @@
   "jp": "ゲームロード",
   "max": 15,
   "box": "title",
-  "status": "todo",
-  "notes": "",
+  "status": "unused",
+  "notes": "Unused text object. Title menu is a texture.",
   "en": ""
  }
 ]

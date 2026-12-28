@@ -6,7 +6,9 @@
 - emenu +0 current scene, +4 previous, +8 requested scene; +0xc..+0x50 one object per scene (names in
   `tools/debug/warp.py` SCENES). Each frame (0x89f4): when the current scene's state byte (+0x18) is -1 and +8 != 0,
   the manager switches. So a warp writes +8 and sets +0x18 = 0xff.
-- scene18 (0x76b0) stays black when warped to; scene24 (0x9970) returns to the logo movie; both unidentified.
+- scene18 (0x76b0) handles the PSP savedata utility. Enter via Save in save_load. State +0x20 = 2 runs the
+  free-space check (0x7edc), 1 waits for the response to the warning. See `tools/debug/measure.py warning`.
+  scene24 (0x9970) returns to the logo movie and remains unidentified.
 
 ## Movies
 - File table at 0xb5e24, 8 bytes per id (offset into data.pck, size). Ids 0x8e..0x93 are the six PSMF movies.

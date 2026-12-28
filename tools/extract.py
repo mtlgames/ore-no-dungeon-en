@@ -136,7 +136,21 @@ def codecs(boot):
     return tables
 
 
+UNUSED = {
+    "font_test": "Unreachable developer font test",
+    "network_role": "Unreachable developer network test",
+    "network_test": "Unreachable developer network test",
+    "message_test": "Unreachable developer message test",
+    "plate": "Plate metadata. Only the layout is read. Visible names use item_name.",
+    "title": "Unused text object. Title menu is a texture.",
+}
+
+
 def classify(offset, box, jp):
+    if box in UNUSED:
+        return "unused", UNUSED[box]
+    if offset in (0xAC1C8, 0xB0A78, 0xB26B8):
+        return "unused", "Reserved message placeholder"
     if not jp:
         return "data", "Empty placeholder"
     if offset == 0x8E788:

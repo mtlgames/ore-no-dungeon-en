@@ -109,8 +109,8 @@
   "jp": "LOSＴ",
   "max": 7,
   "box": "messages",
-  "status": "todo",
-  "notes": "",
+  "status": "unused",
+  "notes": "Reserved message placeholder",
   "en": ""
  },
  {
@@ -2839,8 +2839,8 @@
   "jp": "予備",
   "max": 7,
   "box": "messages",
-  "status": "todo",
-  "notes": "",
+  "status": "unused",
+  "notes": "Reserved message placeholder",
   "en": ""
  },
  {
@@ -4233,8 +4233,8 @@
   "jp": "予備",
   "max": 7,
   "box": "messages",
-  "status": "todo",
-  "notes": "",
+  "status": "unused",
+  "notes": "Reserved message placeholder",
   "en": ""
  }
 ]

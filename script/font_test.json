@@ -11,8 +11,8 @@
   "jp": "あいうえお憂鬱",
   "max": 15,
   "box": "font_test",
-  "status": "todo",
-  "notes": "",
+  "status": "unused",
+  "notes": "Unreachable developer font test",
   "en": ""
  },
  {
@@ -27,8 +27,8 @@
   "jp": "■０１２３階段",
   "max": 15,
   "box": "font_test",
-  "status": "todo",
-  "notes": "",
+  "status": "unused",
+  "notes": "Unreachable developer font test",
   "en": ""
  },
  {
@@ -43,8 +43,8 @@
   "jp": "アイウエオ",
   "max": 11,
   "box": "font_test",
-  "status": "todo",
-  "notes": "",
+  "status": "unused",
+  "notes": "Unreachable developer font test",
   "en": ""
  },
  {
@@ -59,8 +59,8 @@
   "jp": "かいぎょうテスト{lf}されたはず？",
   "max": 31,
   "box": "font_test",
-  "status": "todo",
-  "notes": "",
+  "status": "unused",
+  "notes": "Unreachable developer font test",
   "en": ""
  },
  {
@@ -75,8 +75,8 @@
   "jp": "マイナス符号付{e}",
   "max": 15,
   "box": "font_test",
-  "status": "todo",
-  "notes": "",
+  "status": "unused",
+  "notes": "Unreachable developer font test",
   "en": ""
  }
 ]
