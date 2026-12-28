@@ -4,11 +4,14 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-sys.path.append(str(ROOT / "tools"))
+sys.path.insert(0, str(ROOT / "tools"))
+import build  # noqa: E402
 import pckimg  # noqa: E402
 
-BOOT = (ROOT / "work/disc/PSP_GAME/SYSDIR/BOOT.BIN").read_bytes()
-PCK = pckimg.PCK.read_bytes()
+files = build.unpack()
+BOOT = files["/PSP_GAME/SYSDIR/BOOT.BIN"]
+PCK = files["/PSP_GAME/USRDIR/data.pck"]
+del files
 
 
 def test_docs_exist():
