@@ -1,0 +1,25 @@
+# name	target	route	end
+title	title	300 -	title
+name_entry	name_entry	400 -	name_entry
+town	town	400 -	town
+dungeon_select	dungeon_select	400 -	dungeon_select
+storage	storage	400 -	storage
+own_dungeon	own_dungeon	400 -	own_dungeon
+elder_house	elder_house	400 -	elder_house
+shop	shop	400 -	shop
+save_load	save_load	400 -	save_load
+dungeon	dungeon	400 -	dungeon
+dungeon_menu	dungeon	400 -;6 triangle;90 -	dungeon
+dungeon_items	dungeon	400 -;6 triangle;60 -;6 circle;90 -	dungeon
+dungeon_status	dungeon	400 -;6 triangle;60 -;6 down;20 -;6 circle;90 -	dungeon
+dungeon_quest	dungeon	400 -;6 triangle;60 -;6 down;10 -;6 down;20 -;6 circle;90 -	dungeon
+dungeon_option	dungeon	400 -;6 triangle;60 -;6 down;10 -;6 down;10 -;6 down;20 -;6 circle;90 -	dungeon
+shop_menu	shop	400 -;6 circle;90 -;6 circle;90 -;6 circle;90 -;6 circle;90 -	shop
+shop_buy	shop	400 -;6 circle;90 -;6 circle;90 -;6 circle;90 -;6 circle;90 -;6 circle;90 -	shop
+elder_menu	elder_house	400 -;6 circle;90 -;6 circle;90 -;6 circle;90 -;6 circle;90 -;6 circle;90 -;6 circle;90 -;6 circle;90 -;6 circle;90 -;6 circle;90 -;6 circle;90 -;6 circle;90 -;6 circle;90 -	elder_house
+movie_opening	movie:0x8e	500 -	intro_movie
+movie_story1	movie:0x8f	500 -	intro_movie
+movie_logo	movie:0x90	200 -	intro_movie
+movie_intro	movie:0x91	600 -	intro_movie
+movie_story2	movie:0x92	600 -	intro_movie
+movie_judge	movie:0x93	600 -	intro_movie
