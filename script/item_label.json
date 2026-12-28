@@ -1041,7 +1041,7 @@
   "box": "item_label",
   "status": "done",
   "notes": "",
-  "en": "Square Switch{lf}M"
+  "en": "Square{lf}Switch M"
  },
  {
   "id": "0C5E88",
@@ -1065,7 +1065,7 @@
   "box": "item_label",
   "status": "done",
   "notes": "",
-  "en": "Healing Floor{lf}M"
+  "en": "Healing{lf}Floor M"
  },
  {
   "id": "0C6010",
@@ -1113,7 +1113,7 @@
   "box": "item_label",
   "status": "done",
   "notes": "",
-  "en": "Exploding Door{lf}M"
+  "en": "Exploding{lf}Door M"
  },
  {
   "id": "0C6320",
@@ -1125,7 +1125,7 @@
   "box": "item_label",
   "status": "done",
   "notes": "",
-  "en": "Passable Wall{lf}M"
+  "en": "Passable{lf}Wall M"
  },
  {
   "id": "0C63E4",
@@ -1137,7 +1137,7 @@
   "box": "item_label",
   "status": "done",
   "notes": "",
-  "en": "Breakable Wall{lf}M"
+  "en": "Breakable{lf}Wall M"
  },
  {
   "id": "0C64A8",
@@ -1185,7 +1185,7 @@
   "box": "item_label",
   "status": "done",
   "notes": "",
-  "en": "Kondara Roller{lf}M"
+  "en": "Kondara{lf}Roller M"
  },
  {
   "id": "0C67B8",
@@ -1209,7 +1209,7 @@
   "box": "item_label",
   "status": "done",
   "notes": "",
-  "en": "Crushing Wall{lf}M"
+  "en": "Crushing{lf}Wall M"
  },
  {
   "id": "0C6940",
@@ -1245,7 +1245,7 @@
   "box": "item_label",
   "status": "done",
   "notes": "",
-  "en": "Poison Tablet{lf}M"
+  "en": "Poison{lf}Tablet M"
  },
  {
   "id": "0C6B8C",
@@ -1365,7 +1365,7 @@
   "box": "item_label",
   "status": "done",
   "notes": "",
-  "en": "Stone Goddess{lf}M"
+  "en": "Stone{lf}Goddess M"
  },
  {
   "id": "0C7334",
@@ -1377,7 +1377,7 @@
   "box": "item_label",
   "status": "done",
   "notes": "",
-  "en": "Steel Goddess{lf}M"
+  "en": "Steel{lf}Goddess M"
  },
  {
   "id": "0C73F8",
@@ -1389,7 +1389,7 @@
   "box": "item_label",
   "status": "done",
   "notes": "",
-  "en": "Golden Goddess{lf}M"
+  "en": "Golden{lf}Goddess M"
  },
  {
   "id": "0C74BC",
@@ -1593,7 +1593,7 @@
   "box": "item_label",
   "status": "done",
   "notes": "",
-  "en": "Princess Devil{lf}M"
+  "en": "Princess{lf}Devil M"
  },
  {
   "id": "0C81C0",
@@ -1857,7 +1857,7 @@
   "box": "item_label",
   "status": "done",
   "notes": "",
-  "en": "Pharaoh Mummy{lf}M"
+  "en": "Pharaoh{lf}Mummy M"
  },
  {
   "id": "0C9298",
@@ -2253,7 +2253,7 @@
   "box": "item_label",
   "status": "done",
   "notes": "",
-  "en": "No Magic Rule{lf}M"
+  "en": "No Magic{lf}Rule M"
  },
  {
   "id": "0CABDC",
@@ -2265,7 +2265,7 @@
   "box": "item_label",
   "status": "done",
   "notes": "",
-  "en": "Smart Foe Rule{lf}M"
+  "en": "Smart Foe{lf}Rule M"
  },
  {
   "id": "0CACA0",
@@ -4797,7 +4797,7 @@
   "box": "item_label",
   "status": "done",
   "notes": "",
-  "en": "Coma Berenices{lf}MP"
+  "en": "Coma{lf}Berenices MP"
  },
  {
   "id": "0D4E2C",
@@ -4809,7 +4809,7 @@
   "box": "item_label",
   "status": "done",
   "notes": "",
-  "en": "Canes Venatici{lf}MP"
+  "en": "Canes{lf}Venatici MP"
  },
  {
   "id": "0D4EF0",

@@ -37,6 +37,6 @@ own_label	none	13	work/qa/marker/own.png	2	Side panels x8..92 and x388..476.
 own_stat	none	7	work/qa/marker/own.png	1	Left labels before the right-aligned total.
 floor_range	px	66	work/qa/marker/edit.png	1	Fixed x304..375. Keep a gap before the edge. JP range used all 72px.
 monster	none	16	work/qa/marker/variables.png	1	In-line substitution in the bottom bar. Reserve 96px of a line.
-riddle	stored	40	work/qa/marker/riddle.png	2	Tablets open the 256px popup (window mode 3), not the wide bar in the shot. 8px margins.
+riddle	stored	42	work/qa/marker/riddle.png	2	Tablets open the 256px popup (window mode 3), not the wide bar in the shot. The longest Japanese row fills 252px; keep English to 40.
 save_warning	px	360	work/qa/marker/warning.png	6	PSP utility proportional text. x40..440. Limit ASCII to 30 per row.
 save_detail	px	180	work/qa/marker/saving.png	1	PSP utility proportional file label under icon. 15 ASCII cells.

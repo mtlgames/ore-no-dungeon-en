@@ -38,6 +38,8 @@ Standing non-bugs, `ok`:
 - the bottom bar keeping a menu or line from the screen before while a lesson, quest or tag test is shown above it;
 - the 16x16 status tags: two rows of tiny 3x5 letters (NO PSN, ATK X10, NO DMG, ATK X2, DEF UP, NO SML, LUC KY, POI SON,
   REV, FLA SH, BLI ND, SEE LV) in place of one Japanese character;
+- a two-line text is centred as one block with its lines left-aligned, in the bar, popups and the blue stock label, as in
+  the original;
 - the name-entry keyboard: its kana pages are the original's; letters and digits are on the page as well.
 
 ## Verdicts

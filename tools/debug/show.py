@@ -17,7 +17,10 @@ SLOTS = dict(p=0, y=1, i=2, m=3, s=4, d=5, f=6, a=7, g=8)
 PLAYER = SEG + 0x57D68                          # save data in memory: name, +44 dungeon, +2f4 quest, +2fc cleared bits
 SCRATCH = BASE + 0xBC6F0 - 0x80 + 100           # request text of quest 0 ("no quest"), 256 bytes nothing else shows
 # where a string's address is in a register: message parser, text draw, strcpy source, strcat source
-TEXT_HOOKS = {0x381B4: 'a1', 0x2D2E8: 's1', 0x7D4A4: 'a1', 0x7D414: 'a1'}
+TEXT_HOOKS = {0x381B4: 'a1', 0x2D2E8: 's1', 0x7D4A4: 'a1', 0x7D414: 'a1',
+              # PPSSPP skips the breakpoint it resumes from until its clock ticks, and a second call comes sooner: stop at
+              # the function's exit in between
+              0x2D4F8: None, 0x7D4E0: None, 0x7D468: None}
 
 
 class Show(warp.Game):
@@ -39,16 +42,22 @@ class Show(warp.Game):
         """step() counts frames from boot; catch up after running by the clock."""
         self.f = self.run.frame() + 1
 
+    def go_on(self, target):
+        """Run to TARGET microseconds or a breakpoint; the CPU's status there. The stop we hear of may be an older one."""
+        self.ws.events.clear()
+        self.ws.call('cpu.runUntilTime', us=target)
+        self.run.wait_stop(target)
+        while not (st := self.ws.call('cpu.status'))['stepping']:
+            self.run.wait_stop(target)
+        return st
+
     def until(self, address, limit=120):
         """Run to the breakpoint ADDRESS and stop on it."""
         self.ws.call('cpu.breakpoint.add', address=address, enabled=True)
         try:
             for _ in range(limit):
                 target = self.ws.call('cpu.status')['us'] + 16667
-                self.ws.events.clear()
-                self.ws.call('cpu.runUntilTime', us=target)
-                self.run.wait_stop(target)
-                if self.ws.call('cpu.status')['pc'] == address:
+                if self.go_on(target)['pc'] == address:
                     return
             raise RuntimeError(f'{address:#x} never ran')
         finally:
@@ -91,7 +100,7 @@ class Show(warp.Game):
 
     def record(self, window, key, frames=12):
         """A message record by script ID, for the ones no sequence uses."""
-        for i in range(400):
+        for i in range((sequences.LISTS - sequences.MESSAGES) // 20):
             if struct.unpack_from('<i', self.boot, sequences.MESSAGES + 0x80 + 20 * i + 12)[0] + 0x80 == int(key, 16):
                 break
         else:
@@ -118,14 +127,13 @@ class Show(warp.Game):
             self.ws.call('cpu.breakpoint.add', address=BASE + a, enabled=True)
         target = self.ws.call('cpu.status')['us'] + round(16667 * frames)
         while True:
-            self.ws.events.clear()
-            self.ws.call('cpu.runUntilTime', us=target)
-            self.run.wait_stop(target)
-            st = self.ws.call('cpu.status')
+            st = self.go_on(target)
             reg = TEXT_HOOKS.get(st['pc'] - BASE)
-            if reg is None:
+            if reg:
+                self.seen.add(self.ws.call('cpu.getReg', name=reg)['uintValue'] - BASE)
+            # when the time runs out on a hook, another run would stop there again
+            if st['us'] >= target - 100 or st['pc'] - BASE not in TEXT_HOOKS:
                 break
-            self.seen.add(self.ws.call('cpu.getReg', name=reg)['uintValue'] - BASE)
         for a in TEXT_HOOKS:
             self.ws.call('cpu.breakpoint.remove', address=BASE + a)
         self.sync()

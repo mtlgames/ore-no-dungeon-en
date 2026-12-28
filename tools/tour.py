@@ -12,6 +12,7 @@ import functools
 import hashlib
 import json
 import os
+import re
 import shutil
 import struct
 import subprocess
@@ -28,7 +29,7 @@ import extract
 import sequences
 import show
 import warp
-from show import BAR, BASE, PLAYER, POPUP, SEG
+from show import BAR, BASE, PLAYER, POPUP, SCRATCH, SEG
 
 COVER, SHEETS = Path('work/qa/cover'), Path('work/qa/tour')
 DISCS = {'en': build.OUTPUT, 'jp': build.ISO}
@@ -111,6 +112,44 @@ class Tour(show.Show):
             for item in items[:count]:
                 self.call(0x5064, item, place)
 
+    def message(self, window, number, frames=12):
+        super().message(window, number, frames)
+        mode = self.read32(window + 0x94)
+        if mode in (1, 2):
+            self.read_back(window, [f"{struct.unpack_from('<i', self.boot, 0xE1D20 + 0x80 + 20 * number + 12)[0] + 0x80:06X}"])
+        elif mode == 3:
+            self.read_back(window, [k for k, r in self.rows.items() if r['box'] == 'riddle'], False)
+        elif self.read32(BASE + sequences.LISTS) != SCRATCH:
+            self.read_back(window, sequences.sequences(self.boot)[number])
+
+    def record(self, window, key, frames=12):
+        super().record(window, key, frames)
+        self.read_back(window, [key])
+
+    def read_back(self, window, keys, all_=True):
+        """Log the strings that the window's own text buffer holds, control codes aside."""
+        if self.lang == 'jp':
+            return
+        text = self.ws.mem(self.read32(window + 0x80), 1024)
+        for key in keys:
+            raw = self.ws.mem(self.addr(key), 256).split(b'\0')[0]
+            parts = [p.strip() for p in re.split(rb'[adefghimnpqsy|?]', raw)]
+            if not any(parts) or max(map(len, parts)) > 1 and all(p in text for p in parts):
+                self.seen.add(self.addr(key) - BASE)
+            elif all_:
+                print(f'  {self.dir.name}: {key} is not in the window', flush=True)
+
+    def text(self, frames=1):
+        if self.lang == 'en':
+            super().text(frames)
+        else:
+            self.step(f'{frames} -')
+
+    def var(self, letter, text):
+        super().var(letter, text)
+        if not isinstance(text, bytes):     # drawn through this pointer, which no hook sees
+            self.seen.add(self.addr(text) - BASE)
+
     def shot(self, name):
         """One screen with the strings on it. The hooks run for one drawn frame."""
         self.text()
@@ -151,7 +190,7 @@ def talk(t, part):
         if 0xB7 <= n:       # the lessons have their own page (lessons)
             continue
         if any('{s}' in t.rows[i]['jp'] and t.rows[i]['box'] == 'elder_dialogue' for i in lists[n]):
-            t.var('s', '0B0DC8' if False else '0B0D48')     # the first dungeon
+            t.var('s', '0B0DD0')     # a dungeon's name: Demon Palace
         t.talk(BAR, f'{n:03d}', lambda: t.message(BAR, n))
 
 
@@ -205,6 +244,7 @@ def items(t, part):
         for hand in hands:
             t.write32(hand, item)
         t.write(stock, struct.pack('<H', item))
+        t.text(2)
         t.var('i', f'{0xC1BC8 + 196 * item + 68:06X}')
         t.message(BAR, 11, frames=6)
         t.shot(f'{item:03d}')
@@ -236,7 +276,8 @@ def quests(t):
         t.shot(f'list_{first:02d}')
     for quest in range(1, 61):
         t.write32(PLAYER + 0x2F4, quest)
-        t.call(0x40814, SEG + 0x5A828)
+        t.call(0x40814, SEG + 0x5A828, frames=0)
+        t.text(2)
         t.var('g', f'{0xBC6F0 + 356 * quest + 36:06X}')
         t.message(BAR, 0xB5, frames=6)
         t.shot(f'quest_{quest:02d}')
@@ -248,7 +289,9 @@ def lessons(t):
     t.message(BAR, 0xB6)
     counts = [7, 3, 3, 4, 5, 4, 4, 1]       # lessons per subject: first sequence of each at 0x2afe8
     cur = elder(t, 3)
-    t.call(0x2AE34, cur, frames=30)
+    t.call(0x2AE34, cur, frames=0)
+    t.text(2)
+    t.step('30 -')
     t.shot('subjects')
     for subject, count in enumerate(counts):
         elder(t, 3)
@@ -323,7 +366,13 @@ def walk(scene, keys, full=False, wait=300):
         t.step(f'{wait} -')
         t.shot('00')
         for n, k in enumerate(keys.replace(' ', '')):
-            t.step('120 -' if k == '.' else f'6 {BUTTONS[k]};{174 if k == "o" else 44} -')    # circle: text types out
+            if k != '.':
+                t.run.press({BUTTONS[k]})
+                t.step('6 ' + BUTTONS[k])
+            t.text(4)
+            t.step('20 -')
+            t.text(2)
+            t.step('148 -' if k == 'o' else '94 -' if k == '.' else '18 -')    # after circle a message types out
             t.shot(f'{n + 1:02d}{k if k != "." else "w"}')
     return case
 
@@ -349,16 +398,16 @@ CASES = {
     'sell': walk('shop', 'oooo r oooo oo xx dooo', True),
     'elder': walk('elder_house', 'oooooooooooo ooxxx rooo xx dooo'),
     'storage': walk('storage', 'dddd ooo r ddooo r ddooo xx', True),
-    'own_dungeon': walk('own_dungeon', 'ooo xxx dooo xxx dooo xx', True),
+    'own_dungeon': walk('own_dungeon', 'oo x do r dr dr dr xx dd o d d d uuu oo xx', True),
     'save_load': walk('save_load', '.o..o..xd.o..', True),
     'pause': walk('dungeon', 'to rr ddo x x do x do x do dddd o x', True),
 }
 
 
 def work(lang, names):
-    """Run NAMES in one emulator; a new one after a case that failed."""
-    t, failed = None, []
-    for name in names:
+    """Run NAMES in one emulator; a case that failed gets two more tries in a new one."""
+    t, failed, tries = None, [], list(names)
+    for name in tries:
         start = time.time()
         try:
             t = t or Tour(lang)
@@ -375,7 +424,7 @@ def work(lang, names):
             print(f'{lang} {name} ok {time.time() - start:.0f} s', flush=True)
         except Exception as e:
             print(f'{lang} {name} FAILED {e!r}', flush=True)
-            failed.append(name)
+            (tries if tries.count(name) < 3 else failed).append(name)
             if t:
                 t.run.close()
             t = None
