@@ -15,3 +15,8 @@ Minor review findings, ticked when fixed or waived with a reason. `tools/check.p
 - [x] 08F010 CLIMAX in full-width Latin - waived: the name entry edits names two bytes at a time
 - [x] the name entry grid keeps its kana - waived: both pages already offer A-Z and digits, the game's glyph atlas has no
   full-width lowercase, and saves store the two-byte codes
+- [x] 0E1BA0 — Fixed the tablet clue. “Cut down that sucker for blood sports” hints at the Bloodsucker and retains the sports joke.
+- [x] 0AF4A8, 0AF5B4 — Fixed the Luxury Perfume name and clarified how the trap roulette wheel works.
+- [x] 0AFED4, 0AFF58, 0B02D0 — Standardized Monster M, Trap M and Element M in the lessons.
+- [x] 08E828, 08E830 — Waived for the seven-byte keyboard slots as above.
+- [x] 0B0F2C, 0B0F70 — Waived. EXP and BGM preserve the actual Latin labels from the original and match the compact status and options layouts. The options help spells out what BGM does.

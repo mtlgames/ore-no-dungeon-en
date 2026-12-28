@@ -127,7 +127,7 @@
   "box": "tutorial",
   "status": "done",
   "notes": "",
-  "en": "- Smell 3 -{n}'Removing Smell'{n}Use items like [Soap] and [Perfume] to{n}remove your [Smell].{e}"
+  "en": "- Smell 3 -{n}'Removing Smell'{n}Use items like [Soap] and{n}[Luxury Perfume] to remove your [Smell].{e}"
  },
  {
   "id": "0AF520",
@@ -153,7 +153,7 @@
   "box": "tutorial",
   "status": "done",
   "notes": "",
-  "en": "- Traps 2 -{n}'Trap Roulette'{n}Some traps spin a roulette when you step{n}on them. [SAFE] disarms the trap. [OUT]{n}sets it off, dealing damage or applying{n}its effect.{e}"
+  "en": "- Traps 2 -{n}'Trap Roulette'{n}Step on certain traps and the roulette{n}wheel spins. [SAFE] disarms the trap.{n}[OUT] sets it off, dealing damage or{n}applying its effect.{e}"
  },
  {
   "id": "0AF684",
@@ -322,7 +322,7 @@
   "box": "tutorial",
   "status": "done",
   "notes": "",
-  "en": "- Combining 3 -{n}'Available Materials'{n}You can make three kinds of Material:{n}[monster M], [trap M] and [element M].{e}"
+  "en": "- Combining 3 -{n}'Available Materials'{n}You can make three kinds of Material:{n}[Monster M], [Trap M] and [Element M].{e}"
  },
  {
   "id": "0AFF58",
@@ -335,7 +335,7 @@
   "box": "tutorial",
   "status": "done",
   "notes": "",
-  "en": "- Combining 4 -{n}'Sample Combinations'{n}* [Slime] + [Slime]{n}  = monster M [Slime M]{n}* [Poison Gas Floor] x 2{n}  = trap M [Poison Gas Floor M]{n}* [Fire] + [Fire]{n}  = element M [Fire M]{e}"
+  "en": "- Combining 4 -{n}'Sample Combinations'{n}* [Slime] + [Slime]{n}  = Monster M [Slime M]{n}* [Poison Gas Floor] x 2{n}  = Trap M [Poison Gas Floor M]{n}* [Fire] + [Fire]{n}  = Element M [Fire M]{e}"
  },
  {
   "id": "0B0030",
@@ -387,7 +387,7 @@
   "box": "tutorial",
   "status": "done",
   "notes": "",
-  "en": "- My Dungeon 4 -{n}'Materials 3'{n}Fit a [monster M] into the [Boss M] spot{n}and a Boss, stronger than normal{n}monsters, appears. Spit monsters of its{n}own kind at it to raise its level.{e}"
+  "en": "- My Dungeon 4 -{n}'Materials 3'{n}Fit a [Monster M] into the [Boss M] spot{n}and a Boss, stronger than normal{n}monsters, appears. Spit monsters of its{n}own kind at it to raise its level.{e}"
  },
  {
   "id": "0B03C4",

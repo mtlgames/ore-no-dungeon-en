@@ -17,7 +17,7 @@ Addresses are for the dump in `rom.sha1` unless a note says otherwise.
 | [marker.md](marker.md) | width gate, control bytes, memory limits and test routes | measured in PPSSPP |
 | [data.md](data.md) | data.pck layout and 2D texture format | verified except sound bank |
 | [scenes.md](scenes.md) | scene manager, movies, dialogue pointers, debug tool | verified by warps |
-| [graphics.md](graphics.md) | every Japanese element drawn as graphics or video | static sweep, no on-screen tour yet |
+| [graphics.md](graphics.md) | every Japanese element drawn as graphics or video | static sweep and PPSSPP tour |
 
 ## First look (setup, 2026-12-27; phase 1 starts here)
 

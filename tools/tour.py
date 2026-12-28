@@ -2,6 +2,7 @@
 
     python -X utf8 tools/tour.py run [CASE..] [--lang en|jp] [--jobs 2] [--force]   skips cases already run on this disc
     python -X utf8 tools/tour.py sheets          work/qa/tour: English | Japanese contact sheets for the visual QA
+    python -X utf8 tools/tour.py index           snapshot sheet coverage for qa_gate before and after text edits
     python -X utf8 tools/tour.py check           phase 8's gate: tour, text coverage and verdicts, all on this disc
     python -X utf8 tools/tour.py work LANG CASE..          one emulator's share (used by run)
 
@@ -497,14 +498,73 @@ def key(lang, case=''):
     return hashlib.sha1(parts(lang).get(case) or parts(lang)['']).hexdigest()
 
 
+SCOPE = Path('work/qa/scope')
+
+
+@functools.cache
+def scoped_key(case):
+    """Hash everything except other scenes' in-place lesson and tablet strings.
+
+    Keep code, pointers, fonts, padding outside the slots, relocated data and textures
+    in the hash. Never use this shortcut to boot a state or to skip a movie.
+    """
+    seen = set((COVER / 'en' / case / 'log.txt').read_text().splitlines())
+    program = bytearray(parts('en')[''])
+    for row, _ in build.script():
+        owner = {'riddle': 'tablets', 'tutorial': 'lessons'}.get(row['box'])
+        if owner and owner != case:
+            start, size = int(row['id'], 16), row['max'] + 1
+            if f'TEXT {start - build.engine.BIAS:X}' not in seen:
+                program[start:start + size] = bytes(size)
+    return hashlib.sha1(program).hexdigest()
+
+
+def current(lang, name):
+    directory = COVER / lang / name
+    done = directory / 'done.txt'
+    if not done.exists():
+        return False
+    stamp = done.read_text()
+    if stamp == key(lang, name):
+        return True
+    proof = directory / 'scoped.txt'
+    return (lang == 'en' and name in CASES and not name.startswith('movie_') and proof.exists()
+            and proof.read_text() == f'{stamp} {scoped_key(name)}')
+
+
+def index():
+    """Map each sheet to the union of the original case logs that supplied its frames."""
+    SCOPE.mkdir(parents=True, exist_ok=True)
+    rows = list(build.script())
+    groups = {}
+    for name in CASES:
+        if not current('en', name):
+            sys.exit(f'Re-tour {name} first')
+        directory = COVER / 'en' / name
+        log = (directory / 'log.txt').read_text()
+        if not name.startswith('movie_') and (directory / 'done.txt').read_text() == key('en', name):
+            (directory / 'scoped.txt').write_text(f"{key('en', name)} {scoped_key(name)}")
+        group = name if name.startswith('movie_') else name.rstrip('0123456789')
+        groups.setdefault(group, []).append(log)
+    for sheet in SHEETS.glob('*.png'):
+        dest = SCOPE / sheet.stem
+        dest.mkdir(exist_ok=True)
+        (dest / 'log.txt').write_text(''.join(groups[sheet.stem.rsplit('_', 1)[0]]))
+    export = SCOPE / 'english.tsv'
+    export.write_text('id\ten\n' + ''.join(f"{r['id']}\t{t}\n" for r, t in rows), encoding='utf-8')
+    subprocess.run([sys.executable, '-X', 'utf8', 'tools/skill.py', 'qa_gate.py', 'init',
+                    'work/qa/manifest.tsv', SHEETS, '--glob', '*.png', '--build', build.OUTPUT,
+                    '--text-src', 'script/riddle.json', 'script/tutorial.json',
+                    '--export', export, '--cover', SCOPE, '--strings', build.STRINGS], check=True)
+
+
 def run(names, langs, jobs, force):
     todo = {}
     for lang in langs:
         (COVER / lang).mkdir(parents=True, exist_ok=True)
         for old in (COVER / lang).glob('run_*'):
             shutil.rmtree(old, ignore_errors=True)
-        done = {n: COVER / lang / n / 'done.txt' for n in names}
-        todo[lang] = [n for n in names if force or not done[n].exists() or done[n].read_text() != key(lang, n)]
+        todo[lang] = [n for n in names if force or not current(lang, n)]
     if 'en' in langs:
         shutil.copyfile(build.STRINGS, COVER / 'en/strings.tsv')
     with ThreadPoolExecutor(jobs) as pool:
@@ -521,10 +581,11 @@ CROP = {'talk': (0, 222, 480, 272), 'alone': (0, 222, 480, 272), 'monsters': (0,
         'loading': (0, 24, 480, 90)}
 
 
-def sheets():
+def sheets(names=()):
     """English | Japanese rows at 2x, at most 1,700 px high; a screen whose English looks like the one before is left out."""
-    shutil.rmtree(SHEETS, ignore_errors=True)
-    SHEETS.mkdir(parents=True)
+    if not names:
+        shutil.rmtree(SHEETS, ignore_errors=True)
+    SHEETS.mkdir(parents=True, exist_ok=True)
 
     def page(name, n, tiles, columns):
         w, h = tiles[0].size
@@ -535,6 +596,8 @@ def sheets():
 
     total, missing = 0, []
     for name in sorted({n.rstrip('0123456789') if not n.startswith('movie') else n for n in CASES}):
+        if names and name not in names:
+            continue
         members = [n for n in CASES if n == name or n.rstrip('0123456789') == name]
         shots = sorted((p.name, p) for n in members for p in (COVER / 'en' / n).glob('*.png'))
         tiles, last = [], None
@@ -571,7 +634,7 @@ def sheets():
 
 def check():
     """Phase 8's gate: every case ran on this disc, every string was shown or waived, every sheet has an ok verdict."""
-    stale = [n for n in CASES if not (p := COVER / 'en' / n / 'done.txt').exists() or p.read_text() != key('en', n)]
+    stale = [n for n in CASES if not current('en', n)]
     if stale:
         sys.exit(f'not run on this disc: {stale}')
     for args in (['textcover.py', str(COVER / 'en'), str(build.STRINGS), '--waive', 'docs/text_unshown.tsv'],
@@ -582,7 +645,7 @@ def check():
 
 if __name__ == '__main__':
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument('cmd', choices=['run', 'work', 'sheets', 'check'])
+    ap.add_argument('cmd', choices=['run', 'work', 'sheets', 'index', 'check'])
     ap.add_argument('names', nargs='*')
     ap.add_argument('--lang')
     ap.add_argument('--jobs', type=int, default=2, help='emulators per disc')
@@ -593,4 +656,4 @@ if __name__ == '__main__':
     elif a.cmd == 'run':
         run(a.names or list(CASES), [a.lang] if a.lang else ['en', 'jp'], a.jobs, a.force)
     else:
-        {'sheets': sheets, 'check': check}[a.cmd]()
+        {'sheets': lambda: sheets(a.names), 'index': index, 'check': check}[a.cmd]()

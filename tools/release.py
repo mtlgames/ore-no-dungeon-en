@@ -26,7 +26,7 @@ MAX_CARRY_MB = 16             # what a patch may carry of its own (patchaudit.py
 # Command lists run from the repo root; "{scripts}" becomes the skill's scripts/ folder. None = not filled in yet
 # (fails); [] = this game has no such step (skipped, and said so).
 STEPS = {
-    "build": PY + ["tools/build.py"],
+    "build": PY + ["tools/build.py", "--check-toured"],
     "tests": PY + ["tools/check.py"],
     "smoke": PY + ["{scripts}/emu.py", BUILT, "--out", "work/qa/release-smoke", "--route", "tools/routes/boot.txt", "--smoke",
                    "--timeout", "3600"],

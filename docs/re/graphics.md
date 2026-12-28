@@ -1,10 +1,10 @@
 # Graphics text survey (static sweep of data.pck, PIC1, ICON0; 2026-12-28)
 
 Method: every BMP, TIM2 and 2D texture decoded and looked at (`tools/pckimg.py`); every movie sampled every 4 s.
-No marker-build tour yet: phase 8 confirms on screen.
+The phase 8 tour compared the English disc with the original in PPSSPP.
 
 `tools/gfx.py` draws the textures (`gfx/ui/`, compare sheet in `work/gfx/compare.png`); `tools/movie.py` the captions.
-Neither is in the ISO yet: phase 7 inserts them (`gfx.encode`, `pmf.swap`).
+The build inserts both with `gfx.encode` and `pmf.swap`.
 
 | Source | Content | State |
 |---|---|---|

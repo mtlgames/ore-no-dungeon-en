@@ -1,7 +1,10 @@
 """Build the English disc from the verified dump.
 
     python -X utf8 tools/build.py     -> build/ore-no-dungeon_en.iso, read back and compared
+    python -X utf8 tools/build.py --check-toured    rebuild and compare against the disc used for QA
 """
+import argparse
+import filecmp
 import json
 import tempfile
 from pathlib import Path
@@ -84,12 +87,24 @@ def english(files):
     return elf
 
 
-def build(output=OUTPUT):
+def build(output=OUTPUT, *, check_toured=False):
     check_rom.check()
     files = unpack()
     elf = english(files)
-    files[engine.EBOOT] = engine.signed(elf)
-    write(output, files)
+    if check_toured:
+        # Signing uses randomness. Retain only the toured signature and payload,
+        # verifying the decrypted program against the freshly linked ELF below.
+        if not output.is_file():
+            raise SystemExit("Build the English ISO and tour it before packaging.")
+        files[engine.EBOOT] = unpack(output)[engine.EBOOT]
+        with tempfile.TemporaryDirectory(dir=output.parent) as td:
+            rebuilt = Path(td) / "rebuilt.iso"
+            write(rebuilt, files)
+            if not filecmp.cmp(rebuilt, output, shallow=False):
+                raise SystemExit("The toured disc differs from the rebuild. Rebuild and re-tour before release.")
+    else:
+        files[engine.EBOOT] = engine.signed(elf)
+        write(output, files)
     verify(output, files, elf)
     PLAIN.write_bytes(elf)
 
@@ -104,9 +119,12 @@ def verify(iso, files, elf):
         signed, plain = Path(td) / "EBOOT.BIN", Path(td) / "plain.elf"
         signed.write_bytes(disc[engine.EBOOT])
         engine.pyeboot.decrypt(str(signed), str(plain))
-        assert plain.read_bytes() == elf, f"EBOOT.BIN differs on {iso.name}"
+        if plain.read_bytes() != elf:
+            raise ValueError(f"EBOOT.BIN differs on {iso.name}. Rebuild and re-tour before release.")
 
 
 if __name__ == "__main__":
-    build()
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--check-toured", action="store_true")
+    build(check_toured=parser.parse_args().check_toured)
     print(f"English build: {OUTPUT} ({OUTPUT.stat().st_size:,} bytes)")

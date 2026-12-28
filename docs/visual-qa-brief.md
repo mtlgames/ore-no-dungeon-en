@@ -42,7 +42,6 @@ Standing non-bugs, `ok`:
   REV, FLA SH, BLI ND, SEE LV) in place of one Japanese character;
 - one word on the second line of the blue stock label or a plaque: they hold two lines of at most 14 letters, and the
   names are fixed by the glossary;
-- [Perfume] in the Smell 3 lesson: the original says 香水 there, not the item's full name;
 - the sped-up end of the opening movie: its captions last a few frames, so one side can be a caption ahead;
 - vertical tabs (BAG, STOCK, STORAGE, PLATES, DROP) in the game's own full-width letters;
 - a two-line text is centred as one block with its lines left-aligned, in the bar, popups and the blue stock label, as in
