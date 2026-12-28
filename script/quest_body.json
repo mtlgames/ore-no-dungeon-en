@@ -273,7 +273,7 @@
   "box": "quest_body",
   "status": "done",
   "notes": "",
-  "en": "Dungeon searching for total{n}beginners. Go down to [floor 5 of a{n}dungeon] and come back.{e}"
+  "en": "Dungeon exploring for total{n}beginners. Go down to [floor 5 of a{n}dungeon] and come back.{e}"
  },
  {
   "id": "0BE750",
@@ -285,7 +285,7 @@
   "box": "quest_body",
   "status": "done",
   "notes": "",
-  "en": "Dungeon searching for beginners. Go{n}down to [floor 10 of a dungeon] and{n}come back.{e}"
+  "en": "Dungeon exploring for beginners. Go{n}down to [floor 10 of a dungeon] and{n}come back.{e}"
  },
  {
   "id": "0BE8B4",
@@ -297,7 +297,7 @@
   "box": "quest_body",
   "status": "done",
   "notes": "",
-  "en": "Dungeon searching, intermediate{n}course. Go down to [floor 20 of a{n}dungeon] and come back.{e}"
+  "en": "Dungeon exploring, intermediate{n}course. Go down to [floor 20 of a{n}dungeon] and come back.{e}"
  },
  {
   "id": "0BEA18",
@@ -309,7 +309,7 @@
   "box": "quest_body",
   "status": "done",
   "notes": "",
-  "en": "Dungeon searching, advanced course.{n}Go down to [floor 30 of a dungeon]{n}and come back.{e}"
+  "en": "Dungeon exploring, advanced course.{n}Go down to [floor 30 of a dungeon]{n}and come back.{e}"
  },
  {
   "id": "0BEB7C",
@@ -321,7 +321,7 @@
   "box": "quest_body",
   "status": "done",
   "notes": "",
-  "en": "Dungeon searching, expert course. Go{n}down to [floor 50 of a dungeon] and{n}come back.{e}"
+  "en": "Dungeon exploring, expert course. Go{n}down to [floor 50 of a dungeon] and{n}come back.{e}"
  },
  {
   "id": "0BECE0",
@@ -333,7 +333,7 @@
   "box": "quest_body",
   "status": "done",
   "notes": "",
-  "en": "Dungeon searching, the final{n}chapter. Go down to [floor 100 of a{n}dungeon] and come back.{e}"
+  "en": "Dungeon exploring, the final{n}chapter. Go down to [floor 100 of a{n}dungeon] and come back.{e}"
  },
  {
   "id": "0BEE44",
@@ -381,7 +381,7 @@
   "box": "quest_body",
   "status": "done",
   "notes": "",
-  "en": "Slimes are breaking out everywhere,{n}and a Red Slime is behind it. Defeat{n}the [Red Slime] to put a stop to it.{e}"
+  "en": "A Red Slime is behind the outbreak{n}of Slimes. Defeat the [Red Slime] to{n}put a stop to it.{e}"
  },
  {
   "id": "0BF3D4",
@@ -429,7 +429,7 @@
   "box": "quest_body",
   "status": "done",
   "notes": "",
-  "en": "I keep having nightmares that make{n}me moan in my sleep. Defeat [5{n}Succubus demons].{e}"
+  "en": "I keep having nightmares that make{n}me moan in my sleep. Defeat [5{n}Succubi].{e}"
  },
  {
   "id": "0BF964",
@@ -441,7 +441,7 @@
   "box": "quest_body",
   "status": "done",
   "notes": "",
-  "en": "The body odor of the Scarab Mummy{n}pack reaches all the way outside.{n}Defeat [5 of the Scarab Mummy pack].{e}"
+  "en": "Those Scarab Mummies stink so bad I{n}can smell them from outside. Defeat{n}[5 Scarab Mummies].{e}"
  },
  {
   "id": "0BFAC8",
@@ -477,7 +477,7 @@
   "box": "quest_body",
   "status": "done",
   "notes": "",
-  "en": "They say suits of living armor{n}wander around night after night. I'm{n}scared, so defeat [5 Dragon God{n}Armors].{e}"
+  "en": "They say Armor Souls wander around{n}night after night. I'm scared, so{n}defeat [5 Dragon God Armors].{e}"
  },
  {
   "id": "0BFEF4",

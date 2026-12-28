@@ -10,7 +10,7 @@ import check_rom
 import iso9660
 from tbl import Table
 
-SCRIPT = build.ROOT / "script"
+SCRIPT = check_rom.ROOT / "script"  # build.py imports this module: use build only inside functions
 BOOT = "/PSP_GAME/SYSDIR/BOOT.BIN"
 SFO = "/PSP_GAME/PARAM.SFO"
 BIAS = 0x80

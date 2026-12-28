@@ -218,7 +218,7 @@
   "box": "town_dialogue",
   "status": "done",
   "notes": "",
-  "en": "\"I'll cough up my heart full of love for you!\"{e}"
+  "en": "\"I'll spit out my heart full of love for yooou!\"{e}"
  },
  {
   "id": "0ABB74",
@@ -283,7 +283,7 @@
   "box": "town_dialogue",
   "status": "done",
   "notes": "",
-  "en": "\"There's a reward for every quest you finish, and{n}some of them will help you on your adventure.\"{e}"
+  "en": "\"I've got a reward for every quest you finish,{n}including items to help on your adventure.\"{e}"
  },
  {
   "id": "0ABC98",

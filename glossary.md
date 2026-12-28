@@ -22,6 +22,7 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | JP | EN | max | notes | Avoid |
 |---|---|---|---|---|
 | ダン吉 | Dankichi | 12 | fat black beast bound to the hero's left arm; rude, vain, girl-crazy; オレ | Dan-kichi, Dankiti |
+| ブルジョアーノ・ダンピール・モホロキッチ | Bourgeoisano Danpeel Mohorokichi | | movies only; Dankichi's full name, bourgeois + Dan + kichi | |
 | メイディア | Maydia | 12 | shopkeeper; soft and polite to customers, ice-cold to Dankichi | Media, Medea |
 | サブリナ | Sabrina | 12 | the town's Elder, a young-looking woman; brisk, bossy, amused; アンタたち = the two of you | |
 | 裁判官 | Judge | 12 | judge of the dead; pompous archaic speech that collapses into bored chatter | |
@@ -31,6 +32,7 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 ## Places
 | JP | EN | max | notes | Avoid |
 |---|---|---|---|---|
+| 神墓 | Tomb of the Gods | | movies only; the ruin where Dankichi sleeps | |
 | 長老の家 | Elder's Home | 12 | the town plaque holds 12 cells | Elder's House |
 | アイテム倉庫 | Item Storage | 20 | tag: Storage | Warehouse |
 | 天空のダンジョン | Sky Dungeon | 30 | {s} form: Sky | |
@@ -122,7 +124,7 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | ムクロ盗っ人 | Bone Thief | 16 | | |
 | ムクロ追い剥ぎ | Bone Mugger | 16 | | |
 | ムクロ盗賊 | Bone Bandit | 16 | | |
-| サッキュバス | Succubus | 16 | | |
+| サッキュバス | Succubus / Succubi | 16 | | |
 | ラミア | Lamia | 16 | | |
 | エンプーサ | Empusa | 16 | | |
 | メデューサ | Medusa | 16 | | |
@@ -131,7 +133,7 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | 魔法使いの弟子 | Magic Apprentice | 16 | | |
 | ウィッチ | Witch | 16 | | |
 | 大魔女 | Grand Witch | 16 | | |
-| スカラベマミー | Scarab Mummy | 16 | | |
+| スカラベマミー | Scarab Mummy / Scarab Mummies | 16 | | |
 | アヌビスマミー | Anubis Mummy | 16 | | |
 | ファラオマミー | Pharaoh Mummy | 16 | | |
 | ヘルハウンド | Hellhound | 16 | | |

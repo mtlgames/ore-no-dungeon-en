@@ -1,7 +1,8 @@
 """check.py: the repo's one-command check (the pre-commit hook runs it). Runs its steps side by side, prints each
 step's result, exits 1 if any step fails.
 
-    python -X utf8 tools/check.py"""
+    python -X utf8 tools/check.py             tests and lint
+    python -X utf8 tools/check.py --build     and build/ore-no-dungeon_en.iso, read back"""
 import subprocess
 import sys
 from concurrent.futures import ThreadPoolExecutor
@@ -13,6 +14,13 @@ PY = [sys.executable, "-X", "utf8"]
 
 def steps():
     yield "dump", PY + ["tools/check_rom.py"]
+    yield "lint", PY + ["tools/batches.py", "lint"]
+    yield "textures", PY + ["tools/gfx.py", "check"]
+    yield "movies", PY + ["tools/movie.py", "check"]
+    yield "polish list", PY + ["-c", r"import re; assert not re.search(r'^\s*- \[ \]', "
+                                     "open('docs/polish.md', encoding='utf-8').read(), re.M), 'open items'"]
+    if "--build" in sys.argv:
+        yield "English disc", PY + ["tools/build.py"]
     for test in sorted((ROOT / "tests").glob("test_*.py")):
         yield test.name, PY + ["-m", "pytest", "-q", "-p", "no:cacheprovider", str(test)]
 

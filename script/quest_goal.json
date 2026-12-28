@@ -561,7 +561,7 @@
   "box": "quest_goal",
   "status": "done",
   "notes": "",
-  "en": "* Do [10 spits]{e}"
+  "en": "* Use [Spit 10 times]{e}"
  },
  {
   "id": "0C0870",
@@ -681,7 +681,7 @@
   "box": "quest_goal",
   "status": "done",
   "notes": "",
-  "en": "* Do [100 spits]{e}"
+  "en": "* Use [Spit 100 times]{e}"
  },
  {
   "id": "0C1658",

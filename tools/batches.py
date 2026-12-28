@@ -26,6 +26,7 @@ Batch TSV: id, speaker, form, limit, JP. Output: work/tl/bNNN.out.tsv, id<TAB>En
 (or bNNN.out.json, one {"id": "English"} object in the same order).
 """
 import csv
+import functools
 import hashlib
 import json
 import re
@@ -210,12 +211,17 @@ def story(synopsis):
             out.append((heading, []))
             for g in line.split(":", 1)[1].split():
                 for path in sorted(SCRIPT.glob(g)):
+                    if path.suffix == ".tsv":  # movie captions: key, jp, en
+                        out[-1][1].extend({"id": k, "jp": jp, "en": en} for k, jp, en in
+                                          (r.split("\t") for r in path.read_text(encoding="utf-8").splitlines()[1:]))
+                        continue
                     out[-1][1].extend(dict(e, speaker=speakers().get(e["id"], ""))
                                       for e in json.loads(path.read_text(encoding="utf-8"))
                                       if e["status"] in ("todo", "done"))
     return out
 
 
+@functools.cache  # reads the disc
 def speakers():
     """{id: name} from the portrait number in the game's message records."""
     names = {1: "Dankichi", 2: "Maydia", 3: "Sabrina", 4: "Judge"}

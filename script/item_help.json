@@ -621,7 +621,7 @@
   "box": "item_help",
   "status": "done",
   "notes": "",
-  "en": "Makes the traps on this floor easier to escape."
+  "en": "Helps you avoid the traps on this floor."
  },
  {
   "id": "0C43DC",
@@ -741,7 +741,7 @@
   "box": "item_help",
   "status": "done",
   "notes": "",
-  "en": "An expensive treasure. (It sells for quite a price.)"
+  "en": "A valuable treasure. (It sells for quite a price.)"
  },
  {
   "id": "0C4B84",
@@ -753,7 +753,7 @@
   "box": "item_help",
   "status": "done",
   "notes": "",
-  "en": "An expensive treasure. (It sells for quite a price.)"
+  "en": "A valuable treasure. (It sells for quite a price.)"
  },
  {
   "id": "0C4C48",
@@ -765,7 +765,7 @@
   "box": "item_help",
   "status": "done",
   "notes": "",
-  "en": "An expensive treasure. (It sells for quite a price.)"
+  "en": "A valuable treasure. (It sells for quite a price.)"
  },
  {
   "id": "0C4D0C",
@@ -777,7 +777,7 @@
   "box": "item_help",
   "status": "done",
   "notes": "",
-  "en": "An expensive treasure. (It sells for quite a price.)"
+  "en": "A valuable treasure. (It sells for quite a price.)"
  },
  {
   "id": "0C4DD0",
@@ -789,7 +789,7 @@
   "box": "item_help",
   "status": "done",
   "notes": "",
-  "en": "An expensive treasure. (It sells for quite a price.)"
+  "en": "A valuable treasure. (It sells for quite a price.)"
  },
  {
   "id": "0C4E94",
@@ -801,7 +801,7 @@
   "box": "item_help",
   "status": "done",
   "notes": "",
-  "en": "An expensive treasure. (It sells for quite a price.)"
+  "en": "A valuable treasure. (It sells for quite a price.)"
  },
  {
   "id": "0C4F58",
@@ -813,7 +813,7 @@
   "box": "item_help",
   "status": "done",
   "notes": "",
-  "en": "An expensive treasure. (It sells for quite a price.)"
+  "en": "A valuable treasure. (It sells for quite a price.)"
  },
  {
   "id": "0C501C",
@@ -825,7 +825,7 @@
   "box": "item_help",
   "status": "done",
   "notes": "",
-  "en": "An expensive treasure. (It sells for quite a price.)"
+  "en": "A valuable treasure. (It sells for quite a price.)"
  },
  {
   "id": "0C50E0",
@@ -837,7 +837,7 @@
   "box": "item_help",
   "status": "done",
   "notes": "",
-  "en": "An expensive treasure. (It sells for quite a price.)"
+  "en": "A valuable treasure. (It sells for quite a price.)"
  },
  {
   "id": "0C51A4",
@@ -849,7 +849,7 @@
   "box": "item_help",
   "status": "done",
   "notes": "",
-  "en": "An expensive treasure. (It sells for quite a price.)"
+  "en": "A valuable treasure. (It sells for quite a price.)"
  },
  {
   "id": "0C5268",
@@ -861,7 +861,7 @@
   "box": "item_help",
   "status": "done",
   "notes": "",
-  "en": "An expensive treasure. (It sells for quite a price.)"
+  "en": "A valuable treasure. (It sells for quite a price.)"
  },
  {
   "id": "0C532C",
@@ -873,7 +873,7 @@
   "box": "item_help",
   "status": "done",
   "notes": "",
-  "en": "An expensive treasure. (It sells for quite a price.)"
+  "en": "A valuable treasure. (It sells for quite a price.)"
  },
  {
   "id": "0C53F0",
@@ -885,7 +885,7 @@
   "box": "item_help",
   "status": "done",
   "notes": "",
-  "en": "An expensive treasure. (It sells for quite a price.)"
+  "en": "A valuable treasure. (It sells for quite a price.)"
  },
  {
   "id": "0C54B4",
@@ -897,7 +897,7 @@
   "box": "item_help",
   "status": "done",
   "notes": "",
-  "en": "An expensive treasure. (It sells for quite a price.)"
+  "en": "A valuable treasure. (It sells for quite a price.)"
  },
  {
   "id": "0C5578",
@@ -909,7 +909,7 @@
   "box": "item_help",
   "status": "done",
   "notes": "",
-  "en": "An expensive treasure. (It sells for quite a price.)"
+  "en": "A valuable treasure. (It sells for quite a price.)"
  },
  {
   "id": "0C563C",
@@ -921,7 +921,7 @@
   "box": "item_help",
   "status": "done",
   "notes": "",
-  "en": "An expensive treasure. (It sells for quite a price.)"
+  "en": "A valuable treasure. (It sells for quite a price.)"
  },
  {
   "id": "0C5700",
@@ -933,7 +933,7 @@
   "box": "item_help",
   "status": "done",
   "notes": "",
-  "en": "An expensive treasure. (It sells for quite a price.)"
+  "en": "A valuable treasure. (It sells for quite a price.)"
  },
  {
   "id": "0C57C4",
@@ -945,7 +945,7 @@
   "box": "item_help",
   "status": "done",
   "notes": "",
-  "en": "An expensive treasure. (It sells for quite a price.)"
+  "en": "A valuable treasure. (It sells for quite a price.)"
  },
  {
   "id": "0C5888",
@@ -957,7 +957,7 @@
   "box": "item_help",
   "status": "done",
   "notes": "",
-  "en": "An expensive treasure. (It sells for quite a price.)"
+  "en": "A valuable treasure. (It sells for quite a price.)"
  },
  {
   "id": "0C594C",
@@ -4017,7 +4017,7 @@
   "box": "item_help",
   "status": "done",
   "notes": "",
-  "en": "Shield: defense 28. Weakens ice-element attacks. (Lv. 2)"
+  "en": "Shield: defense 28. Weakens normal ice-element attacks. (Lv. 2)"
  },
  {
   "id": "0D1C88",
@@ -4029,7 +4029,7 @@
   "box": "item_help",
   "status": "done",
   "notes": "",
-  "en": "Shield: defense 28. Weakens thunder-element attacks. (Lv. 2)"
+  "en": "Shield: defense 28. Weakens normal thunder-element attacks. (Lv. 2)"
  },
  {
   "id": "0D1D4C",
@@ -4041,7 +4041,7 @@
   "box": "item_help",
   "status": "done",
   "notes": "",
-  "en": "Shield: defense 28. Weakens poison-element attacks. (Lv. 2)"
+  "en": "Shield: defense 28. Weakens normal poison-element attacks. (Lv. 2)"
  },
  {
   "id": "0D1E10",
@@ -4053,7 +4053,7 @@
   "box": "item_help",
   "status": "done",
   "notes": "",
-  "en": "Shield: defense 28. Weakens fire-element attacks. (Lv. 2)"
+  "en": "Shield: defense 28. Weakens normal fire-element attacks. (Lv. 2)"
  },
  {
   "id": "0D1ED4",
@@ -4137,7 +4137,7 @@
   "box": "item_help",
   "status": "done",
   "notes": "",
-  "en": "Shield: defense 35. Weakens iron-element attacks. (Lv. 2)"
+  "en": "Shield: defense 35. Weakens normal iron-element attacks. (Lv. 2)"
  },
  {
   "id": "0D2430",
@@ -5061,7 +5061,7 @@
   "box": "item_help",
   "status": "done",
   "notes": "",
-  "en": "It can be lit."
+  "en": "It lights up."
  },
  {
   "id": "0D5F24",
@@ -5205,7 +5205,7 @@
   "box": "item_help",
   "status": "done",
   "notes": "",
-  "en": "Inhales one spell."
+  "en": "You inhale one spell."
  },
  {
   "id": "0D6854",

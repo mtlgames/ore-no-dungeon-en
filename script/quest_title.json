@@ -57,7 +57,7 @@
   "box": "quest_title",
   "status": "done",
   "notes": "",
-  "en": "Mushroom Revenge{e}"
+  "en": "Mushroom Rematch{e}"
  },
  {
   "id": "0BCDE8",
@@ -393,7 +393,7 @@
   "box": "quest_title",
   "status": "done",
   "notes": "",
-  "en": "The Elder's Blood Is Sucked{e}"
+  "en": "The Elder, Drained of Blood{e}"
  },
  {
   "id": "0BF4D8",
@@ -405,7 +405,7 @@
   "box": "quest_title",
   "status": "done",
   "notes": "",
-  "en": "Mow Down the Evil Faith!{e}"
+  "en": "Stamp Out the Evil Faith!{e}"
  },
  {
   "id": "0BF63C",
@@ -513,7 +513,7 @@
   "box": "quest_title",
   "status": "done",
   "notes": "",
-  "en": "Money Raising{e}"
+  "en": "Collecting Money{e}"
  },
  {
   "id": "0C02C0",

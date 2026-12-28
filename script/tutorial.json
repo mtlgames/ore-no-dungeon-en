@@ -23,7 +23,7 @@
   "box": "tutorial",
   "status": "done",
   "notes": "",
-  "en": "- Combat Basics 2 -{n}'Three-Way Combat'{n}[Attack], [Guard] and [Spit] work in a{n}three-way relation, like{n}rock-paper-scissors.{e}"
+  "en": "- Combat Basics 2 -{n}'Three-Way Combat'{n}[Attack], [Guard] and [Spit] work like{n}rock-paper-scissors: a three-way{n}standoff.{e}"
  },
  {
   "id": "0AEF30",
@@ -75,7 +75,7 @@
   "box": "tutorial",
   "status": "done",
   "notes": "",
-  "en": "- Combat Basics 6 -{n}'Durability'{n}Weapons and shields have [durability].{n}Hitting monsters with a weapon or{n}guarding with a shield wears it down. At{n}zero, the equipment breaks.{e}"
+  "en": "- Combat Basics 6 -{n}'Durability'{n}Weapons and shields have [durability].{n}Weapons lose it when you hit monsters,{n}shields when they block attacks. At{n}zero, the equipment breaks.{e}"
  },
  {
   "id": "0AF294",
@@ -153,7 +153,7 @@
   "box": "tutorial",
   "status": "done",
   "notes": "",
-  "en": "- Traps 2 -{n}'Trap Roulette'{n}Some traps spin a roulette when you step{n}on them. [SAFE] disarms the trap. [OUT]{n}sets it off, and it hurts you or does{n}whatever it does.{e}"
+  "en": "- Traps 2 -{n}'Trap Roulette'{n}Some traps spin a roulette when you step{n}on them. [SAFE] disarms the trap. [OUT]{n}sets it off, dealing damage or applying{n}its effect.{e}"
  },
  {
   "id": "0AF684",
@@ -166,7 +166,7 @@
   "box": "tutorial",
   "status": "done",
   "notes": "",
-  "en": "- Traps 3 -{n}'Breaking Traps'{n}You can break a visible floor trap by{n}hitting it with an [axe] weapon. It's a{n}good idea to break the ones in your way.{e}"
+  "en": "- Traps 3 -{n}'Breaking Traps'{n}You can break a visible floor trap by{n}hitting it with an [axe]. It's a good{n}idea to break the ones in your way.{e}"
  },
  {
   "id": "0AF72C",
@@ -309,7 +309,7 @@
   "box": "tutorial",
   "status": "done",
   "notes": "",
-  "en": "- Combining 2 -{n}'Combining Materials'{n}Combining can make the [Materials] you{n}need to build a dungeon. To make one,{n}combine two of the same monster or two{n}of the same trap.{e}"
+  "en": "- Combining 2 -{n}'Combining Materials'{n}To make the [Materials] that dungeons{n}are built from, combine a matching pair,{n}such as two of the same monster or two{n}of the same trap.{e}"
  },
  {
   "id": "0AFED4",
@@ -387,7 +387,7 @@
   "box": "tutorial",
   "status": "done",
   "notes": "",
-  "en": "- My Dungeon 4 -{n}'Materials 3'{n}Fit a [monster M] into the [Boss M] spot{n}and a Boss appears. A Boss has a level.{n}Spit monsters of its own kind at it to{n}make it stronger.{e}"
+  "en": "- My Dungeon 4 -{n}'Materials 3'{n}Fit a [monster M] into the [Boss M] spot{n}and a Boss, stronger than normal{n}monsters, appears. Spit monsters of its{n}own kind at it to raise its level.{e}"
  },
  {
   "id": "0B03C4",

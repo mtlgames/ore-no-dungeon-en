@@ -93,7 +93,7 @@
   "box": "riddle",
   "status": "done",
   "notes": "",
-  "en": "A Bone Footman with a spring in his step.{e}"
+  "en": "A light-footed Bone Footman.{e}"
  },
  {
   "id": "0DFAB4",
@@ -273,7 +273,7 @@
   "box": "riddle",
   "status": "done",
   "notes": "",
-  "en": "Offense is the best defense.{n}No treasure until you prove it.{e}"
+  "en": "Offense is the best defense.{n}Explain it or get no treasure.{e}"
  },
  {
   "id": "0E04C8",
@@ -345,7 +345,7 @@
   "box": "riddle",
   "status": "done",
   "notes": "",
-  "en": "Now, Bone Samurai, a fair and square duel!!{e}"
+  "en": "Duel the Bone Samurai, fair and square!!{e}"
  },
  {
   "id": "0E08D0",
@@ -405,7 +405,7 @@
   "box": "riddle",
   "status": "done",
   "notes": "",
-  "en": "What's the bandit's is mine.{e}"
+  "en": "The bandit's loot is my loot.{e}"
  },
  {
   "id": "0E0C2C",
@@ -609,7 +609,7 @@
   "box": "riddle",
   "status": "done",
   "notes": "",
-  "en": "Run into the rolling boulder{n}as if you want to die.{e}"
+  "en": "Run into the rolling boulder{n}like your life depends on it.{e}"
  },
  {
   "id": "0E1798",

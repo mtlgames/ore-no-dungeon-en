@@ -9,7 +9,7 @@ import build  # noqa: E402
 
 def test_identity(tmp_path):
     rebuilt = tmp_path / "identity.iso"
-    build.build(rebuilt)
+    build.identity(rebuilt)
     assert rebuilt.stat().st_size == build.ISO.stat().st_size
     with build.ISO.open("rb") as original, rebuilt.open("rb") as result:
         while chunk := original.read(1024 * 1024):
@@ -28,7 +28,7 @@ def test_build_writes_unpacked_files(tmp_path, monkeypatch):
     files[path] = bytes(range(48))
     monkeypatch.setattr(build, "unpack", lambda: files)
     rebuilt = tmp_path / "edited.iso"
-    build.build(rebuilt)
+    build.identity(rebuilt)
     with rebuilt.open("rb") as disc:
         disc.seek(27 * 2048)
         assert disc.read(48) == files[path]

@@ -2,7 +2,6 @@
 import argparse
 import json
 import re
-import struct
 import subprocess
 import sys
 import tempfile
@@ -12,6 +11,7 @@ import build
 import check_rom
 import engine
 import extract
+import insert
 import iso9660
 import latin
 import windows
@@ -85,44 +85,7 @@ def marker(r):
 
 
 def prepare(files):
-    boot = bytearray(files[extract.BOOT])
-    extra = latin.bitmaps()
-    engine.patch(boot)
-    index = {}
-    for r in rows():
-        key = r["id"]
-        text = marker(r)
-        if r["codec"] == "utf8":
-            sfo = bytearray(files[extract.SFO])
-            pos, size = extract.title_slot(sfo)
-            sfo[pos:pos + size] = text.encode().ljust(size, b"\0")
-            for i in range(extract.word(sfo, 16)):
-                header = 20 + i * 16
-                if extract.word(sfo, header + 12) + extract.word(sfo, 12) == pos:
-                    engine.put(sfo, header + 4, len(text) + 1)
-            files[extract.SFO] = sfo
-            continue
-        raw = (text.encode() if r["box"].startswith("save_") and r["box"] != "save_prompt"
-               else encode(text))
-        pos = int(key, 16)
-        if len(raw) <= r["max"]:
-            boot[pos:pos + r["max"] + 1] = raw.ljust(r["max"] + 1, b"\0")
-            target = pos - 128
-        else:
-            if "ptr" not in r:
-                raise ValueError((key, text, r["max"]))
-            target = engine.BASE + len(extra)
-            extra.extend(raw + b"\0")
-            extra.extend(bytes(-len(extra) % 4))
-            for ref in r["ptr"]:
-                if isinstance(ref, str):
-                    engine.put(boot, int(ref, 16), target)
-                else:
-                    hi, lo = (int(x, 16) for x in ref)
-                    struct.pack_into("<H", boot, hi, (target + 32768) >> 16)
-                    struct.pack_into("<H", boot, lo, target & 65535)
-        index[key] = target
-    return engine.extend(boot, extra), index
+    return insert.link(files, ((r, marker(r)) for r in rows()))
 
 
 def make():

@@ -205,7 +205,7 @@
   "box": "elder_dialogue",
   "status": "done",
   "notes": "",
-  "en": "\"[Hippo] may sound like the start of [hypocrite],{n}yet the beast itself is quite sincere, is it not?\"{e}"
+  "en": "\"A [hippo] has a thick hide, yet it is no{n}[thickhead]. A clever beast, is it not?\"{e}"
  },
  {
   "id": "0ACD4C",
@@ -218,7 +218,7 @@
   "box": "elder_dialogue",
   "status": "done",
   "notes": "",
-  "en": "\"You too: do not be a [hypocrite]. Be a [hippo].\"{e}"
+  "en": "\"You too: be a [hippo], never a [thickhead].\"{e}"
  },
  {
   "id": "0ACD78",
@@ -257,7 +257,7 @@
   "box": "elder_dialogue",
   "status": "done",
   "notes": "",
-  "en": "\"Or is it this face of mine that turns your stomach?\"{e}"
+  "en": "\"Or has this face of mine made your head swim?\"{e}"
  },
  {
   "id": "0ACE0C",
@@ -309,7 +309,7 @@
   "box": "elder_dialogue",
   "status": "done",
   "notes": "",
-  "en": "\"But of course! That is what they call grown-up circumstances!\"{e}"
+  "en": "\"But of course! We adults call that 'business reasons'!\"{e}"
  },
  {
   "id": "0ACEC4",
@@ -439,7 +439,7 @@
   "box": "elder_dialogue",
   "status": "done",
   "notes": "",
-  "en": "\"......You really do stick at it, don't you?\"{e}"
+  "en": "\"......My, how you do persevere.\"{e}"
  },
  {
   "id": "0AD17C",
@@ -517,7 +517,7 @@
   "box": "elder_dialogue",
   "status": "done",
   "notes": "",
-  "en": "\"......You regret it, don't you?\"{e}"
+  "en": "\"......You regret it, do you not?\"{e}"
  },
  {
   "id": "0AD298",
@@ -543,7 +543,7 @@
   "box": "elder_dialogue",
   "status": "done",
   "notes": "",
-  "en": "\"And now, to turn this conversation 360 degrees......{n}Well, that is a full circle, so nothing changes.\"{e}"
+  "en": "\"And now, to turn this conversation 360 degrees......{n}Well, at 360 degrees, the subject stays the same.\"{e}"
  },
  {
   "id": "0AD304",
@@ -649,7 +649,7 @@
   "box": "elder_dialogue",
   "status": "done",
   "notes": "",
-  "en": "\"However, all memory of the life you led before,{n}and of your time in this world, will fade.\"{e}"
+  "en": "\"However, you will lose all memory of the life you led before,{n}and of your time in this world.\"{e}"
  },
  {
   "id": "0AD508",
@@ -779,7 +779,7 @@
   "box": "elder_dialogue",
   "status": "done",
   "notes": "",
-  "en": "\"Either way, work hard at building an even more brutal My Dungeon.\"{e}"
+  "en": "\"Either way, strive to make My Dungeon more fiendish still.\"{e}"
  },
  {
   "id": "0AD74C",
@@ -818,7 +818,7 @@
   "box": "elder_dialogue",
   "status": "done",
   "notes": "",
-  "en": "\"Believe in yourself! Polish yourself as you{n}polish your dungeon! Revel in your spare time!\"{e}"
+  "en": "\"Believe in yourself! Polish yourself and your{n}dungeon! Have far too much time on your hands!\"{e}"
  },
  {
   "id": "0AD800",

@@ -137,7 +137,7 @@
   "box": "messages",
   "status": "done",
   "notes": "",
-  "en": "Dodged it!{n}The trap has been disarmed.{e}"
+  "en": "Dodged it!{n}The trap was disarmed.{e}"
  },
  {
   "id": "0AC244",
@@ -241,7 +241,7 @@
   "box": "messages",
   "status": "done",
   "notes": "",
-  "en": "The Stock Items are full. Nothing more can be inhaled.{e}"
+  "en": "Stock is full. Can't inhale any more items.{e}"
  },
  {
   "id": "0AC334",
@@ -683,7 +683,7 @@
   "box": "messages",
   "status": "done",
   "notes": "",
-  "en": "Choose what to set.{e}"
+  "en": "Choose a location to set.{e}"
  },
  {
   "id": "0AC82C",
@@ -865,7 +865,7 @@
   "box": "messages",
   "status": "done",
   "notes": "",
-  "en": "Your defense rose to 1.5 times.{e}"
+  "en": "Your defense rose by 50%.{e}"
  },
  {
   "id": "0AD904",
@@ -1021,7 +1021,7 @@
   "box": "messages",
   "status": "done",
   "notes": "",
-  "en": "The slot has been restocked.{e}"
+  "en": "The slot was restocked.{e}"
  },
  {
   "id": "0ADA74",
@@ -1086,7 +1086,7 @@
   "box": "messages",
   "status": "done",
   "notes": "",
-  "en": "The Trap Roulette is now easier to dodge.{e}"
+  "en": "The Trap Roulette is now easier to beat.{e}"
  },
  {
   "id": "0ADB54",
@@ -1112,7 +1112,7 @@
   "box": "messages",
   "status": "done",
   "notes": "",
-  "en": "{m} has been blinded.{e}"
+  "en": "{m} was blinded.{e}"
  },
  {
   "id": "0ADB84",
@@ -1164,7 +1164,7 @@
   "box": "messages",
   "status": "done",
   "notes": "",
-  "en": "Your attack is now 10 times higher when near death.{e}"
+  "en": "Your attack is now 10 times normal when near death.{e}"
  },
  {
   "id": "0ADBFC",
@@ -1450,7 +1450,7 @@
   "box": "messages",
   "status": "done",
   "notes": "",
-  "en": "\"Well, I expect it'll be rough. That's{n}why the town has places to back you up.\"{e}"
+  "en": "\"Well, I expect it'll be rough. That's why{n}the town has places set up to help you.\"{e}"
  },
  {
   "id": "0AE184",
@@ -1541,7 +1541,7 @@
   "box": "messages",
   "status": "done",
   "notes": "",
-  "en": "\"[My Dungeon], where you can build a{n}dungeon of your own or trade them.\"{e}"
+  "en": "\"[My Dungeon], where you can build and trade dungeons of your own.\"{e}"
  },
  {
   "id": "0AE2DC",
@@ -1554,7 +1554,7 @@
   "box": "messages",
   "status": "done",
   "notes": "",
-  "en": "\"[Save / Load], which remembers how far you've played.\"{e}"
+  "en": "\"[Save / Load], which records your progress.\"{e}"
  },
  {
   "id": "0AE310",
@@ -1580,7 +1580,7 @@
   "box": "messages",
   "status": "done",
   "notes": "",
-  "en": "\"Start by trying the trial of the [Sky Dungeon].\"{e}"
+  "en": "\"Start with the trial of the [Sky Dungeon].\"{e}"
  },
  {
   "id": "0AE398",
@@ -1775,7 +1775,7 @@
   "box": "messages",
   "status": "done",
   "notes": "",
-  "en": "Zooms in the screen while exploring a dungeon.{e}"
+  "en": "Zooms in while you explore a dungeon.{e}"
  },
  {
   "id": "0AE688",
@@ -2139,7 +2139,7 @@
   "box": "messages",
   "status": "done",
   "notes": "",
-  "en": "You knocked back the attack of {m}!{n}{m} is stunned and can't move.{e}"
+  "en": "You knocked back the attack of {m}!{n}{m} is numb and can't move.{e}"
  },
  {
   "id": "0AEB6C",
@@ -2230,7 +2230,7 @@
   "box": "messages",
   "status": "done",
   "notes": "",
-  "en": "{p} is reversed and can't move properly!{e}"
+  "en": "The reversal threw off {p}'s movements!{e}"
  },
  {
   "id": "0AEC48",
@@ -2243,7 +2243,7 @@
   "box": "messages",
   "status": "done",
   "notes": "",
-  "en": "The shield's power blocked the blinding.{e}"
+  "en": "The shield's power prevented blindness.{e}"
  },
  {
   "id": "0AEC64",
@@ -2386,7 +2386,7 @@
   "box": "messages",
   "status": "done",
   "notes": "",
-  "en": "A Material that makes a Boss, stronger{n}than any monster, appear in the dungeon.{e}"
+  "en": "A Material that adds a Boss, stronger{n}than normal monsters, to the dungeon.{e}"
  },
  {
   "id": "0B049C",
@@ -2477,7 +2477,7 @@
   "box": "messages",
   "status": "done",
   "notes": "",
-  "en": "The blinding wore off. You can see again.{e}"
+  "en": "The blindness wore off. You can see again.{e}"
  },
  {
   "id": "0B05A4",
@@ -2776,7 +2776,7 @@
   "box": "messages",
   "status": "done",
   "notes": "",
-  "en": "Only found players who are already renting.{e}"
+  "en": "Only found players you've already lent dungeons to.{e}"
  },
  {
   "id": "0B0990",
@@ -2894,7 +2894,7 @@
   "box": "messages",
   "status": "done",
   "notes": "",
-  "en": "The Plate doesn't fit in the{n}area. Please set it again.{e}"
+  "en": "The Plate extends beyond the area.{n}Please reposition it.{e}"
  },
  {
   "id": "0B1764",
@@ -2933,7 +2933,7 @@
   "box": "messages",
   "status": "done",
   "notes": "",
-  "en": "{p} passed out.{n}The monsters stripped you bare.{e}"
+  "en": "{p} passed out.{n}The monsters took every last item.{e}"
  },
  {
   "id": "0B17E4",
@@ -3115,7 +3115,7 @@
   "box": "messages",
   "status": "done",
   "notes": "",
-  "en": "You have no items to combine.{e}"
+  "en": "There are no items to combine.{e}"
  },
  {
   "id": "0B19C4",
@@ -3284,7 +3284,7 @@
   "box": "messages",
   "status": "done",
   "notes": "",
-  "en": "Days left until the deadline: {d}{n}Do your best on the Rival's Dungeon.{e}"
+  "en": "Days left until the deadline: {d}!{n}Do your best to clear Rival's Dungeon.{e}"
  },
  {
   "id": "0B1BE8",
@@ -3349,7 +3349,7 @@
   "box": "messages",
   "status": "done",
   "notes": "",
-  "en": "Edit the Materials placed on the Plates.{e}"
+  "en": "Edit Material placement on the Plates.{e}"
  },
  {
   "id": "0B1D20",
@@ -3520,7 +3520,7 @@
   "box": "messages",
   "status": "done",
   "notes": "",
-  "en": "The storage is now at its largest.{n}It can't be expanded any further.{e}"
+  "en": "Storage is now at maximum capacity.{n}It can't be expanded any further.{e}"
  },
  {
   "id": "0B1F6C",
@@ -3572,7 +3572,7 @@
   "box": "messages",
   "status": "done",
   "notes": "",
-  "en": "You have this equipped. Is that OK?{n}{ask}{e}"
+  "en": "This is equipped. Proceed anyway?{n}{ask}{e}"
  },
  {
   "id": "0B2040",
@@ -3598,7 +3598,7 @@
   "box": "messages",
   "status": "done",
   "notes": "",
-  "en": "Move the items you choose and put{n}what you throw away under Drop.{e}"
+  "en": "Move the selected items and{n}put unwanted ones in Drop.{e}"
  },
  {
   "id": "0B20B0",
@@ -3715,7 +3715,7 @@
   "box": "messages",
   "status": "done",
   "notes": "",
-  "en": "Your defense rose to 1.5 times.{e}"
+  "en": "Your defense rose by 50%.{e}"
  },
  {
   "id": "0B21D0",
@@ -3923,7 +3923,7 @@
   "box": "messages",
   "status": "done",
   "notes": "",
-  "en": "The Trap Roulette is{n}now easier to dodge.{e}"
+  "en": "The Trap Roulette is now easier to beat.{e}"
  },
  {
   "id": "0B23F0",
@@ -3949,7 +3949,7 @@
   "box": "messages",
   "status": "done",
   "notes": "",
-  "en": "{m} has been blinded.{e}"
+  "en": "{m} was blinded.{e}"
  },
  {
   "id": "0B2424",
@@ -3988,7 +3988,7 @@
   "box": "messages",
   "status": "done",
   "notes": "",
-  "en": "Your attack is now 10 times{n}higher when near death.{e}"
+  "en": "Your attack is now 10 times{n}normal when near death.{e}"
  },
  {
   "id": "0B2488",
@@ -4144,7 +4144,7 @@
   "box": "messages",
   "status": "done",
   "notes": "",
-  "en": "You leveled down by {d}.{e}"
+  "en": "Your level fell by {d}.{e}"
  },
  {
   "id": "0B25B8",
