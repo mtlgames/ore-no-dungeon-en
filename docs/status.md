@@ -2,11 +2,15 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 1. Research and recon, not started (phase 0 setup done 2026-12-27). No build yet.
-- **Done:** repo wired (pre-commit hook, `rom.sha1`, `tools/check.py`, `tools/routes/boot.txt`), emulators fetched, headless
-  boot and input proven on the original, guard hook active in Claude Code. First look at the disc: `docs/re/README.md`.
-- **Next:** phase 1. Search for earlier patches, trace the text reader
-  (suspected inline `n`/`e` control codes), decode `data.pck`, survey graphics text into `docs/re/graphics.md`.
+- **Phase:** 2. Debug tool, not started (phases 0-1 done). No build yet.
+- **Done:** recon in `docs/re/` (text engine, data.pck and texture format, graphics-text survey). `tools/pckimg.py`
+  dumps every data.pck image to `work/gfx/pck/` (`work/` is rebuilt from the ISO; unpack with `iso9660.py x`).
+  No earlier patch found (web search 2026-12-28).
+- **Next:** phase 2: find the scene/state variables in BOOT.BIN and write warps (`tools/debug/scenes.tsv`,
+  `scene_states.py`), including a string viewer; confirm the draw routine (0x2d25c) with a breakpoint while there.
+- **Big items later:** single-byte VWF text patch (text.md); 5 story movies with Japanese burned into the video
+  (graphics.md), need video re-encode; 64-byte fixed name slots.
 - **Open bugs:** none.
 - **Waiting on the user:** nothing blocking. Non-blocking: keyboard input in the windowed emulator (`tools/ppsspp/`) is
-  unverified, because testing it takes over the screen. The window opens and runs the game; press Space (Start) on the title once.
+  unverified, because testing it takes over the screen. The window opens and runs the game; press Space (Start) on the
+  title once.
