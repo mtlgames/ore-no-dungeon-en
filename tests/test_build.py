@@ -81,9 +81,15 @@ def test_every_string_is_reachable(built):
             continue
         at = int(row["id"], 16)
         if "ptr" in row:
-            home = [t for t, sites in refs.items() if sites == row["ptr"]]
+            ptr = row["ptr"]
+            if row["id"] == "0B0D64":  # the plaque gets its own word
+                plaque = extract.word(elf, insert.PLAQUE) + engine.BIAS
+                assert elf[plaque:elf.index(0, plaque)] == insert.raw(row, "Item")
+                ptr = ptr[1:]
+            home = [t for t, sites in refs.items() if sites == ptr]
             assert len(home) == 1, row["id"]
             at = home[0]
         assert elf[at:elf.index(0, at)] == insert.raw(row, text), row["id"]
+        assert b"{" not in insert.raw(row, text), row["id"]  # a {token} would show on screen
         seen += 1
     assert seen == 2464

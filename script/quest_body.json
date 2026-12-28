@@ -189,7 +189,7 @@
   "box": "quest_body",
   "status": "done",
   "notes": "",
-  "en": "I set some traps against burglars,{n}but I forgot where I put them. It's{n}not safe, so bring me the [Eyes for{n}Traps].{e}"
+  "en": "I set some traps against burglars,{n}but I forgot where I put them. It's{n}not safe, so bring me the{n}[Eyes for Traps].{e}"
  },
  {
   "id": "0BDD94",
@@ -237,7 +237,7 @@
   "box": "quest_body",
   "status": "done",
   "notes": "",
-  "en": "I want to wear perfume and be even{n}more charming. Bring me some [Luxury{n}Perfume].{e}"
+  "en": "I want to wear perfume and be even{n}more charming. Bring me some{n}[Luxury Perfume].{e}"
  },
  {
   "id": "0BE324",
@@ -345,7 +345,7 @@
   "box": "quest_body",
   "status": "done",
   "notes": "",
-  "en": "There's been a huge outbreak of{n}Slimes all over town. Defeat [5{n}Slimes].{e}"
+  "en": "There's been a huge outbreak of{n}Slimes all over town. Defeat{n}[5 Slimes].{e}"
  },
  {
   "id": "0BEFA8",
@@ -369,7 +369,7 @@
   "box": "quest_body",
   "status": "done",
   "notes": "",
-  "en": "The croaking of a Ball Frog is so{n}loud I can't sleep. Defeat the [Ball{n}Frog].{e}"
+  "en": "The croaking of a Ball Frog is so{n}loud I can't sleep. Defeat the{n}[Ball Frog].{e}"
  },
  {
   "id": "0BF270",
@@ -429,7 +429,7 @@
   "box": "quest_body",
   "status": "done",
   "notes": "",
-  "en": "I keep having nightmares that make{n}me moan in my sleep. Defeat [5{n}Succubi].{e}"
+  "en": "I keep having nightmares that make{n}me moan in my sleep. Defeat{n}[5 Succubi].{e}"
  },
  {
   "id": "0BF964",

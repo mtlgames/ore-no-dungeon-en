@@ -23,7 +23,7 @@
   "box": "tutorial",
   "status": "done",
   "notes": "",
-  "en": "- Combat Basics 2 -{n}'Three-Way Combat'{n}[Attack], [Guard] and [Spit] work like{n}rock-paper-scissors: a three-way{n}standoff.{e}"
+  "en": "- Combat Basics 2 -{n}'Three-Way Combat'{n}[Attack], [Guard] and [Spit] work like{n}rock-paper-scissors:{n}a three-way standoff.{e}"
  },
  {
   "id": "0AEF30",
@@ -36,7 +36,7 @@
   "box": "tutorial",
   "status": "done",
   "notes": "",
-  "en": "- Combat Basics 3 -{n}'Three-Way Rules'{n}* [Attack] beats [Spit] but loses to{n}[Guard].{n}* [Guard] beats [Attack] but loses to{n}[Spit].{n}* [Spit] beats [Guard] but loses to{n}[Attack].{e}"
+  "en": "- Combat Basics 3 -{n}'Three-Way Rules'{n}* [Attack] beats [Spit]{n}  but loses to [Guard].{n}* [Guard] beats [Attack]{n}  but loses to [Spit].{n}* [Spit] beats [Guard]{n}  but loses to [Attack].{e}"
  },
  {
   "id": "0AF008",
@@ -192,7 +192,7 @@
   "box": "tutorial",
   "status": "done",
   "notes": "",
-  "en": "- Inhaling 2 -{n}'What You Can Inhale'{n}In a dungeon you can inhale [monsters],{n}[traps], [chests] and [enemy special{n}attacks].{e}"
+  "en": "- Inhaling 2 -{n}'What You Can Inhale'{n}In a dungeon you can inhale [monsters],{n}[traps], [chests] and{n}[enemy special attacks].{e}"
  },
  {
   "id": "0AF86C",
@@ -361,7 +361,7 @@
   "box": "tutorial",
   "status": "done",
   "notes": "",
-  "en": "- My Dungeon 2 -{n}'Materials 1'{n}* [Monster M] makes a monster appear in{n}the dungeon.{n}* [Trap M] makes a trap appear in the{n}dungeon.{e}"
+  "en": "- My Dungeon 2 -{n}'Materials 1'{n}* [Monster M] makes a monster appear in{n}the dungeon.{n}* [Trap M] makes a trap appear in{n}the dungeon.{e}"
  },
  {
   "id": "0B01D8",
@@ -374,7 +374,7 @@
   "box": "tutorial",
   "status": "done",
   "notes": "",
-  "en": "- My Dungeon 3 -{n}'Materials 2'{n}* [Element M] changes the dungeon's{n}look.{n}* [Influence M] strengthens monsters and{n}traps on its Plate.{n}* [Rule M] adds a new rule.{e}"
+  "en": "- My Dungeon 3 -{n}'Materials 2'{n}* [Element M] changes how{n}the dungeon looks.{n}* [Influence M] strengthens monsters and{n}traps on its Plate.{n}* [Rule M] adds a new rule.{e}"
  },
  {
   "id": "0B02D0",
@@ -400,6 +400,6 @@
   "box": "tutorial",
   "status": "done",
   "notes": "",
-  "en": "- Tablets -{n}'Tablet Riddles'{n}Dungeons hold stone tablets. Touch one{n}to see a hint for its riddle. Solve the{n}riddle and a golden chest appears on the{n}floor.{e}"
+  "en": "- Tablets -{n}'Tablet Riddles'{n}Dungeons hold stone tablets. Touch one{n}to see a hint for its riddle. Solve the{n}riddle and a golden chest appears{n}on the floor.{e}"
  }
 ]

@@ -34,7 +34,9 @@ ESCAPE = dict(zip(b"adefghimnpqsy?|", range(0x10, 0x1f), strict=True))
 
 
 def encode(text):
-    return text.encode("ascii").translate(bytes.maketrans(bytes(ESCAPE), bytes(ESCAPE.values())))
+    """ASCII, plus the game's own full-width capitals: they fill the 12px column of a vertical tab."""
+    table = bytes.maketrans(bytes(ESCAPE), bytes(ESCAPE.values()))
+    return b"".join(c.encode("cp932") if "Ａ" <= c <= "Ｚ" else c.encode("ascii").translate(table) for c in text)
 
 
 def encode_script(text):

@@ -44,8 +44,9 @@ def scripts():
 # cases that start in a scene share one cold boot of this disc to it, saved as a state
 SCENE = {'talk': 'elder_house', 'items': 'elder_house', 'alone': 'elder_house', 'monsters': 'elder_house',
          'quests': 'elder_house', 'lessons': 'elder_house', 'popups': 'shop', 'tablets': 'dungeon', 'tags': 'dungeon',
-         'loading': 'dungeon', 'bag': 'dungeon', 'pause': 'dungeon', 'town': 'town', 'shop': 'town', 'sell': 'town',
-         'elder': 'town', 'storage': 'town', 'own_dungeon': 'town', 'dungeons': 'town', 'save_load': 'town'}
+         'loading': 'dungeon', 'pause': 'dungeon', 'town': 'town', 'shop': 'town', 'sell': 'town',
+         'elder': 'town', 'storage': 'town', 'own_dungeon': 'town', 'dungeons': 'town', 'save_load': 'town',
+         'warnings': 'town', 'sold_out': 'town'}
 
 
 def scene_of(case):
@@ -92,6 +93,9 @@ class Tour(show.Show):
         self.run.out = str(self.dir)
         self.seen = set()
         self.booted = scene_of(case)
+        self.load()
+
+    def load(self):
         self.ws.call('game.state.load', path=str(state(self.lang, self.booted).resolve()), wait=True)
         self.sync()
 
@@ -187,7 +191,7 @@ def talk(t, part):
     t.variables()
     lists = sequences.sequences(t.boot)
     for n in range(part, len(lists), TALK):
-        if 0xB7 <= n:       # the lessons have their own page (lessons)
+        if 0xB7 <= n < 0xD6:        # the lessons have their own page (lessons)
             continue
         if any('{s}' in t.rows[i]['jp'] and t.rows[i]['box'] == 'elder_dialogue' for i in lists[n]):
             t.var('s', '0B0DD0')     # a dungeon's name: Demon Palace
@@ -244,7 +248,7 @@ def items(t, part):
         for hand in hands:
             t.write32(hand, item)
         t.write(stock, struct.pack('<H', item))
-        t.text(2)
+        t.text(3)
         t.var('i', f'{0xC1BC8 + 196 * item + 68:06X}')
         t.message(BAR, 11, frames=6)
         t.shot(f'{item:03d}')
@@ -296,7 +300,10 @@ def lessons(t):
     for subject, count in enumerate(counts):
         elder(t, 3)
         t.call(0x2AE34, cur, frames=20)
-        t.step('6 down;14 -;' * subject + OK)
+        t.write32(cur + 0x34, subject)      # the cursor
+        t.step('2 circle')
+        t.text(6)
+        t.step('30 -')
         t.shot(f'subject_{subject}')
         elder(t, 3, 2, 1)
         for lesson in range(count):
@@ -330,15 +337,27 @@ def loading(t):
         t.shot(f'{k}')
 
 
-def bag(t):
-    """Use one of each kind of item from the bag: its question, its result."""
-    for item in (1, 5, 9, 10, 11, 12, 13, 14, 15, 21, 22, 23, 24, 25, 26, 31, 32, 34, 42, 48, 51, 52, 61, 64, 70, 200, 320):
-        t.call(0x5064, item, 0)
-        t.step(f'{MENU};{OK}')
-        for k in range(4):
-            t.step(OK)
-            t.shot(f'{item:03d}_{k}')
-        t.step(f'{BACK};' * 3 + BACK)
+def warnings(t):
+    """The savedata errors, by the code that the free-space check hands on (0x7c38 picks the text)."""
+    for code, key in ((0x383, '08E4C4'), (0x3C1, '08E398'), (0x3C2, '08E424'), (0x3C5, '08E558'), (0x306, '08E604')):
+        t.load()
+        t.go('save_load')
+        t.step('300 -')
+        assert t.read32(BASE + 0x7F58) == 0x24A50383
+        for at, op in ((0x7F38, 0x10000005), (0x7F04, 0x00002021), (0x7F58, 0x24A50000 | code)):
+            t.write32(BASE + at, op)
+        t.go('scene18')
+        t.write32(t.current() + 0x20, 2)
+        t.write32(BASE + 0x7EF4, 0)
+        t.step('100 -')
+        t.run.shot(f'{key}.png')
+        t.seen.add(t.addr(key) - BASE)
+
+
+def sold_out(t):
+    """The shop once every storage upgrade is bought."""
+    t.write(PLAYER + 0x2DD, b'\5')
+    walk('shop', 'oooooo dddd')(t)
 
 
 def movie(t, number):
@@ -382,14 +401,12 @@ def dungeons(t):
     walk('dungeon_select', 'ddddddddoo..')(t)
 
 
-MENU = '6 triangle;60 -'
-
 CASES = {
     **{f'talk{i}': (lambda t, i=i: talk(t, i)) for i in range(TALK)},
     **{f'items{i}': (lambda t, i=i: items(t, i)) for i in range(ITEMS)},
     'popups0': lambda t: popups(t, 0), 'popups1': lambda t: popups(t, 1),
     'alone': alone, 'tablets': tablets, 'monsters': monsters, 'quests': quests, 'lessons': lessons, 'dungeons': dungeons,
-    'tags': tags, 'loading': loading, 'bag': bag,
+    'tags': tags, 'loading': loading, 'warnings': warnings, 'sold_out': sold_out,
     **{f'movie_{m}': (lambda t, m=m: movie(t, m)) for m in ('8e', '8f', '90', '91', '92', '93')},
     'title': walk('title', 'S.du'),
     'name_entry': walk('name_entry', 'Lorooooo.Roo..'),
@@ -460,7 +477,7 @@ def run(names, langs, jobs, force):
 
 # the part of the screen a case is about; the rest are whole screens
 CROP = {'talk': (0, 222, 480, 272), 'alone': (0, 222, 480, 272), 'monsters': (0, 222, 480, 272), 'popups': (96, 76, 384, 136),
-        'tablets': (96, 76, 384, 136), 'quests': (96, 24, 384, 272), 'lessons': (96, 24, 384, 200), 'tags': (96, 24, 384, 200),
+        'tablets': (96, 76, 384, 136), 'quests': (0, 24, 480, 272),'lessons': (96, 24, 384, 200), 'tags': (96, 24, 384, 200),
         'loading': (0, 24, 480, 90)}
 
 
@@ -476,7 +493,7 @@ def sheets():
             sheet.paste(tile, (i % columns * (w + 8), i // columns * (h + 6)))
         sheet.save(SHEETS / f'{name}_{n:02d}.png')
 
-    total = 0
+    total, missing = 0, []
     for name in sorted({n.rstrip('0123456789') if not n.startswith('movie') else n for n in CASES}):
         members = [n for n in CASES if n == name or n.rstrip('0123456789') == name]
         shots = sorted((p.name, p) for n in members for p in (COVER / 'en' / n).glob('*.png'))
@@ -501,12 +518,15 @@ def sheets():
         if name != 'items':
             tiles = [t.resize((t.width * 2, t.height * 2), 0) for t in tiles]
         if not tiles:
-            sys.exit(f'{name}: no shots, run the tour')
+            missing.append(name)
+            continue
         per = 1700 // (tiles[0].height + 6) * 2
         for n in range(0, len(tiles), per):
             page(name, n // per, tiles[n:n + per], 2)
             total += 1
     print(f'{total} sheets in {SHEETS}')
+    if missing:
+        sys.exit(f'no shots, run the tour: {missing}')
 
 
 if __name__ == '__main__':

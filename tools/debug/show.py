@@ -64,12 +64,14 @@ class Show(warp.Game):
             self.ws.call('cpu.breakpoint.remove', address=address)
 
     def call(self, function, *args, frames=1):
-        """Run FUNCTION(args) in the game thread in place of one window update, then FRAMES frames."""
+        """Run FUNCTION(args) in the game thread in place of one window update, then FRAMES frames. With 0 it has yet to
+        run: text() next logs what it reads."""
         self.until(BASE + UPDATE)
         for name, value in [*zip(('a0', 'a1', 'a2', 'a3'), args), ('pc', BASE + function)]:
             self.ws.call('cpu.setReg', name=name, value=value & 0xFFFFFFFF)
-        self.sync()
-        self.step(f'{frames} -')
+        if frames:
+            self.sync()
+            self.step(f'{frames} -')
 
     def var(self, letter, text):
         """TEXT is a script id, or bytes for a literal."""

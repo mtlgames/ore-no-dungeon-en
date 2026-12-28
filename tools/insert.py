@@ -5,11 +5,13 @@ import engine
 import extract
 import latin
 
+PLAQUE = 0xDDC5C  # pointer to the first line of the town's Item Storage plaque
+
 
 def raw(row, text):
     """The bytes the game reads. The savedata dialog belongs to the firmware, so its strings stay plain ASCII."""
     plain = row["box"].startswith("save_") and row["box"] != "save_prompt"
-    return text.encode("ascii") if plain else latin.encode_script(text)
+    return text.replace("{lf}", "\n").encode("ascii") if plain else latin.encode_script(text)
 
 
 def title(sfo, text):
@@ -54,4 +56,7 @@ def link(files, texts):
                     struct.pack_into("<H", boot, hi, (target + 32768) >> 16)
                     struct.pack_into("<H", boot, lo, target & 65535)
         index[key] = target
+        if (key, text) == ("0B0D64", "Items"):   # the town's plaque shares the pause menu's word: "Item / Storage"
+            boot[pos + 6:pos + 11] = latin.encode_script("Item") + b"\0"
+            engine.put(boot, PLAQUE, target + 6)
     return engine.extend(boot, extra), index

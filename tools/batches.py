@@ -238,7 +238,7 @@ def encodable(char):
     if _glyphs is None:
         _glyphs = {line.split("=", 1)[1] for t in TABLES for line in (ROOT / t).read_text(encoding="utf-8").splitlines()
                    if "=" in line and not line.startswith("#")}
-    return " " <= char <= "~" or char in _glyphs
+    return " " <= char <= "~" or "Ａ" <= char <= "Ｚ" or char in _glyphs     # full-width capitals: vertical tabs
 # ---- end of ADAPTER ----
 
 

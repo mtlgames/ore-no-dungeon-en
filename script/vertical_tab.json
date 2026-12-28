@@ -10,7 +10,7 @@
   "box": "vertical_tab",
   "status": "done",
   "notes": "",
-  "en": "B{n}A{n}G{e}"
+  "en": "Ｂ{n}Ａ{n}Ｇ{e}"
  },
  {
   "id": "0B0E38",
@@ -23,7 +23,7 @@
   "box": "vertical_tab",
   "status": "done",
   "notes": "",
-  "en": "S{n}T{n}O{n}C{n}K{e}"
+  "en": "Ｓ{n}Ｔ{n}Ｏ{n}Ｃ{n}Ｋ{e}"
  },
  {
   "id": "0B0E54",
@@ -36,7 +36,7 @@
   "box": "vertical_tab",
   "status": "done",
   "notes": "",
-  "en": "S{n}T{n}O{n}R{n}A{n}G{n}E{e}"
+  "en": "Ｓ{n}Ｔ{n}Ｏ{n}Ｒ{n}Ａ{n}Ｇ{n}Ｅ{e}"
  },
  {
   "id": "0B0E68",
@@ -50,7 +50,7 @@
   "box": "vertical_tab",
   "status": "done",
   "notes": "",
-  "en": "P{n}L{n}A{n}T{n}E{n}S{e}"
+  "en": "Ｐ{n}Ｌ{n}Ａ{n}Ｔ{n}Ｅ{n}Ｓ{e}"
  },
  {
   "id": "0B0E84",
@@ -63,6 +63,6 @@
   "box": "vertical_tab",
   "status": "done",
   "notes": "",
-  "en": "D{n}R{n}O{n}P{e}"
+  "en": "Ｄ{n}Ｒ{n}Ｏ{n}Ｐ{e}"
  }
 ]

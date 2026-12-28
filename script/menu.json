@@ -512,7 +512,7 @@
   "box": "menu",
   "status": "done",
   "notes": "",
-  "en": "    - Status -"
+  "en": "        - Status -"
  },
  {
   "id": "0B0F08",
@@ -603,7 +603,7 @@
   "box": "menu",
   "status": "done",
   "notes": "",
-  "en": "    - Options -"
+  "en": "        - Options -"
  },
  {
   "id": "0B0F68",
@@ -785,7 +785,7 @@
   "box": "menu",
   "status": "done",
   "notes": "",
-  "en": " days"
+  "en": " day(s)"
  },
  {
   "id": "0B1000",

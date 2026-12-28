@@ -31,6 +31,8 @@ Standing non-bugs, `ok`:
 - text still typing out, a box mid-fade or mid-scroll, a cursor caught mid-blink or mid-turn;
 - anything the Japanese side does too, such as the HP and POW numbers touching the top edge of the screen;
 - the two sides showing different characters' poses, monsters, treasure on the minimap, room views or random quests;
+- the title logo in Japanese: the user kept it, as the game never had an English one;
+- the name of the item being moved drawn over the slot under it, in storage and the shop;
 - English already in the original (STOCKITEM, SMELL, GOLD, HP, POW, NOW LOADING);
 - the player's name in wide letters (ＣＬＩＭＡＸ, ＷＷＷＷＷ): names are stored two bytes a letter;
 - filler values the tour puts in: 999,999,999 gold, level 99, the longest item names in every slot, a message shown
@@ -38,6 +40,11 @@ Standing non-bugs, `ok`:
 - the bottom bar keeping a menu or line from the screen before while a lesson, quest or tag test is shown above it;
 - the 16x16 status tags: two rows of tiny 3x5 letters (NO PSN, ATK X10, NO DMG, ATK X2, DEF UP, NO SML, LUC KY, POI SON,
   REV, FLA SH, BLI ND, SEE LV) in place of one Japanese character;
+- one word on the second line of the blue stock label or a plaque: they hold two lines of at most 14 letters, and the
+  names are fixed by the glossary;
+- [Perfume] in the Smell 3 lesson: the original says 香水 there, not the item's full name;
+- the sped-up end of the opening movie: its captions last a few frames, so one side can be a caption ahead;
+- vertical tabs (BAG, STOCK, STORAGE, PLATES, DROP) in the game's own full-width letters;
 - a two-line text is centred as one block with its lines left-aligned, in the bar, popups and the blue stock label, as in
   the original;
 - the name-entry keyboard: its kana pages are the original's; letters and digits are on the page as well.
