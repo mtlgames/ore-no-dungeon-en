@@ -1,0 +1,84 @@
+[
+ {
+  "id": "08F1BC",
+  "ptr": [
+   [
+    "02B320",
+    "02B334"
+   ],
+   "0B6F28"
+  ],
+  "codec": "plain",
+  "jp": "",
+  "max": 3,
+  "box": "difficulty",
+  "status": "data",
+  "notes": "Empty placeholder",
+  "en": ""
+ },
+ {
+  "id": "08F1C0",
+  "ptr": [
+   "0B6F2C"
+  ],
+  "codec": "plain",
+  "jp": "難易度１",
+  "max": 11,
+  "box": "difficulty",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "08F1CC",
+  "ptr": [
+   "0B6F30"
+  ],
+  "codec": "plain",
+  "jp": "難易度２",
+  "max": 11,
+  "box": "difficulty",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "08F1D8",
+  "ptr": [
+   "0B6F34"
+  ],
+  "codec": "plain",
+  "jp": "難易度３",
+  "max": 11,
+  "box": "difficulty",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "08F1E4",
+  "ptr": [
+   "0B6F38"
+  ],
+  "codec": "plain",
+  "jp": "難易度４",
+  "max": 11,
+  "box": "difficulty",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "08F1F0",
+  "ptr": [
+   "0B6F3C"
+  ],
+  "codec": "plain",
+  "jp": "難易度５",
+  "max": 11,
+  "box": "difficulty",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

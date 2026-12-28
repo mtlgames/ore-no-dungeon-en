@@ -1,0 +1,50 @@
+[
+ {
+  "id": "08F18C",
+  "ptr": [
+   [
+    "029F8C",
+    "029F98"
+   ]
+  ],
+  "codec": "plain",
+  "jp": "個",
+  "max": 3,
+  "box": "counter",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "08F190",
+  "ptr": [
+   [
+    "029FB0",
+    "029FBC"
+   ]
+  ],
+  "codec": "plain",
+  "jp": "階",
+  "max": 3,
+  "box": "counter",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "08F194",
+  "ptr": [
+   [
+    "029FD4",
+    "029FE0"
+   ]
+  ],
+  "codec": "plain",
+  "jp": "回",
+  "max": 3,
+  "box": "counter",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

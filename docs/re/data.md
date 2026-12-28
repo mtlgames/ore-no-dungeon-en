@@ -18,3 +18,17 @@ known (not needed while every replaced asset keeps its size).
 16-byte header: u8 GE format (5 = T8), u8 CLUT format (3 = 8888), u16 width, u16 height, u16 CLUT bytes, u32 data
 bytes, u32 0. Then swizzled indices (16-byte x 8-row tiles), then the palette. 112 textures, dumped by
 `tools/pckimg.py` to `work/gfx/pck/` (also writes the BMP and TIM2 images).
+
+## Script coverage (phase 4)
+
+In the first 0xc800 bytes, all matches for the game's SJIS glyphs occur in two eight-byte spans at 0x8ab8
+and 0x8ac4 repeated every 264 bytes through 0xc067 (`test_pck_table_fragments`). They include incomplete
+multibyte characters and fragments of source syntax such as a brace followed by an item number, a comma
+and an opening quote. These look like uninitialised padding. Leave them intact. A full-file search for
+NUL-terminated item, plate and monster names of at least four bytes found only 壊せる壁 at 0x9a30, in one
+of those spans.
+
+A separate sweep for four consecutive kana found 1,677 runs. Two are in those initial tables, 1,368 in the
+model region, 43 between the font and the 2D textures, and 264 in the texture region. Samples include model
+texture paths beginning with a drive letter and repeating pixel bytes. No additional script pool identified.
+Check the graphics survey and marker tour for text rendered as images.

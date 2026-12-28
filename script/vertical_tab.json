@@ -1,0 +1,68 @@
+[
+ {
+  "id": "0B0E28",
+  "ptr": [
+   "0DE984"
+  ],
+  "codec": "game",
+  "jp": "リ{n}ュ{n}ッ{n}ク{e}",
+  "max": 15,
+  "box": "vertical_tab",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B0E38",
+  "ptr": [
+   "0DE988"
+  ],
+  "codec": "game",
+  "jp": "ス{n}ト{n}ッ{n}ク{n}ア{n}イ{n}テ{n}ム{e}",
+  "max": 27,
+  "box": "vertical_tab",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B0E54",
+  "ptr": [
+   "0DE98C"
+  ],
+  "codec": "game",
+  "jp": "ア{n}イ{n}テ{n}ム{n}倉{n}庫{e}",
+  "max": 19,
+  "box": "vertical_tab",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B0E68",
+  "ptr": [
+   "0DE990",
+   "0DE994"
+  ],
+  "codec": "game",
+  "jp": "マ{n}テ{n}リ{n}ア{n}ル{n}プ{n}レ{n}｜{n}ト{e}",
+  "max": 27,
+  "box": "vertical_tab",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B0E84",
+  "ptr": [
+   "0DE998"
+  ],
+  "codec": "game",
+  "jp": "ド{n}ロ{n}ッ{n}プ{e}",
+  "max": 15,
+  "box": "vertical_tab",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

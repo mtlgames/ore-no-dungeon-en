@@ -1,0 +1,178 @@
+[
+ {
+  "id": "0902E8",
+  "ptr": [
+   [
+    "08ABDC",
+    "08ABE8"
+   ]
+  ],
+  "codec": "plain",
+  "jp": "アドホック通信のテスト　%s{lf}{lf}",
+  "max": 31,
+  "box": "network_test",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "090308",
+  "ptr": [
+   [
+    "08ABC4",
+    "08ABFC"
+   ]
+  ],
+  "codec": "plain",
+  "jp": "アドホック通信のテスト{lf}{lf}",
+  "max": 27,
+  "box": "network_test",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "090324",
+  "ptr": [
+   [
+    "08AC30",
+    "08AC3C"
+   ]
+  ],
+  "codec": "plain",
+  "jp": "通信エラーが発生しました。",
+  "max": 27,
+  "box": "network_test",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "090340",
+  "ptr": [
+   [
+    "08AC48",
+    "08AC54"
+   ]
+  ],
+  "codec": "plain",
+  "jp": "アドホック通信をしますか？{lf}　○　はい{lf}　×　いいえ{lf}",
+  "max": 51,
+  "box": "network_test",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "090374",
+  "ptr": [
+   [
+    "08AC70",
+    "08AC7C"
+   ]
+  ],
+  "codec": "plain",
+  "jp": "ワイヤレスＬＡＮ　スイッチがオフになっています。{lf}接続するには、スイッチをオンにしてください。",
+  "max": 95,
+  "box": "network_test",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0903D4",
+  "ptr": [
+   [
+    "08AC88",
+    "08AC94"
+   ]
+  ],
+  "codec": "plain",
+  "jp": "　○　ダンジョンをもらう{lf}　×　ダンジョンをあげる{lf}",
+  "max": 51,
+  "box": "network_test",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "090408",
+  "ptr": [
+   [
+    "08ACA0",
+    "08ACAC"
+   ]
+  ],
+  "codec": "plain",
+  "jp": "通信中です。しばらくお待ちください。",
+  "max": 39,
+  "box": "network_test",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "090430",
+  "ptr": [
+   [
+    "08ACC4",
+    "08ACD0"
+   ]
+  ],
+  "codec": "plain",
+  "jp": "さんとつながりました。",
+  "max": 23,
+  "box": "network_test",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "090448",
+  "ptr": [
+   [
+    "08ACDC",
+    "08ACE8"
+   ]
+  ],
+  "codec": "plain",
+  "jp": "ダンジョンを渡しますか？{lf}　○　はい{lf}　×　いいえ{lf}",
+  "max": 51,
+  "box": "network_test",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "09047C",
+  "ptr": [
+   [
+    "08ACF4",
+    "08AD00"
+   ]
+  ],
+  "codec": "plain",
+  "jp": "ダンジョンをもらいますか？{lf}　○　はい{lf}　×　いいえ{lf}",
+  "max": 51,
+  "box": "network_test",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0904B0",
+  "ptr": [
+   [
+    "08AD0C",
+    "08AD18"
+   ]
+  ],
+  "codec": "plain",
+  "jp": "切断中です。しばらくお待ちください。",
+  "max": 39,
+  "box": "network_test",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

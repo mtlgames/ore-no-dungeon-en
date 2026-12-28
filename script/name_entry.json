@@ -1,0 +1,194 @@
+[
+ {
+  "id": "08E828",
+  "ptr": [
+   [
+    "00A244",
+    "00A264"
+   ]
+  ],
+  "codec": "plain",
+  "jp": "カナ",
+  "max": 7,
+  "box": "name_entry",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "08E830",
+  "ptr": [
+   [
+    "00A348",
+    "00A368"
+   ]
+  ],
+  "codec": "plain",
+  "jp": "かな",
+  "max": 7,
+  "box": "name_entry",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "08E838",
+  "ptr": [
+   [
+    "00A96C",
+    "00A98C"
+   ]
+  ],
+  "codec": "plain",
+  "jp": "名前を入力してください",
+  "max": 23,
+  "box": "name_entry",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "08E850",
+  "ptr": [
+   [
+    "00A990",
+    "00A9B0"
+   ]
+  ],
+  "codec": "plain",
+  "jp": "名前決定",
+  "max": 11,
+  "box": "name_entry",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "08E85C",
+  "ptr": [
+   [
+    "00A9B4",
+    "00A9D4"
+   ]
+  ],
+  "codec": "plain",
+  "jp": "決定",
+  "max": 7,
+  "box": "name_entry",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "08E864",
+  "ptr": [
+   [
+    "00A9D8",
+    "00A9F8"
+   ]
+  ],
+  "codec": "plain",
+  "jp": "戻る",
+  "max": 7,
+  "box": "name_entry",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "08E86C",
+  "ptr": [
+   [
+    "00AB74",
+    "00AB7C"
+   ],
+   [
+    "00B0AC",
+    "00B0C4"
+   ],
+   [
+    "00B350",
+    "00B368"
+   ]
+  ],
+  "codec": "plain",
+  "jp": "",
+  "max": 3,
+  "box": "name_entry",
+  "status": "data",
+  "notes": "Empty placeholder",
+  "en": ""
+ },
+ {
+  "id": "08E870",
+  "ptr": [
+   [
+    "00AB90",
+    "00ABA4"
+   ]
+  ],
+  "codec": "plain",
+  "jp": "－",
+  "max": 3,
+  "box": "name_entry",
+  "status": "data",
+  "notes": "Name input comparison or kana conversion table",
+  "en": ""
+ },
+ {
+  "id": "08E874",
+  "ptr": [
+   [
+    "00AD10",
+    "00AD1C"
+   ],
+   [
+    "00B080",
+    "00B09C"
+   ],
+   [
+    "00B330",
+    "00B340"
+   ]
+  ],
+  "codec": "plain",
+  "jp": "　",
+  "max": 3,
+  "box": "name_entry",
+  "status": "data",
+  "notes": "Name input comparison or kana conversion table",
+  "en": ""
+ },
+ {
+  "id": "08E878",
+  "ptr": [
+   [
+    "00B03C",
+    "00B044"
+   ]
+  ],
+  "codec": "plain",
+  "jp": "゛",
+  "max": 3,
+  "box": "name_entry",
+  "status": "data",
+  "notes": "Name input comparison or kana conversion table",
+  "en": ""
+ },
+ {
+  "id": "08E87C",
+  "ptr": [
+   [
+    "00B2E4",
+    "00B2EC"
+   ]
+  ],
+  "codec": "plain",
+  "jp": "゜",
+  "max": 3,
+  "box": "name_entry",
+  "status": "data",
+  "notes": "Name input comparison or kana conversion table",
+  "en": ""
+ }
+]

@@ -1,0 +1,106 @@
+[
+ {
+  "id": "0B0C00",
+  "ptr": [
+   "0DDC10"
+  ],
+  "codec": "game",
+  "jp": "かきくけこさしすせそたちつてとはひふへほぱぴぷぺぽ",
+  "max": 51,
+  "box": "kana_map",
+  "status": "data",
+  "notes": "Name input comparison or kana conversion table",
+  "en": ""
+ },
+ {
+  "id": "0B0C34",
+  "ptr": [
+   "0DDC14"
+  ],
+  "codec": "game",
+  "jp": "がぎぐげござじずぜぞだぢづでどばびぶべぼばびぶべぼ",
+  "max": 51,
+  "box": "kana_map",
+  "status": "data",
+  "notes": "Name input comparison or kana conversion table",
+  "en": ""
+ },
+ {
+  "id": "0B0C68",
+  "ptr": [
+   "0DDC18"
+  ],
+  "codec": "game",
+  "jp": "ウカキクケコサシスセソタチツテトハヒフヘホパピプペポ",
+  "max": 55,
+  "box": "kana_map",
+  "status": "data",
+  "notes": "Name input comparison or kana conversion table",
+  "en": ""
+ },
+ {
+  "id": "0B0CA0",
+  "ptr": [
+   "0DDC1C"
+  ],
+  "codec": "game",
+  "jp": "ヴガギグゲゴザジズゼゾダヂヅデドバビブベボバビブベボ",
+  "max": 55,
+  "box": "kana_map",
+  "status": "data",
+  "notes": "Name input comparison or kana conversion table",
+  "en": ""
+ },
+ {
+  "id": "0B0CD8",
+  "ptr": [
+   "0DDC20"
+  ],
+  "codec": "game",
+  "jp": "はひふへほばびぶべぼ",
+  "max": 23,
+  "box": "kana_map",
+  "status": "data",
+  "notes": "Name input comparison or kana conversion table",
+  "en": ""
+ },
+ {
+  "id": "0B0CF0",
+  "ptr": [
+   "0DDC24"
+  ],
+  "codec": "game",
+  "jp": "ぱぴぷぺぽぱぴぷぺぽ",
+  "max": 23,
+  "box": "kana_map",
+  "status": "data",
+  "notes": "Name input comparison or kana conversion table",
+  "en": ""
+ },
+ {
+  "id": "0B0D08",
+  "ptr": [
+   "0DDC2C"
+  ],
+  "codec": "game",
+  "jp": "ハヒフヘホバビブベボ",
+  "max": 23,
+  "box": "kana_map",
+  "status": "data",
+  "notes": "Name input comparison or kana conversion table",
+  "en": ""
+ },
+ {
+  "id": "0B0D20",
+  "ptr": [
+   "0DDC30"
+  ],
+  "codec": "game",
+  "jp": "パピプペポパピプペポ",
+  "max": 23,
+  "box": "kana_map",
+  "status": "data",
+  "notes": "Name input comparison or kana conversion table",
+  "en": ""
+ }
+]

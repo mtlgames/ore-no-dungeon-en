@@ -1,0 +1,90 @@
+[
+ {
+  "id": "08FE34",
+  "ptr": [
+   [
+    "037F28",
+    "037F6C"
+   ],
+   [
+    "037F4C",
+    "037F6C"
+   ],
+   [
+    "037F60",
+    "037F6C"
+   ]
+  ],
+  "codec": "plain",
+  "jp": "残りセーブ回数：",
+  "max": 19,
+  "box": "save_prompt",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "08FE48",
+  "ptr": [
+   [
+    "037F8C",
+    "037F98"
+   ]
+  ],
+  "codec": "plain",
+  "jp": "回",
+  "max": 3,
+  "box": "save_prompt",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "08FE4C",
+  "ptr": [
+   [
+    "038180",
+    "038184"
+   ]
+  ],
+  "codec": "plain",
+  "jp": "",
+  "max": 3,
+  "box": "save_prompt",
+  "status": "data",
+  "notes": "Empty placeholder",
+  "en": ""
+ },
+ {
+  "id": "08FE50",
+  "ptr": [
+   [
+    "038164",
+    "03816C"
+   ]
+  ],
+  "codec": "plain",
+  "jp": "はい　　いいえ",
+  "max": 15,
+  "box": "save_prompt",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "08FE60",
+  "ptr": [
+   [
+    "038194",
+    "03819C"
+   ]
+  ],
+  "codec": "plain",
+  "jp": "　",
+  "max": 3,
+  "box": "save_prompt",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

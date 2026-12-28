@@ -1,0 +1,34 @@
+[
+ {
+  "id": "08FBA4",
+  "ptr": [
+   [
+    "02F8FC",
+    "02F910"
+   ]
+  ],
+  "codec": "plain",
+  "jp": "{lf}newしている数 = %d{lf}使用しているメモリ数 = %s{lf}",
+  "max": 47,
+  "box": "memory_log",
+  "status": "data",
+  "notes": "Developer memory log",
+  "en": ""
+ },
+ {
+  "id": "08FBD4",
+  "ptr": [
+   [
+    "02F92C",
+    "02F93C"
+   ]
+  ],
+  "codec": "plain",
+  "jp": "使用できるメモリ残量 = %s",
+  "max": 27,
+  "box": "memory_log",
+  "status": "data",
+  "notes": "Developer memory log",
+  "en": ""
+ }
+]

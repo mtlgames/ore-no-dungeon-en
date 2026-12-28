@@ -1,0 +1,600 @@
+[
+ {
+  "id": "0AB858",
+  "ptr": [
+   "0DB7EC"
+  ],
+  "codec": "game",
+  "jp": "",
+  "max": 3,
+  "box": "town_dialogue",
+  "status": "data",
+  "notes": "Empty placeholder",
+  "en": ""
+ },
+ {
+  "id": "0AB85C",
+  "ptr": [
+   "0DB800"
+  ],
+  "codec": "game",
+  "jp": "「いらっしゃいませ・・・。{n}あら初めて見るお客様ですね」{e}",
+  "max": 59,
+  "box": "town_dialogue",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0AB898",
+  "ptr": [
+   "0DB814"
+  ],
+  "codec": "game",
+  "jp": "「はじめまして。{n}わたしメイディアといいます」{e}",
+  "max": 47,
+  "box": "town_dialogue",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0AB8C8",
+  "ptr": [
+   "0DB828"
+  ],
+  "codec": "game",
+  "jp": "「ここはアイテムの{n}売買を行ってるアイテムショップになります」{e}",
+  "max": 63,
+  "box": "town_dialogue",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0AB908",
+  "ptr": [
+   "0DB83C"
+  ],
+  "codec": "game",
+  "jp": "「必要なアイテムを買いたい場合やいらない{n}アイテムを売りたい場合ここに来てくださいね」{e}",
+  "max": 87,
+  "box": "town_dialogue",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0AB960",
+  "ptr": [
+   "0DB850"
+  ],
+  "codec": "game",
+  "jp": "「いらっしゃいませ。{p}さん」{e}",
+  "max": 31,
+  "box": "town_dialogue",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0AB980",
+  "ptr": [
+   "0DB864"
+  ],
+  "codec": "game",
+  "jp": "「今日はどのようなご用件ですか？」{e}",
+  "max": 35,
+  "box": "town_dialogue",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0AB9A4",
+  "ptr": [
+   "0DB878"
+  ],
+  "codec": "game",
+  "jp": "「ありがとうございました」{e}",
+  "max": 27,
+  "box": "town_dialogue",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0AB9C0",
+  "ptr": [
+   "0DB88C"
+  ],
+  "codec": "game",
+  "jp": "「荷物が一杯ですね。{n}荷物を減らしてからまた来てくださいね」{e}",
+  "max": 63,
+  "box": "town_dialogue",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0ABA00",
+  "ptr": [
+   "0DB8A0"
+  ],
+  "codec": "game",
+  "jp": "「所持金がたりていませんね。{n}お金をたくさん集めてからまた来てくださいね」{e}",
+  "max": 75,
+  "box": "town_dialogue",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0ABA4C",
+  "ptr": [
+   "0DB8B4"
+  ],
+  "codec": "game",
+  "jp": "「冷やかしなら帰ってください」{e}",
+  "max": 31,
+  "box": "town_dialogue",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0ABA6C",
+  "ptr": [
+   "0DB8C8"
+  ],
+  "codec": "game",
+  "jp": "「アンタみたいな化け物はお呼びじゃありません。{n}消えてください」{e}",
+  "max": 67,
+  "box": "town_dialogue",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0ABAB0",
+  "ptr": [
+   "0DB8DC"
+  ],
+  "codec": "game",
+  "jp": "「最低・・・」{e}",
+  "max": 15,
+  "box": "town_dialogue",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0ABAC0",
+  "ptr": [
+   "0DB8F0"
+  ],
+  "codec": "game",
+  "jp": "「ありがとうございました。また、来てくださいね」{e}",
+  "max": 51,
+  "box": "town_dialogue",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0ABAF4",
+  "ptr": [
+   "0DB904"
+  ],
+  "codec": "game",
+  "jp": "「メイディアよ。オレと一緒にお茶でもしないかい？」{e}",
+  "max": 51,
+  "box": "town_dialogue",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0ABB28",
+  "ptr": [
+   "0DB918"
+  ],
+  "codec": "game",
+  "jp": "「見～て～る～だ～け～」{e}",
+  "max": 27,
+  "box": "town_dialogue",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0ABB44",
+  "ptr": [
+   "0DB92C"
+  ],
+  "codec": "game",
+  "jp": "「オレの愛のハートを口から吐き出してやるぞ～」{e}",
+  "max": 47,
+  "box": "town_dialogue",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0ABB74",
+  "ptr": [
+   "0DB940"
+  ],
+  "codec": "game",
+  "jp": "「あら、よく来たねアンタたち」{e}",
+  "max": 31,
+  "box": "town_dialogue",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0ABB94",
+  "ptr": [
+   "0DB954"
+  ],
+  "codec": "game",
+  "jp": "「来たついでだから、この家について{n}詳しく説明する」{e}",
+  "max": 55,
+  "box": "town_dialogue",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0ABBCC",
+  "ptr": [
+   "0DB968"
+  ],
+  "codec": "game",
+  "jp": "「ここは私の私情で頼む依頼、いわば《クエスト》を{n}請け負ってもらう場所だ」{e}",
+  "max": 75,
+  "box": "town_dialogue",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0ABC18",
+  "ptr": [
+   "0DB97C"
+  ],
+  "codec": "game",
+  "jp": "「もちろん、クエストはタダとは言わないよ」{e}",
+  "max": 43,
+  "box": "town_dialogue",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0ABC44",
+  "ptr": [
+   "0DB990"
+  ],
+  "codec": "game",
+  "jp": "「クエストを達成した報酬だって用意しているし、{n}冒険に役立つアイテムもあるからね」{e}",
+  "max": 83,
+  "box": "town_dialogue",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0ABC98",
+  "ptr": [
+   "0DB9A4"
+  ],
+  "codec": "game",
+  "jp": "「あと、クエストには難易度というものがある」{e}",
+  "max": 47,
+  "box": "town_dialogue",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0ABCC8",
+  "ptr": [
+   "0DB9B8"
+  ],
+  "codec": "game",
+  "jp": "「１～５段階まであって、《難易度１》が一番簡単な{n}クエストで数字が高いほど難易度が高くなっている」{e}",
+  "max": 99,
+  "box": "town_dialogue",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0ABD2C",
+  "ptr": [
+   "0DB9CC"
+  ],
+  "codec": "game",
+  "jp": "「あと、気をつけておいて欲しいのが、{n}クエストは一つしか受けられない」{e}",
+  "max": 71,
+  "box": "town_dialogue",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0ABD74",
+  "ptr": [
+   "0DB9E0"
+  ],
+  "codec": "game",
+  "jp": "「クエストのクリアが無理だと思ったら、{n}《クエストをキャンセル》する事もできるからな」{e}　",
+  "max": 91,
+  "box": "town_dialogue",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0ABDD0",
+  "ptr": [
+   "0DB9F4"
+  ],
+  "codec": "game",
+  "jp": "「…とまぁ、クエストについてはこんなものか」{e}",
+  "max": 47,
+  "box": "town_dialogue",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0ABE00",
+  "ptr": [
+   "0DBA08"
+  ],
+  "codec": "game",
+  "jp": "「分かんなかったら、習うより慣れろ。{n}試しにでもクエストを受けてみることだね」{e}",
+  "max": 79,
+  "box": "town_dialogue",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0ABE50",
+  "ptr": [
+   "0DBA1C"
+  ],
+  "codec": "game",
+  "jp": "「あら、アンタたち。今日は何しに来たんだ？」{e}",
+  "max": 47,
+  "box": "town_dialogue",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0ABE80",
+  "ptr": [
+   "0DBA30"
+  ],
+  "codec": "game",
+  "jp": "「それじゃあ、頼むよ」{e}",
+  "max": 23,
+  "box": "town_dialogue",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0ABE98",
+  "ptr": [
+   "0DBA44"
+  ],
+  "codec": "game",
+  "jp": "「さっそく、クエストをこなしてきてくれたか。{n}助かったよ、アンタたち」{e}",
+  "max": 71,
+  "box": "town_dialogue",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0ABEE0",
+  "ptr": [
+   "0DBA58"
+  ],
+  "codec": "game",
+  "jp": "「はい。今回のクエストの報酬だ。受け取りな」{e}",
+  "max": 47,
+  "box": "town_dialogue",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0ABF10",
+  "ptr": [
+   "0DBA6C"
+  ],
+  "codec": "game",
+  "jp": "「荷物が一杯だな・・・。{n}リュックに空きを用意してからまた来なさい」{e}",
+  "max": 71,
+  "box": "town_dialogue",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0ABF58",
+  "ptr": [
+   "0DBA80"
+  ],
+  "codec": "game",
+  "jp": "「それじゃあ、アンタたち。よろしく頼むよ」{e}",
+  "max": 43,
+  "box": "town_dialogue",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0ABF84",
+  "ptr": [
+   "0DBA94"
+  ],
+  "codec": "game",
+  "jp": "「どうしたアンタたち、このクエストはやめるかい？」{e}",
+  "max": 51,
+  "box": "town_dialogue",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0ABFB8",
+  "ptr": [
+   "0DBAA8"
+  ],
+  "codec": "game",
+  "jp": "「それじゃあ、このクエストは破棄しておくよ」{e}",
+  "max": 47,
+  "box": "town_dialogue",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0ABFE8",
+  "ptr": [
+   "0DBABC"
+  ],
+  "codec": "game",
+  "jp": "「何を言ってんだ。{n}もう、クエストを受けているじゃないか」{e}",
+  "max": 59,
+  "box": "town_dialogue",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0AC024",
+  "ptr": [
+   "0DBAD0"
+  ],
+  "codec": "game",
+  "jp": "「クエストを変更したいなら、まずはクエストを{n}キャンセルして」{e}",
+  "max": 63,
+  "box": "town_dialogue",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0AC064",
+  "ptr": [
+   "0DBAE4"
+  ],
+  "codec": "game",
+  "jp": "「何を言ってるんだ。{n}まだ、クエストは受けていないでしょう？」{e}",
+  "max": 63,
+  "box": "town_dialogue",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0AC0A4",
+  "ptr": [
+   "0DBAF8"
+  ],
+  "codec": "game",
+  "jp": "「やるんだったら、クエストを受けた時に話しかけてよ」{e}",
+  "max": 55,
+  "box": "town_dialogue",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0AC0DC",
+  "ptr": [
+   "0DBB0C"
+  ],
+  "codec": "game",
+  "jp": "「アンタたちがいま受けているクエストはこれよ」{e}",
+  "max": 47,
+  "box": "town_dialogue",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0AC10C",
+  "ptr": [
+   "0DBB20"
+  ],
+  "codec": "game",
+  "jp": "「クエストを受けたいときは、いつでも来てくれ」{e}",
+  "max": 47,
+  "box": "town_dialogue",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0AC13C",
+  "ptr": [
+   "0DBB34"
+  ],
+  "codec": "game",
+  "jp": "「おい、どこのダンジョンに移動するんだ？」{e}",
+  "max": 43,
+  "box": "town_dialogue",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0AC168",
+  "ptr": [
+   "0DBB48"
+  ],
+  "codec": "game",
+  "jp": "「なんだ、やめるのか？」{e}",
+  "max": 27,
+  "box": "town_dialogue",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0AC184",
+  "ptr": [
+   "0DBB5C"
+  ],
+  "codec": "game",
+  "jp": "「それじゃあ、いくぞ～」{e}",
+  "max": 27,
+  "box": "town_dialogue",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0AC1A0",
+  "ptr": [
+   "0DBB70"
+  ],
+  "codec": "game",
+  "jp": "「街に戻るんならＸボタン押してくれ」{e}",
+  "max": 39,
+  "box": "town_dialogue",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

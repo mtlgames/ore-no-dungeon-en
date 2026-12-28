@@ -1,0 +1,509 @@
+[
+ {
+  "id": "0B1244",
+  "ptr": [
+   "0DEAB4"
+  ],
+  "codec": "game",
+  "jp": "基本戦闘について",
+  "max": 19,
+  "box": "tutorial_index",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B1258",
+  "ptr": [
+   "0DEAB8"
+  ],
+  "codec": "game",
+  "jp": "ニオイについて",
+  "max": 15,
+  "box": "tutorial_index",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B1268",
+  "ptr": [
+   "0DEABC"
+  ],
+  "codec": "game",
+  "jp": "トラップについて",
+  "max": 19,
+  "box": "tutorial_index",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B127C",
+  "ptr": [
+   "0DEAC0"
+  ],
+  "codec": "game",
+  "jp": "吸い込みについて",
+  "max": 19,
+  "box": "tutorial_index",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B1290",
+  "ptr": [
+   "0DEAC4"
+  ],
+  "codec": "game",
+  "jp": "吐き出しについて",
+  "max": 19,
+  "box": "tutorial_index",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B12A4",
+  "ptr": [
+   "0DEAC8"
+  ],
+  "codec": "game",
+  "jp": "合成について",
+  "max": 15,
+  "box": "tutorial_index",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B12B4",
+  "ptr": [
+   "0DEACC"
+  ],
+  "codec": "game",
+  "jp": "己のダンジョンについて",
+  "max": 23,
+  "box": "tutorial_index",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B12CC",
+  "ptr": [
+   "0DEAD0"
+  ],
+  "codec": "game",
+  "jp": "石碑について",
+  "max": 15,
+  "box": "tutorial_index",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B12DC",
+  "ptr": [
+   "0DEAD4"
+  ],
+  "codec": "game",
+  "jp": "－基本戦闘１－　戦闘概要",
+  "max": 27,
+  "box": "tutorial_index",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B12F8",
+  "ptr": [
+   "0DEAD8"
+  ],
+  "codec": "game",
+  "jp": "－基本戦闘２－　三すくみの戦闘",
+  "max": 31,
+  "box": "tutorial_index",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B1318",
+  "ptr": [
+   "0DEADC"
+  ],
+  "codec": "game",
+  "jp": "－基本戦闘３－　三すくみの説明",
+  "max": 31,
+  "box": "tutorial_index",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B1338",
+  "ptr": [
+   "0DEAE0"
+  ],
+  "codec": "game",
+  "jp": "－基本戦闘４－　攻撃",
+  "max": 23,
+  "box": "tutorial_index",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B1350",
+  "ptr": [
+   "0DEAE4"
+  ],
+  "codec": "game",
+  "jp": "－基本戦闘５－　防御",
+  "max": 23,
+  "box": "tutorial_index",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B1368",
+  "ptr": [
+   "0DEAE8"
+  ],
+  "codec": "game",
+  "jp": "－基本戦闘６－　耐久度",
+  "max": 23,
+  "box": "tutorial_index",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B1380",
+  "ptr": [
+   "0DEAEC"
+  ],
+  "codec": "game",
+  "jp": "－基本戦闘７－　アイテム",
+  "max": 27,
+  "box": "tutorial_index",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B139C",
+  "ptr": [
+   "0DEAF4"
+  ],
+  "codec": "game",
+  "jp": "－ニオイ１－　ニオイ",
+  "max": 23,
+  "box": "tutorial_index",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B13B4",
+  "ptr": [
+   "0DEAF8"
+  ],
+  "codec": "game",
+  "jp": "－ニオイ２－　ニオイの影響",
+  "max": 27,
+  "box": "tutorial_index",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B13D0",
+  "ptr": [
+   "0DEAFC"
+  ],
+  "codec": "game",
+  "jp": "－ニオイ３－　ニオイを消す",
+  "max": 27,
+  "box": "tutorial_index",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B13EC",
+  "ptr": [
+   "0DEB14"
+  ],
+  "codec": "game",
+  "jp": "－トラップ１－　トラップの種類",
+  "max": 31,
+  "box": "tutorial_index",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B140C",
+  "ptr": [
+   "0DEB18"
+  ],
+  "codec": "game",
+  "jp": "－トラップ２－　トラップルーレット",
+  "max": 35,
+  "box": "tutorial_index",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B1430",
+  "ptr": [
+   "0DEB1C"
+  ],
+  "codec": "game",
+  "jp": "－トラップ３－　トラップの破壊",
+  "max": 31,
+  "box": "tutorial_index",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B1450",
+  "ptr": [
+   "0DEB34"
+  ],
+  "codec": "game",
+  "jp": "－吸い込み１－　吸い込み",
+  "max": 27,
+  "box": "tutorial_index",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B146C",
+  "ptr": [
+   "0DEB38"
+  ],
+  "codec": "game",
+  "jp": "－吸い込み２－　吸い込めるもの",
+  "max": 31,
+  "box": "tutorial_index",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B148C",
+  "ptr": [
+   "0DEB3C"
+  ],
+  "codec": "game",
+  "jp": "－吸い込み３－　吸い込みと重量",
+  "max": 31,
+  "box": "tutorial_index",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B14AC",
+  "ptr": [
+   "0DEB40"
+  ],
+  "codec": "game",
+  "jp": "－吸い込み４－　吸い込みの中断",
+  "max": 31,
+  "box": "tutorial_index",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B14CC",
+  "ptr": [
+   "0DEB54"
+  ],
+  "codec": "game",
+  "jp": "－吐き出し１－　吐き出し",
+  "max": 27,
+  "box": "tutorial_index",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B14E8",
+  "ptr": [
+   "0DEB58"
+  ],
+  "codec": "game",
+  "jp": "－吐き出し２－　モンスターを吐き出す",
+  "max": 39,
+  "box": "tutorial_index",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B1510",
+  "ptr": [
+   "0DEB5C"
+  ],
+  "codec": "game",
+  "jp": "－吐き出し３－　トラップを吐き出す",
+  "max": 35,
+  "box": "tutorial_index",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B1534",
+  "ptr": [
+   "0DEB60"
+  ],
+  "codec": "game",
+  "jp": "－吐き出し４－　アイテムを吐き出す",
+  "max": 35,
+  "box": "tutorial_index",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B1558",
+  "ptr": [
+   "0DEB64"
+  ],
+  "codec": "game",
+  "jp": "－吐き出し５－　魔法を吐き出す",
+  "max": 31,
+  "box": "tutorial_index",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B1578",
+  "ptr": [
+   "0DEB74"
+  ],
+  "codec": "game",
+  "jp": "－合成１－　アイテムの合成",
+  "max": 27,
+  "box": "tutorial_index",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B1594",
+  "ptr": [
+   "0DEB78"
+  ],
+  "codec": "game",
+  "jp": "－合成２－　マテリアルの合成",
+  "max": 31,
+  "box": "tutorial_index",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B15B4",
+  "ptr": [
+   "0DEB7C"
+  ],
+  "codec": "game",
+  "jp": "－合成３－　合成できるマテリアル",
+  "max": 35,
+  "box": "tutorial_index",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B15D8",
+  "ptr": [
+   "0DEB80"
+  ],
+  "codec": "game",
+  "jp": "－合成４－　合成・例",
+  "max": 23,
+  "box": "tutorial_index",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B15F0",
+  "ptr": [
+   "0DEB94"
+  ],
+  "codec": "game",
+  "jp": "－己のダンジョン１－　ダンジョン生成",
+  "max": 39,
+  "box": "tutorial_index",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B1618",
+  "ptr": [
+   "0DEB98"
+  ],
+  "codec": "game",
+  "jp": "－己のダンジョン２－　マテリアル１",
+  "max": 35,
+  "box": "tutorial_index",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B163C",
+  "ptr": [
+   "0DEB9C"
+  ],
+  "codec": "game",
+  "jp": "－己のダンジョン３－　マテリアル２",
+  "max": 35,
+  "box": "tutorial_index",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B1660",
+  "ptr": [
+   "0DEBA0"
+  ],
+  "codec": "game",
+  "jp": "－己のダンジョン４－　マテリアル３",
+  "max": 35,
+  "box": "tutorial_index",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B1684",
+  "ptr": [
+   "0DEBB4"
+  ],
+  "codec": "game",
+  "jp": "－石碑－　石碑の謎解き",
+  "max": 23,
+  "box": "tutorial_index",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

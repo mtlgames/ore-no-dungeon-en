@@ -1,0 +1,98 @@
+[
+ {
+  "id": "0E28AC",
+  "record": "0E28A8",
+  "index": 0,
+  "codec": "game",
+  "jp": "天空のダンジョン",
+  "max": 31,
+  "box": "dungeon",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0E28DC",
+  "record": "0E28D8",
+  "index": 1,
+  "codec": "game",
+  "jp": "魔宮のダンジョン",
+  "max": 31,
+  "box": "dungeon",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0E290C",
+  "record": "0E2908",
+  "index": 2,
+  "codec": "game",
+  "jp": "漆黒のダンジョン",
+  "max": 31,
+  "box": "dungeon",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0E293C",
+  "record": "0E2938",
+  "index": 3,
+  "codec": "game",
+  "jp": "剛炎のダンジョン",
+  "max": 31,
+  "box": "dungeon",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0E296C",
+  "record": "0E2968",
+  "index": 4,
+  "codec": "game",
+  "jp": "まどろみのダンジョン",
+  "max": 31,
+  "box": "dungeon",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0E299C",
+  "record": "0E2998",
+  "index": 5,
+  "codec": "game",
+  "jp": "最後のダンジョン",
+  "max": 31,
+  "box": "dungeon",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0E29CC",
+  "record": "0E29C8",
+  "index": 6,
+  "codec": "game",
+  "jp": "{y}のダンジョン",
+  "max": 31,
+  "box": "dungeon",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0E29FC",
+  "record": "0E29F8",
+  "index": 7,
+  "codec": "game",
+  "jp": "{p}のダンジョン",
+  "max": 31,
+  "box": "dungeon",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

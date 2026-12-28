@@ -1,0 +1,18 @@
+[
+ {
+  "id": "08E73C",
+  "ptr": [
+   [
+    "0087F4",
+    "0087FC"
+   ]
+  ],
+  "codec": "plain",
+  "jp": "己のダンジョン",
+  "max": 15,
+  "box": "save_title",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

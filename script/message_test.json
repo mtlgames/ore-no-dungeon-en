@@ -1,0 +1,158 @@
+[
+ {
+  "id": "094138",
+  "ptr": [
+   "0B8DD4"
+  ],
+  "codec": "game",
+  "jp": "シンプルにメッセージを表示{lf}{p}どうする？",
+  "max": 39,
+  "box": "message_test",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "094160",
+  "ptr": [
+   "0B8DD8"
+  ],
+  "codec": "game",
+  "jp": "はい　いいえ",
+  "max": 15,
+  "box": "message_test",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "094170",
+  "ptr": [
+   "0B8DE0"
+  ],
+  "codec": "game",
+  "jp": "あいうえお",
+  "max": 11,
+  "box": "message_test",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "09417C",
+  "ptr": [
+   "0B8DE4"
+  ],
+  "codec": "game",
+  "jp": "かきくけこ",
+  "max": 11,
+  "box": "message_test",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "094188",
+  "ptr": [
+   "0B8DE8"
+  ],
+  "codec": "game",
+  "jp": "さしすせそ",
+  "max": 11,
+  "box": "message_test",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "094194",
+  "ptr": [
+   "0B8DEC"
+  ],
+  "codec": "game",
+  "jp": "たちつてと",
+  "max": 11,
+  "box": "message_test",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0941A0",
+  "ptr": [
+   "0B8DF0"
+  ],
+  "codec": "game",
+  "jp": "なにぬねの",
+  "max": 11,
+  "box": "message_test",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0941AC",
+  "ptr": [
+   "0B8DF4"
+  ],
+  "codec": "game",
+  "jp": "はひふへほ",
+  "max": 11,
+  "box": "message_test",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0941B8",
+  "ptr": [
+   "0B8DF8"
+  ],
+  "codec": "game",
+  "jp": "まみむめも",
+  "max": 11,
+  "box": "message_test",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0941C4",
+  "ptr": [
+   "0B8DFC"
+  ],
+  "codec": "game",
+  "jp": "やゆよ",
+  "max": 7,
+  "box": "message_test",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0941CC",
+  "ptr": [
+   "0B8E00"
+  ],
+  "codec": "game",
+  "jp": "らりるれろ",
+  "max": 11,
+  "box": "message_test",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0941D8",
+  "ptr": [
+   "0B8E04"
+  ],
+  "codec": "game",
+  "jp": "わをん",
+  "max": 7,
+  "box": "message_test",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

@@ -1,0 +1,836 @@
+[
+ {
+  "id": "0AC95C",
+  "ptr": [
+   "0DC78C"
+  ],
+  "codec": "game",
+  "jp": "「{p}よ、{n}ようやく、{s}のダンジョンをクリアしたな」{e}",
+  "max": 51,
+  "box": "elder_dialogue",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0AC990",
+  "ptr": [
+   "0DC7A0"
+  ],
+  "codec": "game",
+  "jp": "「次なる試練はさらなる厳しいダンジョンになるぞ。{n}心してかかれ」{e}",
+  "max": 67,
+  "box": "elder_dialogue",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0AC9D4",
+  "ptr": [
+   "0DC7B4"
+  ],
+  "codec": "game",
+  "jp": "「まぁ、生き返る為、精進せよ。{n}では、さらばじゃー・・・・・・」{e}",
+  "max": 67,
+  "box": "elder_dialogue",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0ACA18",
+  "ptr": [
+   "0DC7C8"
+  ],
+  "codec": "game",
+  "jp": "「おっと、忘れておった」{e}",
+  "max": 27,
+  "box": "elder_dialogue",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0ACA34",
+  "ptr": [
+   "0DC7DC"
+  ],
+  "codec": "game",
+  "jp": "「ダンジョンをクリアした褒美として、{n}マテリアルプレートを渡そう」{e}",
+  "max": 67,
+  "box": "elder_dialogue",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0ACA78",
+  "ptr": [
+   "0DC7F0"
+  ],
+  "codec": "game",
+  "jp": "「マテリアルプレートとは、己のダンジョンを{n}作成時に必要なアイテムになっておる」{e}",
+  "max": 83,
+  "box": "elder_dialogue",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0ACACC",
+  "ptr": [
+   "0DC804"
+  ],
+  "codec": "game",
+  "jp": "「私自身が説明するのは面倒なので、{n}使い方は解説書や」{e}",
+  "max": 55,
+  "box": "elder_dialogue",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0ACB04",
+  "ptr": [
+   "0DC818"
+  ],
+  "codec": "game",
+  "jp": "「私の家（長老の家）で確認するように・・・・・・」{e}",
+  "max": 51,
+  "box": "elder_dialogue",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0ACB38",
+  "ptr": [
+   "0DC82C"
+  ],
+  "codec": "game",
+  "jp": "「ここで１９１度ぐらい話を変えるが知っているか？{n}動物のカバの汗はピンク色なんだぞ」{e}",
+  "max": 87,
+  "box": "elder_dialogue",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0ACB90",
+  "ptr": [
+   "0DC840"
+  ],
+  "codec": "game",
+  "jp": "「《血の汗》と呼ばれているらしくてな」{e}",
+  "max": 39,
+  "box": "elder_dialogue",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0ACBB8",
+  "ptr": [
+   "0DC854"
+  ],
+  "codec": "game",
+  "jp": "「実際は汗じゃないんだけどな。{n}カバ自体は、汗腺をもっていなくてな」{e}",
+  "max": 71,
+  "box": "elder_dialogue",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0ACC00",
+  "ptr": [
+   "0DC868"
+  ],
+  "codec": "game",
+  "jp": "「さらにカバの皮膚は乾燥に弱くてな。{n}水に浸かってないと、ひび割れをおこすのだ」{e}",
+  "max": 83,
+  "box": "elder_dialogue",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0ACC54",
+  "ptr": [
+   "0DC87C"
+  ],
+  "codec": "game",
+  "jp": "「そのために皮膚の表面からピンク色の{n}粘液を出すのだよ」{e}",
+  "max": 59,
+  "box": "elder_dialogue",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0ACC90",
+  "ptr": [
+   "0DC890"
+  ],
+  "codec": "game",
+  "jp": "「この粘液を使って直射日光を遮断したり、{n}水中内の汚水を殺菌する作用をもっているのだ」{e}",
+  "max": 87,
+  "box": "elder_dialogue",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0ACCE8",
+  "ptr": [
+   "0DC8A4"
+  ],
+  "codec": "game",
+  "jp": "「どうだ？　この無駄知識？」{e}",
+  "max": 31,
+  "box": "elder_dialogue",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0ACD08",
+  "ptr": [
+   "0DC8B8"
+  ],
+  "codec": "game",
+  "jp": "「《カバ》を逆に読めば《バカ》と読むが{n}生態的には利口であろう？」{e}",
+  "max": 67,
+  "box": "elder_dialogue",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0ACD4C",
+  "ptr": [
+   "0DC8CC"
+  ],
+  "codec": "game",
+  "jp": "「お前も《バカ》にならずに《カバ》になれ」{e}",
+  "max": 43,
+  "box": "elder_dialogue",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0ACD78",
+  "ptr": [
+   "0DC8E0"
+  ],
+  "codec": "game",
+  "jp": "「ピンクの汗を出すのだ」{e}",
+  "max": 27,
+  "box": "elder_dialogue",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0ACD94",
+  "ptr": [
+   "0DC8F4"
+  ],
+  "codec": "game",
+  "jp": "「そういえば２２２度ぐらい話を変えるが。{n}どうだ？　３Ｄ酔いはしてないか？」{e}",
+  "max": 79,
+  "box": "elder_dialogue",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0ACDE4",
+  "ptr": [
+   "0DC908"
+  ],
+  "codec": "game",
+  "jp": "「もしくは、私のこの顔に酔ったか？」{e}",
+  "max": 39,
+  "box": "elder_dialogue",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0ACE0C",
+  "ptr": [
+   "0DC91C"
+  ],
+  "codec": "game",
+  "jp": "「なに！？　気持ち悪くて吐きそうだと！？」{e}",
+  "max": 43,
+  "box": "elder_dialogue",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0ACE38",
+  "ptr": [
+   "0DC930"
+  ],
+  "codec": "game",
+  "jp": "「３Ｄか！？　それとも私か！？{n}どっちで吐きそうなんだ！？」{e}",
+  "max": 63,
+  "box": "elder_dialogue",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0ACE78",
+  "ptr": [
+   "0DC944"
+  ],
+  "codec": "game",
+  "jp": "「どっちもだと～～～！？」{e}",
+  "max": 27,
+  "box": "elder_dialogue",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0ACE94",
+  "ptr": [
+   "0DC958"
+  ],
+  "codec": "game",
+  "jp": "「当たり前だ！{n}これが大人の事情ってもんだ！」{e}",
+  "max": 47,
+  "box": "elder_dialogue",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0ACEC4",
+  "ptr": [
+   "0DC96C"
+  ],
+  "codec": "game",
+  "jp": "「あ・・・、いや・・・すまん。{n}八つ当たりをしてしまって」{e}",
+  "max": 59,
+  "box": "elder_dialogue",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0ACF00",
+  "ptr": [
+   "0DC980"
+  ],
+  "codec": "game",
+  "jp": "「だがな・・・大人になれば分かるのだ。{n}世間の荒波にもまれ続けるのだ」{e}",
+  "max": 71,
+  "box": "elder_dialogue",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0ACF48",
+  "ptr": [
+   "0DC994"
+  ],
+  "codec": "game",
+  "jp": "「・・・なるもんじゃないよなぁ。{n}大人なんて・・・。（遠い目）」{e}",
+  "max": 67,
+  "box": "elder_dialogue",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0ACF8C",
+  "ptr": [
+   "0DC9A8"
+  ],
+  "codec": "game",
+  "jp": "「そういえば、２９４度ぐらい話を変えるが、{n}次なる試練はさらなる難関だぞ」{e}",
+  "max": 75,
+  "box": "elder_dialogue",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0ACFD8",
+  "ptr": [
+   "0DC9BC"
+  ],
+  "codec": "game",
+  "jp": "「なんと、階層が１００階もあるのだからな！」{e}",
+  "max": 47,
+  "box": "elder_dialogue",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0AD008",
+  "ptr": [
+   "0DC9D0"
+  ],
+  "codec": "game",
+  "jp": "「いま１００階もあると聞いて、嫌だと思ったか？{n}やる気を失ったか？　死にたいか？」{e}",
+  "max": 83,
+  "box": "elder_dialogue",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0AD05C",
+  "ptr": [
+   "0DC9E4"
+  ],
+  "codec": "game",
+  "jp": "「ゲームソフトを外すなら今しかないぞ？{n}それでもやるか？」{e}",
+  "max": 59,
+  "box": "elder_dialogue",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0AD098",
+  "ptr": [
+   "0DC9F8"
+  ],
+  "codec": "game",
+  "jp": "「・・・・・・・・・・・・・・・・・・・・・{n}・・・・・・・・・・・・・・・・・・・・・」{e}",
+  "max": 91,
+  "box": "elder_dialogue",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0AD0F4",
+  "ptr": [
+   "0DCA0C"
+  ],
+  "codec": "game",
+  "jp": "「ん？　このメッセージを見ているという事は、{n}まだ、このゲームを投げ捨てていないという事か」{e}",
+  "max": 95,
+  "box": "elder_dialogue",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0AD154",
+  "ptr": [
+   "0DCA20"
+  ],
+  "codec": "game",
+  "jp": "「・・・・・・よく頑張るなァ。お前」{e}",
+  "max": 39,
+  "box": "elder_dialogue",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0AD17C",
+  "ptr": [
+   "0DCA34"
+  ],
+  "codec": "game",
+  "jp": "「まぁ、生き返る為、精進せよ。{n}では、さらばじゃー・・・・・・・・」{e}",
+  "max": 71,
+  "box": "elder_dialogue",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0AD1C4",
+  "ptr": [
+   "0DCA48"
+  ],
+  "codec": "game",
+  "jp": "「話を３４４度くらいかえるが{n}やっと、次で最後だな・・・」{e}",
+  "max": 59,
+  "box": "elder_dialogue",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0AD200",
+  "ptr": [
+   "0DCA5C"
+  ],
+  "codec": "game",
+  "jp": "「まだ、飽きてないか？」{e}",
+  "max": 27,
+  "box": "elder_dialogue",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0AD21C",
+  "ptr": [
+   "0DCA70"
+  ],
+  "codec": "game",
+  "jp": "「私は・・・・・・・・・飽きた」{e}",
+  "max": 35,
+  "box": "elder_dialogue",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0AD240",
+  "ptr": [
+   "0DCA84"
+  ],
+  "codec": "game",
+  "jp": "「・・・・・・他のゲームを買えば良かったのにな」{e}",
+  "max": 51,
+  "box": "elder_dialogue",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0AD274",
+  "ptr": [
+   "0DCA98"
+  ],
+  "codec": "game",
+  "jp": "「・・・・・・後悔しているだろ？」{e}",
+  "max": 35,
+  "box": "elder_dialogue",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0AD298",
+  "ptr": [
+   "0DCAAC"
+  ],
+  "codec": "game",
+  "jp": "「同情する」{e}",
+  "max": 15,
+  "box": "elder_dialogue",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0AD2A8",
+  "ptr": [
+   "0DCAC0"
+  ],
+  "codec": "game",
+  "jp": "「そして３６０度話を変えるが・・・・・・{n}まぁ、３６０度だから話は変わらないってことだが」{e}",
+  "max": 91,
+  "box": "elder_dialogue",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0AD304",
+  "ptr": [
+   "0DCAD4",
+   "0DCB38"
+  ],
+  "codec": "game",
+  "jp": "「{p}よ、{n}とうとう最後のダンジョンをクリアしおったか」{e}",
+  "max": 55,
+  "box": "elder_dialogue",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0AD33C",
+  "ptr": [
+   "0DCAE8",
+   "0DCB4C"
+  ],
+  "codec": "game",
+  "jp": "「まさか、ここまで無駄な労力を使ってくれるとは{n}思わなかったぞ」{e}",
+  "max": 67,
+  "box": "elder_dialogue",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0AD380",
+  "ptr": [
+   "0DCAFC"
+  ],
+  "codec": "game",
+  "jp": "「しかし、これをクリアするとは・・・」{e}",
+  "max": 39,
+  "box": "elder_dialogue",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0AD3A8",
+  "ptr": [
+   "0DCB10"
+  ],
+  "codec": "game",
+  "jp": "「ホントに暇人だなぁ・・・。おまえ」{e}",
+  "max": 39,
+  "box": "elder_dialogue",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0AD3D0",
+  "ptr": [
+   "0DCB24"
+  ],
+  "codec": "game",
+  "jp": "「いや、でもホントにクリアしてくれてありがと。{n}スタッフ一同感謝しているぞ」{e}",
+  "max": 79,
+  "box": "elder_dialogue",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0AD420",
+  "ptr": [
+   "0DCB60"
+  ],
+  "codec": "game",
+  "jp": "「そして、最後の褒美じゃ。{n}マテリアルプレートも受け取るがよい」{e}",
+  "max": 67,
+  "box": "elder_dialogue",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0AD464",
+  "ptr": [
+   "0DCB74"
+  ],
+  "codec": "game",
+  "jp": "「そして、もう一つの褒美・・・。{n}おまえをいま一度、生き返らせてやろうぞ」{e}",
+  "max": 75,
+  "box": "elder_dialogue",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0AD4B0",
+  "ptr": [
+   "0DCB88"
+  ],
+  "codec": "game",
+  "jp": "「だが、おまえが前に現世で生きてきた記憶、{n}そしてこの世界にいた記憶も消えてしまう」{e}",
+  "max": 87,
+  "box": "elder_dialogue",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0AD508",
+  "ptr": [
+   "0DCB9C"
+  ],
+  "codec": "game",
+  "jp": "「いままで行ってきた悪しき心を忘れ、{n}また新たな人生を過ごすがよい」{e}",
+  "max": 71,
+  "box": "elder_dialogue",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0AD550",
+  "ptr": [
+   "0DCBB0"
+  ],
+  "codec": "game",
+  "jp": "「いや、ホントにクリアしてくれてありがと」{e}",
+  "max": 43,
+  "box": "elder_dialogue",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0AD57C",
+  "ptr": [
+   "0DCBC4"
+  ],
+  "codec": "game",
+  "jp": "「{p}よ、{n}{s}のダンジョンをクリアじゃ」{e}",
+  "max": 39,
+  "box": "elder_dialogue",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0AD5A4",
+  "ptr": [
+   "0DCBD8"
+  ],
+  "codec": "game",
+  "jp": "「では、さらばじゃー・・・・・・・・」{e}",
+  "max": 39,
+  "box": "elder_dialogue",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0AD5CC",
+  "ptr": [
+   "0DCBEC"
+  ],
+  "codec": "game",
+  "jp": "「ん？　もう一度、生きかえりたいだと？」{e}",
+  "max": 43,
+  "box": "elder_dialogue",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0AD5F8",
+  "ptr": [
+   "0DCC00"
+  ],
+  "codec": "game",
+  "jp": "「バカモノメが！　そう何度も容易く生きかえったら、{n}倫理的に問題があるだろうが！」{e}",
+  "max": 83,
+  "box": "elder_dialogue",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0AD64C",
+  "ptr": [
+   "0DCC14"
+  ],
+  "codec": "game",
+  "jp": "「・・・というわけでだ。{n}お前は一生、ここでさまよっているがよい！」{e}",
+  "max": 71,
+  "box": "elder_dialogue",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0AD694",
+  "ptr": [
+   "0DCC28"
+  ],
+  "codec": "game",
+  "jp": "「己が作ったダンジョンは満足したか？{n}それとも不満足か？」{e}",
+  "max": 59,
+  "box": "elder_dialogue",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0AD6D0",
+  "ptr": [
+   "0DCC3C"
+  ],
+  "codec": "game",
+  "jp": "「それとも、他のゲームを遊びたくなったか？」{e}",
+  "max": 47,
+  "box": "elder_dialogue",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0AD700",
+  "ptr": [
+   "0DCC50"
+  ],
+  "codec": "game",
+  "jp": "「どちらにせよ、さらなる難関な己のダンジョンを{n}作成すべく頑張るのじゃ」{e}",
+  "max": 75,
+  "box": "elder_dialogue",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0AD74C",
+  "ptr": [
+   "0DCC64"
+  ],
+  "codec": "game",
+  "jp": "「よくぞ、ここまでたどり着いた」{e}",
+  "max": 35,
+  "box": "elder_dialogue",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0AD770",
+  "ptr": [
+   "0DCC78"
+  ],
+  "codec": "game",
+  "jp": "「お前は、勝ったのだ。奴に勝っだ。{n}暇なぶん、お前が勝ったのじゃ！」{e}",
+  "max": 71,
+  "box": "elder_dialogue",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0AD7B8",
+  "ptr": [
+   "0DCC8C"
+  ],
+  "codec": "game",
+  "jp": "「己に自信を持て！　ダンジョンと共に己を磨け！{n}暇な時間を持て余せ！」{e}",
+  "max": 71,
+  "box": "elder_dialogue",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0AD800",
+  "ptr": [
+   "0DCCA0"
+  ],
+  "codec": "game",
+  "jp": "「・・・以上。さらなる高みを目指すがよい。{n}では、さらばじゃ～・・・・・・」{e}",
+  "max": 79,
+  "box": "elder_dialogue",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

@@ -1,0 +1,426 @@
+[
+ {
+  "id": "0B0A80",
+  "ptr": [
+   "0DDB70"
+  ],
+  "codec": "game",
+  "jp": "あいうえお",
+  "max": 11,
+  "box": "keyboard",
+  "status": "layout",
+  "notes": "Five selectable input glyphs. Change with the keyboard code.",
+  "en": ""
+ },
+ {
+  "id": "0B0A8C",
+  "ptr": [
+   "0DDB74"
+  ],
+  "codec": "game",
+  "jp": "かきくけこ",
+  "max": 11,
+  "box": "keyboard",
+  "status": "layout",
+  "notes": "Five selectable input glyphs. Change with the keyboard code.",
+  "en": ""
+ },
+ {
+  "id": "0B0A98",
+  "ptr": [
+   "0DDB78"
+  ],
+  "codec": "game",
+  "jp": "さしすせそ",
+  "max": 11,
+  "box": "keyboard",
+  "status": "layout",
+  "notes": "Five selectable input glyphs. Change with the keyboard code.",
+  "en": ""
+ },
+ {
+  "id": "0B0AA4",
+  "ptr": [
+   "0DDB7C"
+  ],
+  "codec": "game",
+  "jp": "たちつてと",
+  "max": 11,
+  "box": "keyboard",
+  "status": "layout",
+  "notes": "Five selectable input glyphs. Change with the keyboard code.",
+  "en": ""
+ },
+ {
+  "id": "0B0AB0",
+  "ptr": [
+   "0DDB80"
+  ],
+  "codec": "game",
+  "jp": "なにぬねの",
+  "max": 11,
+  "box": "keyboard",
+  "status": "layout",
+  "notes": "Five selectable input glyphs. Change with the keyboard code.",
+  "en": ""
+ },
+ {
+  "id": "0B0ABC",
+  "ptr": [
+   "0DDB84"
+  ],
+  "codec": "game",
+  "jp": "はひふへほ",
+  "max": 11,
+  "box": "keyboard",
+  "status": "layout",
+  "notes": "Five selectable input glyphs. Change with the keyboard code.",
+  "en": ""
+ },
+ {
+  "id": "0B0AC8",
+  "ptr": [
+   "0DDB88"
+  ],
+  "codec": "game",
+  "jp": "まみむめも",
+  "max": 11,
+  "box": "keyboard",
+  "status": "layout",
+  "notes": "Five selectable input glyphs. Change with the keyboard code.",
+  "en": ""
+ },
+ {
+  "id": "0B0AD4",
+  "ptr": [
+   "0DDB8C"
+  ],
+  "codec": "game",
+  "jp": "や　ゆ　よ",
+  "max": 11,
+  "box": "keyboard",
+  "status": "layout",
+  "notes": "Five selectable input glyphs. Change with the keyboard code.",
+  "en": ""
+ },
+ {
+  "id": "0B0AE0",
+  "ptr": [
+   "0DDB90"
+  ],
+  "codec": "game",
+  "jp": "らりるれろ",
+  "max": 11,
+  "box": "keyboard",
+  "status": "layout",
+  "notes": "Five selectable input glyphs. Change with the keyboard code.",
+  "en": ""
+ },
+ {
+  "id": "0B0AEC",
+  "ptr": [
+   "0DDB94"
+  ],
+  "codec": "game",
+  "jp": "わをん゛゜",
+  "max": 11,
+  "box": "keyboard",
+  "status": "layout",
+  "notes": "Five selectable input glyphs. Change with the keyboard code.",
+  "en": ""
+ },
+ {
+  "id": "0B0AF8",
+  "ptr": [
+   "0DDB98"
+  ],
+  "codec": "game",
+  "jp": "ぁぃぅぇぉ",
+  "max": 11,
+  "box": "keyboard",
+  "status": "layout",
+  "notes": "Five selectable input glyphs. Change with the keyboard code.",
+  "en": ""
+ },
+ {
+  "id": "0B0B04",
+  "ptr": [
+   "0DDB9C"
+  ],
+  "codec": "game",
+  "jp": "っゃゅょゎ",
+  "max": 11,
+  "box": "keyboard",
+  "status": "layout",
+  "notes": "Five selectable input glyphs. Change with the keyboard code.",
+  "en": ""
+ },
+ {
+  "id": "0B0B10",
+  "ptr": [
+   "0DDBA0",
+   "0DDBF0"
+  ],
+  "codec": "game",
+  "jp": "ＡＢＣＤＥ",
+  "max": 11,
+  "box": "keyboard",
+  "status": "layout",
+  "notes": "Five selectable input glyphs. Change with the keyboard code.",
+  "en": ""
+ },
+ {
+  "id": "0B0B1C",
+  "ptr": [
+   "0DDBA4",
+   "0DDBF4"
+  ],
+  "codec": "game",
+  "jp": "ＦＧＨＩＪ",
+  "max": 11,
+  "box": "keyboard",
+  "status": "layout",
+  "notes": "Five selectable input glyphs. Change with the keyboard code.",
+  "en": ""
+ },
+ {
+  "id": "0B0B28",
+  "ptr": [
+   "0DDBA8",
+   "0DDBF8"
+  ],
+  "codec": "game",
+  "jp": "ＫＬＭＮＯ",
+  "max": 11,
+  "box": "keyboard",
+  "status": "layout",
+  "notes": "Five selectable input glyphs. Change with the keyboard code.",
+  "en": ""
+ },
+ {
+  "id": "0B0B34",
+  "ptr": [
+   "0DDBAC",
+   "0DDBFC"
+  ],
+  "codec": "game",
+  "jp": "ＰＱＲＳＴ",
+  "max": 11,
+  "box": "keyboard",
+  "status": "layout",
+  "notes": "Five selectable input glyphs. Change with the keyboard code.",
+  "en": ""
+ },
+ {
+  "id": "0B0B40",
+  "ptr": [
+   "0DDBB0",
+   "0DDC00"
+  ],
+  "codec": "game",
+  "jp": "ＵＶＷＸＹ",
+  "max": 11,
+  "box": "keyboard",
+  "status": "layout",
+  "notes": "Five selectable input glyphs. Change with the keyboard code.",
+  "en": ""
+ },
+ {
+  "id": "0B0B4C",
+  "ptr": [
+   "0DDBB4",
+   "0DDC04"
+  ],
+  "codec": "game",
+  "jp": "Ｚ？！－．",
+  "max": 11,
+  "box": "keyboard",
+  "status": "layout",
+  "notes": "Five selectable input glyphs. Change with the keyboard code.",
+  "en": ""
+ },
+ {
+  "id": "0B0B58",
+  "ptr": [
+   "0DDBB8",
+   "0DDC08"
+  ],
+  "codec": "game",
+  "jp": "１２３４５",
+  "max": 11,
+  "box": "keyboard",
+  "status": "layout",
+  "notes": "Five selectable input glyphs. Change with the keyboard code.",
+  "en": ""
+ },
+ {
+  "id": "0B0B64",
+  "ptr": [
+   "0DDBBC",
+   "0DDC0C"
+  ],
+  "codec": "game",
+  "jp": "６７８９０",
+  "max": 11,
+  "box": "keyboard",
+  "status": "layout",
+  "notes": "Five selectable input glyphs. Change with the keyboard code.",
+  "en": ""
+ },
+ {
+  "id": "0B0B70",
+  "ptr": [
+   "0DDBC0"
+  ],
+  "codec": "game",
+  "jp": "アイウエオ",
+  "max": 11,
+  "box": "keyboard",
+  "status": "layout",
+  "notes": "Five selectable input glyphs. Change with the keyboard code.",
+  "en": ""
+ },
+ {
+  "id": "0B0B7C",
+  "ptr": [
+   "0DDBC4"
+  ],
+  "codec": "game",
+  "jp": "カキクケコ",
+  "max": 11,
+  "box": "keyboard",
+  "status": "layout",
+  "notes": "Five selectable input glyphs. Change with the keyboard code.",
+  "en": ""
+ },
+ {
+  "id": "0B0B88",
+  "ptr": [
+   "0DDBC8"
+  ],
+  "codec": "game",
+  "jp": "サシスセソ",
+  "max": 11,
+  "box": "keyboard",
+  "status": "layout",
+  "notes": "Five selectable input glyphs. Change with the keyboard code.",
+  "en": ""
+ },
+ {
+  "id": "0B0B94",
+  "ptr": [
+   "0DDBCC"
+  ],
+  "codec": "game",
+  "jp": "タチツテト",
+  "max": 11,
+  "box": "keyboard",
+  "status": "layout",
+  "notes": "Five selectable input glyphs. Change with the keyboard code.",
+  "en": ""
+ },
+ {
+  "id": "0B0BA0",
+  "ptr": [
+   "0DDBD0"
+  ],
+  "codec": "game",
+  "jp": "ナニヌネノ",
+  "max": 11,
+  "box": "keyboard",
+  "status": "layout",
+  "notes": "Five selectable input glyphs. Change with the keyboard code.",
+  "en": ""
+ },
+ {
+  "id": "0B0BAC",
+  "ptr": [
+   "0DDBD4"
+  ],
+  "codec": "game",
+  "jp": "ハヒフヘホ",
+  "max": 11,
+  "box": "keyboard",
+  "status": "layout",
+  "notes": "Five selectable input glyphs. Change with the keyboard code.",
+  "en": ""
+ },
+ {
+  "id": "0B0BB8",
+  "ptr": [
+   "0DDBD8"
+  ],
+  "codec": "game",
+  "jp": "マミムメモ",
+  "max": 11,
+  "box": "keyboard",
+  "status": "layout",
+  "notes": "Five selectable input glyphs. Change with the keyboard code.",
+  "en": ""
+ },
+ {
+  "id": "0B0BC4",
+  "ptr": [
+   "0DDBDC"
+  ],
+  "codec": "game",
+  "jp": "ヤ　ユ　ヨ",
+  "max": 11,
+  "box": "keyboard",
+  "status": "layout",
+  "notes": "Five selectable input glyphs. Change with the keyboard code.",
+  "en": ""
+ },
+ {
+  "id": "0B0BD0",
+  "ptr": [
+   "0DDBE0"
+  ],
+  "codec": "game",
+  "jp": "ラリルレロ",
+  "max": 11,
+  "box": "keyboard",
+  "status": "layout",
+  "notes": "Five selectable input glyphs. Change with the keyboard code.",
+  "en": ""
+ },
+ {
+  "id": "0B0BDC",
+  "ptr": [
+   "0DDBE4"
+  ],
+  "codec": "game",
+  "jp": "ワヲン゛゜",
+  "max": 11,
+  "box": "keyboard",
+  "status": "layout",
+  "notes": "Five selectable input glyphs. Change with the keyboard code.",
+  "en": ""
+ },
+ {
+  "id": "0B0BE8",
+  "ptr": [
+   "0DDBE8"
+  ],
+  "codec": "game",
+  "jp": "ァィゥェォ",
+  "max": 11,
+  "box": "keyboard",
+  "status": "layout",
+  "notes": "Five selectable input glyphs. Change with the keyboard code.",
+  "en": ""
+ },
+ {
+  "id": "0B0BF4",
+  "ptr": [
+   "0DDBEC"
+  ],
+  "codec": "game",
+  "jp": "ッャュョヮ",
+  "max": 11,
+  "box": "keyboard",
+  "status": "layout",
+  "notes": "Five selectable input glyphs. Change with the keyboard code.",
+  "en": ""
+ }
+]

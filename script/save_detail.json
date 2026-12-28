@@ -1,0 +1,74 @@
+[
+ {
+  "id": "08E758",
+  "ptr": [
+   [
+    "008810",
+    "008820"
+   ]
+  ],
+  "codec": "plain",
+  "jp": "",
+  "max": 3,
+  "box": "save_detail",
+  "status": "data",
+  "notes": "Empty placeholder",
+  "en": ""
+ },
+ {
+  "id": "08E75C",
+  "ptr": [
+   [
+    "008834",
+    "008840"
+   ]
+  ],
+  "codec": "plain",
+  "jp": "ダンジョン名　%sのダンジョン{lf}",
+  "max": 31,
+  "box": "save_detail",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "08E77C",
+  "ptr": [
+   [
+    "00884C",
+    "008858"
+   ]
+  ],
+  "codec": "plain",
+  "jp": "己のデータ",
+  "max": 11,
+  "box": "save_detail",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "08E788",
+  "ptr": [
+   [
+    "008874",
+    "00887C"
+   ],
+   [
+    "0088D0",
+    "0088D8"
+   ],
+   [
+    "008928",
+    "008930"
+   ]
+  ],
+  "codec": "plain",
+  "jp": "吉ダン",
+  "max": 7,
+  "box": "save_detail",
+  "status": "data",
+  "notes": "Save identifier shared by save/load operations. Preserve verbatim.",
+  "en": ""
+ }
+]

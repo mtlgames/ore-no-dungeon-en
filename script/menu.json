@@ -1,0 +1,1382 @@
+[
+ {
+  "id": "0B0D38",
+  "ptr": [
+   "0DDC38"
+  ],
+  "codec": "game",
+  "jp": "ＳＨＯＰ",
+  "max": 11,
+  "box": "menu",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B0D44",
+  "ptr": [
+   "0DDC44"
+  ],
+  "codec": "game",
+  "jp": "長老の家",
+  "max": 11,
+  "box": "menu",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B0D50",
+  "ptr": [
+   "0DDC50",
+   "0DDC6C"
+  ],
+  "codec": "game",
+  "jp": "ダンジョン",
+  "max": 11,
+  "box": "menu",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B0D5C",
+  "ptr": [
+   "0DDC54"
+  ],
+  "codec": "game",
+  "jp": "選択",
+  "max": 7,
+  "box": "menu",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B0D64",
+  "ptr": [
+   "0DDC5C",
+   "0DE9A0"
+  ],
+  "codec": "game",
+  "jp": "アイテム",
+  "max": 11,
+  "box": "menu",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B0D70",
+  "ptr": [
+   "0DDC60"
+  ],
+  "codec": "game",
+  "jp": "倉庫",
+  "max": 7,
+  "box": "menu",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B0D78",
+  "ptr": [
+   "0DDC68"
+  ],
+  "codec": "game",
+  "jp": "己の",
+  "max": 7,
+  "box": "menu",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B0D80",
+  "ptr": [
+   "0DDC74",
+   "0DE978"
+  ],
+  "codec": "game",
+  "jp": "セーブ",
+  "max": 7,
+  "box": "menu",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B0D88",
+  "ptr": [
+   "0DDC78"
+  ],
+  "codec": "game",
+  "jp": "ロード",
+  "max": 7,
+  "box": "menu",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B0D90",
+  "ptr": [
+   "0DDC80"
+  ],
+  "codec": "game",
+  "jp": "街",
+  "max": 3,
+  "box": "menu",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B0D94",
+  "ptr": [
+   "0DDC84"
+  ],
+  "codec": "game",
+  "jp": "入り口",
+  "max": 7,
+  "box": "menu",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B0D9C",
+  "ptr": [
+   "0DDC8C"
+  ],
+  "codec": "game",
+  "jp": "０",
+  "max": 3,
+  "box": "menu",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B0DA0",
+  "ptr": [
+   "0DDC90"
+  ],
+  "codec": "game",
+  "jp": "１",
+  "max": 3,
+  "box": "menu",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B0DA4",
+  "ptr": [
+   "0DDC94"
+  ],
+  "codec": "game",
+  "jp": "２",
+  "max": 3,
+  "box": "menu",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B0DA8",
+  "ptr": [
+   "0DDC98"
+  ],
+  "codec": "game",
+  "jp": "３",
+  "max": 3,
+  "box": "menu",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B0DAC",
+  "ptr": [
+   "0DDC9C"
+  ],
+  "codec": "game",
+  "jp": "４",
+  "max": 3,
+  "box": "menu",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B0DB0",
+  "ptr": [
+   "0DDCA0"
+  ],
+  "codec": "game",
+  "jp": "５",
+  "max": 3,
+  "box": "menu",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B0DB4",
+  "ptr": [
+   "0DDCA4"
+  ],
+  "codec": "game",
+  "jp": "６",
+  "max": 3,
+  "box": "menu",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B0DB8",
+  "ptr": [
+   "0DDCA8"
+  ],
+  "codec": "game",
+  "jp": "７",
+  "max": 3,
+  "box": "menu",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B0DBC",
+  "ptr": [
+   "0DDCAC"
+  ],
+  "codec": "game",
+  "jp": "８",
+  "max": 3,
+  "box": "menu",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B0DC0",
+  "ptr": [
+   "0DDCB0"
+  ],
+  "codec": "game",
+  "jp": "９",
+  "max": 3,
+  "box": "menu",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B0DC4",
+  "ptr": [
+   "0DDCB4"
+  ],
+  "codec": "game",
+  "jp": "－",
+  "max": 3,
+  "box": "menu",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B0DC8",
+  "ptr": [
+   "0DDCB8"
+  ],
+  "codec": "game",
+  "jp": "天空",
+  "max": 7,
+  "box": "menu",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B0DD0",
+  "ptr": [
+   "0DDCBC"
+  ],
+  "codec": "game",
+  "jp": "魔宮",
+  "max": 7,
+  "box": "menu",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B0DD8",
+  "ptr": [
+   "0DDCC0"
+  ],
+  "codec": "game",
+  "jp": "漆黒",
+  "max": 7,
+  "box": "menu",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B0DE0",
+  "ptr": [
+   "0DDCC4"
+  ],
+  "codec": "game",
+  "jp": "剛炎",
+  "max": 7,
+  "box": "menu",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B0DE8",
+  "ptr": [
+   "0DDCC8"
+  ],
+  "codec": "game",
+  "jp": "まどろみ",
+  "max": 11,
+  "box": "menu",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B0DF4",
+  "ptr": [
+   "0DDCCC"
+  ],
+  "codec": "game",
+  "jp": "最後",
+  "max": 7,
+  "box": "menu",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B0DFC",
+  "ptr": [
+   "0DE96C"
+  ],
+  "codec": "game",
+  "jp": "－設　定－",
+  "max": 11,
+  "box": "menu",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B0E08",
+  "ptr": [
+   "0DE970"
+  ],
+  "codec": "game",
+  "jp": "階層",
+  "max": 7,
+  "box": "menu",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B0E10",
+  "ptr": [
+   [
+    "05B9A4",
+    "05B9AC"
+   ],
+   "0DE974",
+   "0DE97C"
+  ],
+  "codec": "game",
+  "jp": "",
+  "max": 3,
+  "box": "menu",
+  "status": "data",
+  "notes": "Empty placeholder",
+  "en": ""
+ },
+ {
+  "id": "0B0E14",
+  "ptr": [
+   "0DE980"
+  ],
+  "codec": "game",
+  "jp": "－－－－－－－－－",
+  "max": 19,
+  "box": "menu",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B0E94",
+  "ptr": [
+   "0DE99C"
+  ],
+  "codec": "game",
+  "jp": "素手",
+  "max": 7,
+  "box": "menu",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B0E9C",
+  "ptr": [
+   "0DE9A4"
+  ],
+  "codec": "game",
+  "jp": "ステータス",
+  "max": 11,
+  "box": "menu",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B0EA8",
+  "ptr": [
+   "0DE9A8"
+  ],
+  "codec": "game",
+  "jp": "クエストの状態",
+  "max": 15,
+  "box": "menu",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B0EB8",
+  "ptr": [
+   "0DE9AC"
+  ],
+  "codec": "game",
+  "jp": "オプション",
+  "max": 11,
+  "box": "menu",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B0EC4",
+  "ptr": [
+   "0DE9B0"
+  ],
+  "codec": "game",
+  "jp": "マテリアルを配置する",
+  "max": 23,
+  "box": "menu",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B0EDC",
+  "ptr": [
+   "0DE9B4"
+  ],
+  "codec": "game",
+  "jp": "プレートを削除する",
+  "max": 19,
+  "box": "menu",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B0EF0",
+  "ptr": [
+   "0DE9B8"
+  ],
+  "codec": "game",
+  "jp": "　　－　ステータス　－",
+  "max": 23,
+  "box": "menu",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B0F08",
+  "ptr": [
+   "0DE9BC"
+  ],
+  "codec": "game",
+  "jp": "ＬＶ　　：",
+  "max": 11,
+  "box": "menu",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B0F14",
+  "ptr": [
+   "0DE9C0"
+  ],
+  "codec": "game",
+  "jp": "攻撃力　：",
+  "max": 11,
+  "box": "menu",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B0F20",
+  "ptr": [
+   "0DE9C4"
+  ],
+  "codec": "game",
+  "jp": "防御力　：",
+  "max": 11,
+  "box": "menu",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B0F2C",
+  "ptr": [
+   "0DE9C8"
+  ],
+  "codec": "game",
+  "jp": "ＥＸＰ　：",
+  "max": 11,
+  "box": "menu",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B0F38",
+  "ptr": [
+   "0DE9CC"
+  ],
+  "codec": "game",
+  "jp": "ＮＥＸＴ：",
+  "max": 11,
+  "box": "menu",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B0F44",
+  "ptr": [
+   "0DE9D0"
+  ],
+  "codec": "game",
+  "jp": "状態　　：",
+  "max": 11,
+  "box": "menu",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B0F50",
+  "ptr": [
+   "0DE9D4"
+  ],
+  "codec": "game",
+  "jp": "　　　－オプション－",
+  "max": 23,
+  "box": "menu",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B0F68",
+  "ptr": [
+   "0DE9D8"
+  ],
+  "codec": "game",
+  "jp": "ダン吉",
+  "max": 7,
+  "box": "menu",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B0F70",
+  "ptr": [
+   "0DE9DC"
+  ],
+  "codec": "game",
+  "jp": "ＢＧＭ",
+  "max": 7,
+  "box": "menu",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B0F78",
+  "ptr": [
+   "0DE9E0"
+  ],
+  "codec": "game",
+  "jp": "画面拡大",
+  "max": 11,
+  "box": "menu",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B0F84",
+  "ptr": [
+   "0DE9E4"
+  ],
+  "codec": "game",
+  "jp": "　",
+  "max": 3,
+  "box": "menu",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B0F88",
+  "ptr": [
+   "0DE9E8"
+  ],
+  "codec": "game",
+  "jp": "目的",
+  "max": 7,
+  "box": "menu",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B0F90",
+  "ptr": [
+   "0DE9EC"
+  ],
+  "codec": "game",
+  "jp": "懸賞",
+  "max": 7,
+  "box": "menu",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B0F98",
+  "ptr": [
+   "0DE9F0"
+  ],
+  "codec": "game",
+  "jp": "ダンジョン生成",
+  "max": 15,
+  "box": "menu",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B0FA8",
+  "ptr": [
+   "0DE9F4"
+  ],
+  "codec": "game",
+  "jp": "ダンジョン攻略",
+  "max": 15,
+  "box": "menu",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B0FB8",
+  "ptr": [
+   "0DE9F8"
+  ],
+  "codec": "game",
+  "jp": "アドホック通信",
+  "max": 15,
+  "box": "menu",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B0FC8",
+  "ptr": [
+   "0DE9FC"
+  ],
+  "codec": "game",
+  "jp": "プレート配置",
+  "max": 15,
+  "box": "menu",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B0FD8",
+  "ptr": [
+   "0DEA00"
+  ],
+  "codec": "game",
+  "jp": "詳細設定",
+  "max": 11,
+  "box": "menu",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B0FE4",
+  "ptr": [
+   "0DEA04"
+  ],
+  "codec": "game",
+  "jp": "賞金設定",
+  "max": 11,
+  "box": "menu",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B0FF0",
+  "ptr": [
+   "0DEA08"
+  ],
+  "codec": "game",
+  "jp": "期限設定",
+  "max": 11,
+  "box": "menu",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B0FFC",
+  "ptr": [
+   "0DEA0C"
+  ],
+  "codec": "game",
+  "jp": "日",
+  "max": 3,
+  "box": "menu",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B1000",
+  "ptr": [
+   "0DEA10"
+  ],
+  "codec": "game",
+  "jp": "ダンジョンをもらう",
+  "max": 19,
+  "box": "menu",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B1014",
+  "ptr": [
+   "0DEA14"
+  ],
+  "codec": "game",
+  "jp": "ダンジョンをあげる",
+  "max": 19,
+  "box": "menu",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B1028",
+  "ptr": [
+   "0DEA18"
+  ],
+  "codec": "game",
+  "jp": "結果をもらう",
+  "max": 15,
+  "box": "menu",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B1038",
+  "ptr": [
+   "0DEA1C"
+  ],
+  "codec": "game",
+  "jp": "結果をあげる",
+  "max": 15,
+  "box": "menu",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B1048",
+  "ptr": [
+   "0DEA20"
+  ],
+  "codec": "game",
+  "jp": "０１－０５階",
+  "max": 15,
+  "box": "menu",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B1058",
+  "ptr": [
+   "0DEA24"
+  ],
+  "codec": "game",
+  "jp": "０６－１０階",
+  "max": 15,
+  "box": "menu",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B1068",
+  "ptr": [
+   "0DEA28"
+  ],
+  "codec": "game",
+  "jp": "１１－１５階",
+  "max": 15,
+  "box": "menu",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B1078",
+  "ptr": [
+   "0DEA2C"
+  ],
+  "codec": "game",
+  "jp": "１６－２０階",
+  "max": 15,
+  "box": "menu",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B1088",
+  "ptr": [
+   "0DEA30"
+  ],
+  "codec": "game",
+  "jp": "２１－２５階",
+  "max": 15,
+  "box": "menu",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B1098",
+  "ptr": [
+   "0DEA34"
+  ],
+  "codec": "game",
+  "jp": "２６－３０階",
+  "max": 15,
+  "box": "menu",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B10A8",
+  "ptr": [
+   "0DEA38"
+  ],
+  "codec": "game",
+  "jp": "３１－３５階",
+  "max": 15,
+  "box": "menu",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B10B8",
+  "ptr": [
+   "0DEA3C"
+  ],
+  "codec": "game",
+  "jp": "３６－４０階",
+  "max": 15,
+  "box": "menu",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B10C8",
+  "ptr": [
+   "0DEA40"
+  ],
+  "codec": "game",
+  "jp": "４１－４５階",
+  "max": 15,
+  "box": "menu",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B10D8",
+  "ptr": [
+   "0DEA44"
+  ],
+  "codec": "game",
+  "jp": "４６－５０階",
+  "max": 15,
+  "box": "menu",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B10E8",
+  "ptr": [
+   "0DEA48"
+  ],
+  "codec": "game",
+  "jp": "５１－５５階",
+  "max": 15,
+  "box": "menu",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B10F8",
+  "ptr": [
+   "0DEA4C"
+  ],
+  "codec": "game",
+  "jp": "５６－６０階",
+  "max": 15,
+  "box": "menu",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B1108",
+  "ptr": [
+   "0DEA50"
+  ],
+  "codec": "game",
+  "jp": "６１－６５階",
+  "max": 15,
+  "box": "menu",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B1118",
+  "ptr": [
+   "0DEA54"
+  ],
+  "codec": "game",
+  "jp": "６６－７０階",
+  "max": 15,
+  "box": "menu",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B1128",
+  "ptr": [
+   "0DEA58"
+  ],
+  "codec": "game",
+  "jp": "７１－７５階",
+  "max": 15,
+  "box": "menu",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B1138",
+  "ptr": [
+   "0DEA5C"
+  ],
+  "codec": "game",
+  "jp": "７６－８０階",
+  "max": 15,
+  "box": "menu",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B1148",
+  "ptr": [
+   "0DEA60"
+  ],
+  "codec": "game",
+  "jp": "８１－８５階",
+  "max": 15,
+  "box": "menu",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B1158",
+  "ptr": [
+   "0DEA64"
+  ],
+  "codec": "game",
+  "jp": "８６－９０階",
+  "max": 15,
+  "box": "menu",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B1168",
+  "ptr": [
+   "0DEA68"
+  ],
+  "codec": "game",
+  "jp": "９１－９５階",
+  "max": 15,
+  "box": "menu",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B1178",
+  "ptr": [
+   "0DEA6C"
+  ],
+  "codec": "game",
+  "jp": "９６－最終階",
+  "max": 15,
+  "box": "menu",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B1188",
+  "ptr": [
+   "0DEA70"
+  ],
+  "codec": "game",
+  "jp": "これまでの戦績",
+  "max": 15,
+  "box": "menu",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B1198",
+  "ptr": [
+   "0DEA74"
+  ],
+  "codec": "game",
+  "jp": "勝利",
+  "max": 7,
+  "box": "menu",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B11A0",
+  "ptr": [
+   "0DEA78"
+  ],
+  "codec": "game",
+  "jp": "敗北",
+  "max": 7,
+  "box": "menu",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B11A8",
+  "ptr": [
+   "0DEA7C"
+  ],
+  "codec": "game",
+  "jp": "{p}{n}のダンジョン",
+  "max": 15,
+  "box": "menu",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B11B8",
+  "ptr": [
+   "0DEA80"
+  ],
+  "codec": "game",
+  "jp": "階層：",
+  "max": 7,
+  "box": "menu",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B11C0",
+  "ptr": [
+   "0DEA84"
+  ],
+  "codec": "game",
+  "jp": "階",
+  "max": 3,
+  "box": "menu",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B11C4",
+  "ptr": [
+   "0DEA88"
+  ],
+  "codec": "game",
+  "jp": "懸賞：",
+  "max": 7,
+  "box": "menu",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B11CC",
+  "ptr": [
+   "0DEA8C"
+  ],
+  "codec": "game",
+  "jp": "Ｇ",
+  "max": 3,
+  "box": "menu",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B11D0",
+  "ptr": [
+   "0DEA90"
+  ],
+  "codec": "game",
+  "jp": "＞",
+  "max": 3,
+  "box": "menu",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B11D4",
+  "ptr": [
+   "0DEA94"
+  ],
+  "codec": "game",
+  "jp": "モンスター",
+  "max": 11,
+  "box": "menu",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B11E0",
+  "ptr": [
+   "0DEA98"
+  ],
+  "codec": "game",
+  "jp": "ルーラ",
+  "max": 7,
+  "box": "menu",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B11E8",
+  "ptr": [
+   "0DEA9C"
+  ],
+  "codec": "game",
+  "jp": "トラップ",
+  "max": 11,
+  "box": "menu",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B11F4",
+  "ptr": [
+   "0DEAA0"
+  ],
+  "codec": "game",
+  "jp": "影響",
+  "max": 7,
+  "box": "menu",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B11FC",
+  "ptr": [
+   "0DEAA4"
+  ],
+  "codec": "game",
+  "jp": "属性",
+  "max": 7,
+  "box": "menu",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B1204",
+  "ptr": [
+   "0DEAA8"
+  ],
+  "codec": "game",
+  "jp": "ボス",
+  "max": 7,
+  "box": "menu",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B120C",
+  "ptr": [
+   "0DEAAC"
+  ],
+  "codec": "game",
+  "jp": "{a}{n}マテリアル",
+  "max": 15,
+  "box": "menu",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B121C",
+  "ptr": [
+   "0DEAB0"
+  ],
+  "codec": "game",
+  "jp": "{a}系の{n}マテリアルを配置{n}する場所です。",
+  "max": 39,
+  "box": "menu",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B169C",
+  "ptr": [
+   [
+    "05B97C",
+    "05B99C"
+   ]
+  ],
+  "codec": "game",
+  "jp": "ヤツ",
+  "max": 11,
+  "box": "menu",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B16A8",
+  "ptr": [
+   "0E1DAC",
+   "0E2658",
+   "0E266C",
+   "0E2680",
+   "0E2694",
+   "0E26A8",
+   "0E26BC",
+   "0E26D0",
+   "0E26E4",
+   "0E26F8",
+   "0E270C",
+   "0E2720",
+   "0E2734",
+   "0E2748",
+   "0E275C",
+   "0E2770",
+   "0E2784",
+   "0E2798",
+   "0E27AC",
+   "0E27C0",
+   "0E27D4",
+   "0E27E8",
+   "0E27FC",
+   "0E2810",
+   "0E2824",
+   "0E2838",
+   "0E284C",
+   "0E2860",
+   "0E2874",
+   "0E2888",
+   "0E289C"
+  ],
+  "codec": "game",
+  "jp": "",
+  "max": 3,
+  "box": "menu",
+  "status": "data",
+  "notes": "Empty placeholder",
+  "en": ""
+ }
+]

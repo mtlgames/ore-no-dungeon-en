@@ -1,0 +1,74 @@
+[
+ {
+  "id": "090020",
+  "ptr": [
+   "0B7E00",
+   "0B7E14",
+   "0B7E28"
+  ],
+  "codec": "plain",
+  "jp": "ＯＮ",
+  "max": 7,
+  "box": "options",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "090028",
+  "ptr": [
+   "0B7E04",
+   "0B7E18",
+   "0B7E2C"
+  ],
+  "codec": "plain",
+  "jp": "／",
+  "max": 3,
+  "box": "options",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "09002C",
+  "ptr": [
+   "0B7E08",
+   "0B7E1C",
+   "0B7E30"
+  ],
+  "codec": "plain",
+  "jp": "ＯＦＦ",
+  "max": 7,
+  "box": "options",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "090034",
+  "ptr": [
+   "0B7E3C"
+  ],
+  "codec": "plain",
+  "jp": "決定",
+  "max": 7,
+  "box": "options",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "09003C",
+  "ptr": [
+   "0B7E40",
+   "0B7E44"
+  ],
+  "codec": "plain",
+  "jp": "",
+  "max": 3,
+  "box": "options",
+  "status": "data",
+  "notes": "Empty placeholder",
+  "en": ""
+ }
+]

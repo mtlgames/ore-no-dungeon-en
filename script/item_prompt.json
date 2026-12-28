@@ -1,0 +1,54 @@
+[
+ {
+  "id": "08FDD4",
+  "ptr": [
+   [
+    "034B40",
+    "034B50"
+   ],
+   [
+    "034C30",
+    "034C48"
+   ],
+   [
+    "034D34",
+    "034D44"
+   ],
+   [
+    "035504",
+    "035508"
+   ],
+   [
+    "0362FC",
+    "03631C"
+   ],
+   [
+    "036AB4",
+    "036AB8"
+   ]
+  ],
+  "codec": "plain",
+  "jp": "",
+  "max": 3,
+  "box": "item_prompt",
+  "status": "data",
+  "notes": "Empty placeholder",
+  "en": ""
+ },
+ {
+  "id": "08FDD8",
+  "ptr": [
+   [
+    "03716C",
+    "03718C"
+   ]
+  ],
+  "codec": "plain",
+  "jp": "決定　　キャンセル",
+  "max": 19,
+  "box": "item_prompt",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

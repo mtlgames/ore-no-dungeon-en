@@ -1,0 +1,4240 @@
+[
+ {
+  "id": "0AC1C8",
+  "ptr": [
+   "0DBB84",
+   "0DBB98",
+   "0DBBAC",
+   "0DBBC0",
+   "0DBBD4",
+   "0DBBE8",
+   "0DBBFC",
+   "0DBC10",
+   "0DBC24",
+   "0DBC38",
+   "0DBC4C",
+   "0DBC60",
+   "0DBC74",
+   "0DBC88",
+   "0DBC9C",
+   "0DBCB0",
+   "0DBCC4",
+   "0DBCD8",
+   "0DBCEC",
+   "0DBD00",
+   "0DBD14",
+   "0DBD28",
+   "0DBD3C",
+   "0DBD50",
+   "0DBD64",
+   "0DBD78",
+   "0DBD8C",
+   "0DBDA0",
+   "0DBDB4",
+   "0DBDC8",
+   "0DBDDC",
+   "0DBDF0",
+   "0DBE04",
+   "0DBE18",
+   "0DBE2C",
+   "0DBE40",
+   "0DBE54",
+   "0DBE68",
+   "0DBE7C",
+   "0DBE90",
+   "0DBEA4",
+   "0DBEB8",
+   "0DBECC",
+   "0DBEE0",
+   "0DBEF4",
+   "0DBF08",
+   "0DBF1C",
+   "0DBF30",
+   "0DBF44",
+   "0DBF58",
+   "0DBF6C",
+   "0DBF80",
+   "0DBF94",
+   "0DBFA8",
+   "0DBFBC",
+   "0DBFD0",
+   "0DBFE4",
+   "0DBFF8",
+   "0DC00C",
+   "0DC020",
+   "0DC034",
+   "0DC048",
+   "0DC05C",
+   "0DC070",
+   "0DC084",
+   "0DC098",
+   "0DC0AC",
+   "0DC0C0",
+   "0DC0D4",
+   "0DC0E8",
+   "0DC0FC",
+   "0DC110",
+   "0DC124",
+   "0DC138",
+   "0DC14C",
+   "0DC160",
+   "0DC174",
+   "0DC188",
+   "0DC19C",
+   "0DC1B0",
+   "0DC1C4",
+   "0DC1D8",
+   "0DC1EC",
+   "0DC200",
+   "0DC214",
+   "0DC228",
+   "0DC23C",
+   "0DC250",
+   "0DC264",
+   "0DC278",
+   "0DC28C",
+   "0DC2A0",
+   "0DC2B4",
+   "0DC2C8",
+   "0DC2DC",
+   "0DC2F0",
+   "0DC304",
+   "0DC318",
+   "0DC32C",
+   "0DC340",
+   "0DC354",
+   "0DC368"
+  ],
+  "codec": "game",
+  "jp": "LOSＴ",
+  "max": 7,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0AC1D0",
+  "ptr": [
+   "0DC37C"
+  ],
+  "codec": "game",
+  "jp": "トラップルーレットが発動しました。{n}○ボタンでルーレットを止めてください。{e}",
+  "max": 75,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0AC21C",
+  "ptr": [
+   "0DC390"
+  ],
+  "codec": "game",
+  "jp": "回避成功！{n}トラップを解除しました。{e}",
+  "max": 39,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0AC244",
+  "ptr": [
+   "0DC3A4"
+  ],
+  "codec": "game",
+  "jp": "回避失敗！{n}トラップが発動します。{e}",
+  "max": 35,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0AC268",
+  "ptr": [
+   "0DC3B8"
+  ],
+  "codec": "game",
+  "jp": "{p}はレベル{d}上がった。{e}",
+  "max": 23,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0AC280",
+  "ptr": [
+   "0DC3CC"
+  ],
+  "codec": "game",
+  "jp": "{m}に{d}のダメージ！{e}",
+  "max": 19,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0AC294",
+  "ptr": [
+   "0DC3E0"
+  ],
+  "codec": "game",
+  "jp": "{m}を倒した！{e}",
+  "max": 15,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0AC2A4",
+  "ptr": [
+   "0DC3F4"
+  ],
+  "codec": "game",
+  "jp": "経験値{d}を手に入れました。{e}",
+  "max": 27,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0AC2C0",
+  "ptr": [
+   "0DC408"
+  ],
+  "codec": "game",
+  "jp": "{d}ＧＯＬＤ手に入れました。{e}",
+  "max": 27,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0AC2DC",
+  "ptr": [
+   "0DC41C"
+  ],
+  "codec": "game",
+  "jp": "{s}を吸い込みました。{n}ストックに追加します。{e}",
+  "max": 43,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0AC308",
+  "ptr": [
+   "0DC430"
+  ],
+  "codec": "game",
+  "jp": "ストックアイテムが一杯で吸い込めません。{e}",
+  "max": 43,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0AC334",
+  "ptr": [
+   "0DC444"
+  ],
+  "codec": "game",
+  "jp": "この場所では吐き出す事ができません。{e}",
+  "max": 39,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0AC35C",
+  "ptr": [
+   "0DC458"
+  ],
+  "codec": "game",
+  "jp": "{m}が宝箱を落とした。{e}",
+  "max": 23,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0AC374",
+  "ptr": [
+   "0DC46C"
+  ],
+  "codec": "game",
+  "jp": "{i}が壊れた。{e}",
+  "max": 15,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0AC384",
+  "ptr": [
+   "0DC480"
+  ],
+  "codec": "game",
+  "jp": "{i}を使いました。{e}",
+  "max": 19,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0AC398",
+  "ptr": [
+   "0DC494"
+  ],
+  "codec": "game",
+  "jp": "{s}を受けました。{e}",
+  "max": 19,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0AC3AC",
+  "ptr": [
+   "0DC4A8"
+  ],
+  "codec": "game",
+  "jp": "ＨＰが{d}回復した。{e}",
+  "max": 19,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0AC3C0",
+  "ptr": [
+   "0DC4BC"
+  ],
+  "codec": "game",
+  "jp": "ニオイを{d}消した。{e}",
+  "max": 19,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0AC3D4",
+  "ptr": [
+   "0DC4D0"
+  ],
+  "codec": "game",
+  "jp": "{i}を盗まれた。{e}",
+  "max": 15,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0AC3E4",
+  "ptr": [
+   "0DC4E4"
+  ],
+  "codec": "game",
+  "jp": "石碑の謎を解く事に成功しました！{e}",
+  "max": 35,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0AC408",
+  "ptr": [
+   "0DC4F8"
+  ],
+  "codec": "game",
+  "jp": "クエストをクリアしました！{e}",
+  "max": 27,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0AC424",
+  "ptr": [
+   "0DC50C"
+  ],
+  "codec": "game",
+  "jp": "{i}をクリアしました！{e}",
+  "max": 23,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0AC43C",
+  "ptr": [
+   "0DC520"
+  ],
+  "codec": "game",
+  "jp": "ダンジョン選択{n}　　―冒険するダンジョンを選択します。―{e}",
+  "max": 59,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0AC478",
+  "ptr": [
+   "0DC534"
+  ],
+  "codec": "game",
+  "jp": "アイテム倉庫{n}　　―持ち物の入れ替えができます。―{e}",
+  "max": 51,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0AC4AC",
+  "ptr": [
+   "0DC548"
+  ],
+  "codec": "game",
+  "jp": "己のダンジョン{n}　　―ダンジョン作成や通信ができます。―{e}",
+  "max": 59,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0AC4E8",
+  "ptr": [
+   "0DC55C"
+  ],
+  "codec": "game",
+  "jp": "長老の家{n}　　―クエストを受けられます。―{e}",
+  "max": 43,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0AC514",
+  "ptr": [
+   "0DC570"
+  ],
+  "codec": "game",
+  "jp": "ＳＨＯＰ{n}　　―アイテムが売買できます。―{e}",
+  "max": 43,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0AC540",
+  "ptr": [
+   "0DC584"
+  ],
+  "codec": "game",
+  "jp": "セーブ／ロード（”メモリースティック　デュオ”）{n}　　―セーブ、ロード、削除ができます。―{e}",
+  "max": 91,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0AC59C",
+  "ptr": [
+   "0DC598"
+  ],
+  "codec": "game",
+  "jp": "どのアイテムを飾るか選択してください。{e}",
+  "max": 39,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0AC5C4",
+  "ptr": [
+   "0DC5AC"
+  ],
+  "codec": "game",
+  "jp": "相手からダンジョンをもらいます。{e}",
+  "max": 35,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0AC5E8",
+  "ptr": [
+   "0DC5C0"
+  ],
+  "codec": "game",
+  "jp": "相手にダンジョンをあげます。{e}",
+  "max": 31,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0AC608",
+  "ptr": [
+   "0DC5D4"
+  ],
+  "codec": "game",
+  "jp": "ダンジョン探索の結果をもらいます。{e}",
+  "max": 35,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0AC62C",
+  "ptr": [
+   "0DC5E8"
+  ],
+  "codec": "game",
+  "jp": "ダンジョン探索の結果をあげます。{e}",
+  "max": 35,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0AC650",
+  "ptr": [
+   "0DC5FC"
+  ],
+  "codec": "game",
+  "jp": "通信の各種設定が行えます。{e}",
+  "max": 27,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0AC66C",
+  "ptr": [
+   "0DC610"
+  ],
+  "codec": "game",
+  "jp": "通信を終了します。{e}",
+  "max": 19,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0AC680",
+  "ptr": [
+   "0DC624"
+  ],
+  "codec": "game",
+  "jp": "通信中です。しばらくお待ちください。{e}",
+  "max": 39,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0AC6A8",
+  "ptr": [
+   "0DC638"
+  ],
+  "codec": "game",
+  "jp": "{s}さんと繋がりました。{e}",
+  "max": 23,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0AC6C0",
+  "ptr": [
+   "0DC64C"
+  ],
+  "codec": "game",
+  "jp": "通信に失敗しました。{n}もう一度、通信を行ってください。{e}",
+  "max": 55,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0AC6F8",
+  "ptr": [
+   "0DC660"
+  ],
+  "codec": "game",
+  "jp": "ダンジョンをもらいました。{e}",
+  "max": 27,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0AC714",
+  "ptr": [
+   "0DC674"
+  ],
+  "codec": "game",
+  "jp": "ダンジョンをもらうことができませんでした。{n}もう一度、通信を行ってください。{e}",
+  "max": 79,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0AC764",
+  "ptr": [
+   "0DC688"
+  ],
+  "codec": "game",
+  "jp": "ダンジョンをあげました。{e}",
+  "max": 27,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0AC780",
+  "ptr": [
+   "0DC69C"
+  ],
+  "codec": "game",
+  "jp": "ダンジョンをあげることができませんでした。{n}もう一度、通信を行ってください。{e}",
+  "max": 79,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0AC7D0",
+  "ptr": [
+   "0DC6B0"
+  ],
+  "codec": "game",
+  "jp": "パスワードを認証しました。{e}",
+  "max": 27,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0AC7EC",
+  "ptr": [
+   "0DC6C4"
+  ],
+  "codec": "game",
+  "jp": "パスワードを失敗しました。{e}",
+  "max": 27,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0AC808",
+  "ptr": [
+   "0DC6D8"
+  ],
+  "codec": "game",
+  "jp": "設定する場所を選択してください。{e}",
+  "max": 35,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0AC82C",
+  "ptr": [
+   "0DC6EC"
+  ],
+  "codec": "game",
+  "jp": "編集するプレートを選択してください。{e}",
+  "max": 39,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0AC854",
+  "ptr": [
+   "0DC700"
+  ],
+  "codec": "game",
+  "jp": "これでよろしいですか？{n}{ask}{e}",
+  "max": 27,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0AC870",
+  "ptr": [
+   "0DC714"
+  ],
+  "codec": "game",
+  "jp": "{q}セーブ{sep}ロード{sep}削除{sep}戻る{q}{e}",
+  "max": 27,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0AC88C",
+  "ptr": [
+   "0DC728"
+  ],
+  "codec": "game",
+  "jp": "あなたの名前を入力してください。{e}",
+  "max": 35,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0AC8B0",
+  "ptr": [
+   "0DC73C"
+  ],
+  "codec": "game",
+  "jp": "{p}という名前でよろしいですか？{n}{ask}{e}",
+  "max": 35,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0AC8D4",
+  "ptr": [
+   "0DC750"
+  ],
+  "codec": "game",
+  "jp": "その名前は使用できません。{n}もう一度、名前を入力してください。{e}",
+  "max": 63,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0AC914",
+  "ptr": [
+   "0DC764"
+  ],
+  "codec": "game",
+  "jp": "{i}{e}",
+  "max": 3,
+  "box": "messages",
+  "status": "control",
+  "notes": "Control bytes only",
+  "en": ""
+ },
+ {
+  "id": "0AC918",
+  "ptr": [
+   "0DC778"
+  ],
+  "codec": "game",
+  "jp": "{q}アイテムを入れ替える{sep}アイテムを飾る{sep}アイテムを見る{sep}倉庫から出る{q}{e}",
+  "max": 67,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0AD850",
+  "ptr": [
+   "0DCCB4"
+  ],
+  "codec": "game",
+  "jp": "{s}を吐出した。{e}",
+  "max": 15,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0AD860",
+  "ptr": [
+   "0DCCC8"
+  ],
+  "codec": "game",
+  "jp": "体内から毒が消えた。{e}",
+  "max": 23,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0AD878",
+  "ptr": [
+   "0DCCDC"
+  ],
+  "codec": "game",
+  "jp": "このフロア内では、毒を受けなくなった。{e}",
+  "max": 39,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0AD8A0",
+  "ptr": [
+   "0DCCF0"
+  ],
+  "codec": "game",
+  "jp": "このフロア内では、ダメージを受けなくなった。{e}",
+  "max": 47,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0AD8D0",
+  "ptr": [
+   "0DCD04"
+  ],
+  "codec": "game",
+  "jp": "攻撃力が２倍になった。{e}",
+  "max": 23,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0AD8E8",
+  "ptr": [
+   "0DCD18"
+  ],
+  "codec": "game",
+  "jp": "防御力が１．５倍になった。{e}",
+  "max": 27,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0AD904",
+  "ptr": [
+   "0DCD2C"
+  ],
+  "codec": "game",
+  "jp": "ニオイが０になった。{e}",
+  "max": 23,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0AD91C",
+  "ptr": [
+   "0DCD40"
+  ],
+  "codec": "game",
+  "jp": "ここでは、ニオイが増えなくなった。{e}",
+  "max": 35,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0AD940",
+  "ptr": [
+   "0DCD54"
+  ],
+  "codec": "game",
+  "jp": "トラップがすべて見えるようになった。{e}",
+  "max": 39,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0AD968",
+  "ptr": [
+   "0DCD68"
+  ],
+  "codec": "game",
+  "jp": "モンスターのレベルが見えるようになった。{e}",
+  "max": 43,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0AD994",
+  "ptr": [
+   "0DCD7C"
+  ],
+  "codec": "game",
+  "jp": "宝箱のある場所が見えるようになった。{e}",
+  "max": 39,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0AD9BC",
+  "ptr": [
+   "0DCD90"
+  ],
+  "codec": "game",
+  "jp": "階層扉の方向を向くとスズがなります。{e}",
+  "max": 39,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0AD9E4",
+  "ptr": [
+   "0DCDA4"
+  ],
+  "codec": "game",
+  "jp": "ダンジョンを脱出します。{e}",
+  "max": 27,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0ADA00",
+  "ptr": [
+   "0DCDB8"
+  ],
+  "codec": "game",
+  "jp": "{d}階、進みました。{e}",
+  "max": 19,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0ADA14",
+  "ptr": [
+   "0DCDCC"
+  ],
+  "codec": "game",
+  "jp": "{d}階、戻りました。{e}",
+  "max": 19,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0ADA28",
+  "ptr": [
+   "0DCDE0"
+  ],
+  "codec": "game",
+  "jp": "耐久度が{d}、上がった。{e}",
+  "max": 23,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0ADA40",
+  "ptr": [
+   "0DCDF4"
+  ],
+  "codec": "game",
+  "jp": "耐久度が{d}、下がった。{e}",
+  "max": 23,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0ADA58",
+  "ptr": [
+   "0DCE08"
+  ],
+  "codec": "game",
+  "jp": "スロットに補充されました。{e}",
+  "max": 27,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0ADA74",
+  "ptr": [
+   "0DCE1C"
+  ],
+  "codec": "game",
+  "jp": "このフロア内では、罠に掛からなくなりました。{e}",
+  "max": 47,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0ADAA4",
+  "ptr": [
+   "0DCE30"
+  ],
+  "codec": "game",
+  "jp": "弱いモンスターが近づかなくなりました。{e}",
+  "max": 39,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0ADACC",
+  "ptr": [
+   "0DCE44"
+  ],
+  "codec": "game",
+  "jp": "このフロアのモンスターを全て消し去りました。{e}",
+  "max": 47,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0ADAFC",
+  "ptr": [
+   "0DCE58"
+  ],
+  "codec": "game",
+  "jp": "このフロアのトラップを全て消しました。{e}",
+  "max": 39,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0ADB24",
+  "ptr": [
+   "0DCE6C"
+  ],
+  "codec": "game",
+  "jp": "トラップルーレットが回避しやすくなりました。{e}",
+  "max": 47,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0ADB54",
+  "ptr": [
+   "0DCE80"
+  ],
+  "codec": "game",
+  "jp": "{m}は動けなくなった。{e}",
+  "max": 23,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0ADB6C",
+  "ptr": [
+   "0DCE94"
+  ],
+  "codec": "game",
+  "jp": "{m}は目が潰されました。{e}",
+  "max": 23,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0ADB84",
+  "ptr": [
+   "0DCEA8"
+  ],
+  "codec": "game",
+  "jp": "別の場所に移動します。{e}",
+  "max": 23,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0ADB9C",
+  "ptr": [
+   "0DCEBC"
+  ],
+  "codec": "game",
+  "jp": "敵が近づくようになりました。{e}",
+  "max": 31,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0ADBBC",
+  "ptr": [
+   "0DCED0"
+  ],
+  "codec": "game",
+  "jp": "{p}はレベルが{d}下がった。{e}",
+  "max": 23,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0ADBD4",
+  "ptr": [
+   "0DCEE4"
+  ],
+  "codec": "game",
+  "jp": "瀕死状態での攻撃力が１０倍になった。{e}",
+  "max": 39,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0ADBFC",
+  "ptr": [
+   "0DCEF8"
+  ],
+  "codec": "game",
+  "jp": "{m}のレベルが{d}下がった。{e}",
+  "max": 23,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0ADC14",
+  "ptr": [
+   "0DCF0C"
+  ],
+  "codec": "game",
+  "jp": "{m}のレベルが{d}上がった。{e}",
+  "max": 23,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0ADC2C",
+  "ptr": [
+   "0DCF20"
+  ],
+  "codec": "game",
+  "jp": "複数の通信相手を発見しました。{n}通信する相手を選んでください。{e}",
+  "max": 63,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0ADC6C",
+  "ptr": [
+   "0DCF34"
+  ],
+  "codec": "game",
+  "jp": "アドホック通信をしますか？{n}{ask}{e}",
+  "max": 31,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0ADC8C",
+  "ptr": [
+   "0DCF48"
+  ],
+  "codec": "game",
+  "jp": "ダンジョンをもらいますか？{n}{ask}{e}",
+  "max": 31,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0ADCAC",
+  "ptr": [
+   "0DCF5C"
+  ],
+  "codec": "game",
+  "jp": "ダンジョンをあげますか？{n}{ask}{e}",
+  "max": 27,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0ADCC8",
+  "ptr": [
+   "0DCF70"
+  ],
+  "codec": "game",
+  "jp": "上書きを行うと、{n}現在の「奴のダンジョン」を放棄し{n}「負け」になりますがよろしいですか？{n}{ask}{e}",
+  "max": 91,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0ADD24",
+  "ptr": [
+   "0DCF84"
+  ],
+  "codec": "game",
+  "jp": "自分の作りたいダンジョンを作ることができます。{e}",
+  "max": 47,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0ADD54",
+  "ptr": [
+   "0DCF98"
+  ],
+  "codec": "game",
+  "jp": "自分が作ったダンジョンを遊んだり、{n}ボスマテリアルを成長させることができます。{e}",
+  "max": 79,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0ADDA4",
+  "ptr": [
+   "0DCFAC"
+  ],
+  "codec": "game",
+  "jp": "自分が作ったダンジョンを友達に貸したり、{n}借りたりすることができます。{e}",
+  "max": 71,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0ADDEC",
+  "ptr": [
+   "0DCFC0"
+  ],
+  "codec": "game",
+  "jp": "「イタタタタ・・・{n}なんで俺がこんな目に合わなきゃいけないんだ？」{e}",
+  "max": 67,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0ADE30",
+  "ptr": [
+   "0DCFD4"
+  ],
+  "codec": "game",
+  "jp": "「・・・ってオイ。ここはどこだよ！？{n}どこかの街の入り口みたいだが・・・」{e}",
+  "max": 75,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0ADE7C",
+  "ptr": [
+   "0DCFE8"
+  ],
+  "codec": "game",
+  "jp": "「よく来たね。アンタたち」{e}",
+  "max": 27,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0ADE98",
+  "ptr": [
+   "0DCFFC"
+  ],
+  "codec": "game",
+  "jp": "「先ほど裁判官から話は聞かせてもらったよ。{n}また、とんでもない試練を受けに来たもんだな」{e}",
+  "max": 91,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0ADEF4",
+  "ptr": [
+   "0DD010"
+  ],
+  "codec": "game",
+  "jp": "「おっと、自己紹介が遅れたが、私はこの街を{n}取り仕切っているサブリナだ。よろしくな」{e}",
+  "max": 87,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0ADF4C",
+  "ptr": [
+   "0DD024"
+  ],
+  "codec": "game",
+  "jp": "「で、さっそくだが、アンタたちが試練として受ける{n}ダンジョンについて説明させてもらうよ」{e}",
+  "max": 91,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0ADFA8",
+  "ptr": [
+   "0DD038"
+  ],
+  "codec": "game",
+  "jp": "～ダンジョンについて～{e}",
+  "max": 23,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0ADFC0",
+  "ptr": [
+   "0DD04C"
+  ],
+  "codec": "game",
+  "jp": "「この世界でダンジョンは《生き物》の一種とされていてな。{n}入るたびに内部の形を変える力を持っている」{e}",
+  "max": 103,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0AE028",
+  "ptr": [
+   "0DD060"
+  ],
+  "codec": "game",
+  "jp": "「そのなかには、ときには不利なモンスターや罠が、{n}ときには便利なアイテムや装備品が落ちていたりする」{e}",
+  "max": 103,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0AE090",
+  "ptr": [
+   "0DD074"
+  ],
+  "codec": "game",
+  "jp": "「もしもダンジョンで倒れてしまった場合は持っている{n}アイテムはすべて無くなるから、気をつけるんだな」{e}",
+  "max": 103,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0AE0F8",
+  "ptr": [
+   "0DD088"
+  ],
+  "codec": "game",
+  "jp": "「これをアンタたちは試練として{n} 受けなければならない」{e}",
+  "max": 55,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0AE130",
+  "ptr": [
+   "0DD09C"
+  ],
+  "codec": "game",
+  "jp": "「まぁ、とても大変かと思う。{n}だから、街の施設でサポートできるようにしているぞ」{e}",
+  "max": 83,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0AE184",
+  "ptr": [
+   "0DD0B0"
+  ],
+  "codec": "game",
+  "jp": "～街の施設について～{e}",
+  "max": 23,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0AE19C",
+  "ptr": [
+   "0DD0C4"
+  ],
+  "codec": "game",
+  "jp": "「街には６つの施設がある。簡単に説明すると・・・」{e}",
+  "max": 51,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0AE1D0",
+  "ptr": [
+   "0DD0D8"
+  ],
+  "codec": "game",
+  "jp": "「アイテムの売買ができる《ＳＨＯＰ》」{e}",
+  "max": 39,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0AE1F8",
+  "ptr": [
+   "0DD0EC"
+  ],
+  "codec": "game",
+  "jp": "「私の家で、クエストを受ける事ができる《長老の家》」{e}",
+  "max": 55,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0AE230",
+  "ptr": [
+   "0DD100"
+  ],
+  "codec": "game",
+  "jp": "「試練の入り口である《ダンジョン選択》」{e}",
+  "max": 43,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0AE25C",
+  "ptr": [
+   "0DD114"
+  ],
+  "codec": "game",
+  "jp": "「手に入れたアイテムを預ける《アイテム倉庫》」{e}",
+  "max": 47,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0AE28C",
+  "ptr": [
+   "0DD128"
+  ],
+  "codec": "game",
+  "jp": "「自分が作りたいダンジョンを作ったり{n}交換することができる《己のダンジョン》」{e}",
+  "max": 79,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0AE2DC",
+  "ptr": [
+   "0DD13C"
+  ],
+  "codec": "game",
+  "jp": "「今まで遊んだ内容を記憶する《セーブ／ロード》」{e}",
+  "max": 51,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0AE310",
+  "ptr": [
+   "0DD150"
+  ],
+  "codec": "game",
+  "jp": "「・・・とまぁこの施設を上手に利用して{n}６つのダンジョンを攻略するんだな」{e}",
+  "max": 75,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0AE35C",
+  "ptr": [
+   "0DD164"
+  ],
+  "codec": "game",
+  "jp": "「まずは、《天空のダンジョン》の試練を{n}受けてみるといい」{e}",
+  "max": 59,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0AE398",
+  "ptr": [
+   "0DD178"
+  ],
+  "codec": "game",
+  "jp": "「今はそのダンジョンしか入れないが、{n}攻略すれば次のダンジョンの入口が開くはずだ」{e}",
+  "max": 83,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0AE3EC",
+  "ptr": [
+   "0DD18C"
+  ],
+  "codec": "game",
+  "jp": "「それじゃあ、私はいつも《長老の家》にいるからな。{n}分からないことがあったら私の所に来るといいさ」{e}",
+  "max": 99,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0AE450",
+  "ptr": [
+   "0DD1A0"
+  ],
+  "codec": "game",
+  "jp": "「では、幸運を祈る」{e}",
+  "max": 23,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0AE468",
+  "ptr": [
+   "0DD1B4"
+  ],
+  "codec": "game",
+  "jp": "{m}に防御され、攻撃をはじかれました。{e}",
+  "max": 39,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0AE490",
+  "ptr": [
+   "0DD1C8"
+  ],
+  "codec": "game",
+  "jp": "{q}なにか買う{sep}なにか売る{sep}冷やかし{sep}店を出る{q}{e}",
+  "max": 43,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0AE4BC",
+  "ptr": [
+   "0DD1DC"
+  ],
+  "codec": "game",
+  "jp": "{q}クエストを受ける{sep}クエストをキャンセル{sep}クエストを確認する{sep}戻る{q}{e}",
+  "max": 67,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0AE500",
+  "ptr": [
+   "0DD1F0"
+  ],
+  "codec": "game",
+  "jp": "リュックとストックアイテムを表示して、{n}アイテムを使ったり、整理することができます。{e}",
+  "max": 87,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0AE558",
+  "ptr": [
+   "0DD204"
+  ],
+  "codec": "game",
+  "jp": "プレイヤーのレベルやステータス異常を表示します。{e}",
+  "max": 51,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0AE58C",
+  "ptr": [
+   "0DD218"
+  ],
+  "codec": "game",
+  "jp": "受けているクエストの内容を表示します。{e}",
+  "max": 39,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0AE5B4",
+  "ptr": [
+   "0DD22C"
+  ],
+  "codec": "game",
+  "jp": "音楽やダン吉の声の設定を表示します。{e}",
+  "max": 39,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0AE5DC",
+  "ptr": [
+   "0DD240"
+  ],
+  "codec": "game",
+  "jp": "ダン吉がうるさいくらいに、喋りかけてきます。{e}",
+  "max": 47,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0AE60C",
+  "ptr": [
+   "0DD254"
+  ],
+  "codec": "game",
+  "jp": "ダン吉がおとなしくなり、喋らなくなります。{e}",
+  "max": 43,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0AE638",
+  "ptr": [
+   "0DD268"
+  ],
+  "codec": "game",
+  "jp": "音楽を流します。{e}",
+  "max": 19,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0AE64C",
+  "ptr": [
+   "0DD27C"
+  ],
+  "codec": "game",
+  "jp": "音楽を止めます。{e}",
+  "max": 19,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0AE660",
+  "ptr": [
+   "0DD290"
+  ],
+  "codec": "game",
+  "jp": "ダンジョン探索中の画面が拡大されます。{e}",
+  "max": 39,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0AE688",
+  "ptr": [
+   "0DD2A4"
+  ],
+  "codec": "game",
+  "jp": "ダンジョン探索中の画面がそのままになります。{e}",
+  "max": 47,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0AE6B8",
+  "ptr": [
+   "0DD2B8"
+  ],
+  "codec": "game",
+  "jp": "オプションの設定を反映して終了します。{e}",
+  "max": 39,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0AE6E0",
+  "ptr": [
+   "0DD2CC"
+  ],
+  "codec": "game",
+  "jp": "{p}は{d}のダメージを受けた！{e}",
+  "max": 27,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0AE6FC",
+  "ptr": [
+   "0DD2E0"
+  ],
+  "codec": "game",
+  "jp": "己のダンジョンの設定に必要な{n}プレートを配置します。{e}",
+  "max": 55,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0AE734",
+  "ptr": [
+   "0DD2F4"
+  ],
+  "codec": "game",
+  "jp": "通信相手に貸すときのレンタル期間や{n}賞金額の設定ができます。{e}",
+  "max": 63,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0AE774",
+  "ptr": [
+   "0DD308"
+  ],
+  "codec": "game",
+  "jp": "相手に貸すときの懸賞金額を設定します。{e}",
+  "max": 39,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0AE79C",
+  "ptr": [
+   "0DD31C"
+  ],
+  "codec": "game",
+  "jp": "相手に貸すときのレンタル期間を設定します。{e}",
+  "max": 43,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0AE7C8",
+  "ptr": [
+   "0DD330"
+  ],
+  "codec": "game",
+  "jp": "{s}トラップが発動しました。{e}",
+  "max": 27,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0AE7E4",
+  "ptr": [
+   "0DD344"
+  ],
+  "codec": "game",
+  "jp": "床から毒ガスが吹き出てきた！{n}{p}は毒におかされた！{e}",
+  "max": 51,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0AE818",
+  "ptr": [
+   "0DD358"
+  ],
+  "codec": "game",
+  "jp": "床からヤリが飛び出した！{e}",
+  "max": 27,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0AE834",
+  "ptr": [
+   "0DD36C"
+  ],
+  "codec": "game",
+  "jp": "落とし穴に落ちた。次の階に移動します。{e}",
+  "max": 39,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0AE85C",
+  "ptr": [
+   "0DD380"
+  ],
+  "codec": "game",
+  "jp": "警報床を踏んだ！{n}周りにいる敵に気づかれた！{e}",
+  "max": 47,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0AE88C",
+  "ptr": [
+   "0DD394"
+  ],
+  "codec": "game",
+  "jp": "目の前にモンスターが呼び出された！{e}",
+  "max": 35,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0AE8B0",
+  "ptr": [
+   "0DD3A8"
+  ],
+  "codec": "game",
+  "jp": "回復床を踏んだ！ＨＰが全回復した。{e}",
+  "max": 35,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0AE8D4",
+  "ptr": [
+   "0DD3BC"
+  ],
+  "codec": "game",
+  "jp": "ワープ床を踏んだ。{n}違う場所へ飛ばされてしまいました。{e}",
+  "max": 55,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0AE90C",
+  "ptr": [
+   "0DD3D0"
+  ],
+  "codec": "game",
+  "jp": "ドアが爆発した！{n}{p}は{d}のダメージを受けた！{e}",
+  "max": 43,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0AE938",
+  "ptr": [
+   "0DD3E4"
+  ],
+  "codec": "game",
+  "jp": "壁を壊した！{n}あたらしい道が切り開かれた。{e}",
+  "max": 43,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0AE964",
+  "ptr": [
+   "0DD3F8"
+  ],
+  "codec": "game",
+  "jp": "扉からモンスターが飛び出してきた！{e}",
+  "max": 35,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0AE988",
+  "ptr": [
+   "0DD40C"
+  ],
+  "codec": "game",
+  "jp": "インディ岩にぶつかった！{n}{p}は{d}のダメージを受けた！{e}",
+  "max": 51,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0AE9BC",
+  "ptr": [
+   "0DD420"
+  ],
+  "codec": "game",
+  "jp": "ぶつかったインディ岩はこなごなに砕けた。{e}",
+  "max": 43,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0AE9E8",
+  "ptr": [
+   "0DD434"
+  ],
+  "codec": "game",
+  "jp": "呪文石碑だ。{n}{i}をストックアイテムに補充した。{e}",
+  "max": 47,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0AEA18",
+  "ptr": [
+   "0DD448"
+  ],
+  "codec": "game",
+  "jp": "毒石碑だ。{n}{p}は毒におかされた！{e}",
+  "max": 31,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0AEA38",
+  "ptr": [
+   "0DD45C"
+  ],
+  "codec": "game",
+  "jp": "{m}は毒ガス床トラップを踏んだ。{n}{m}は毒におかされた。{e}",
+  "max": 51,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0AEA6C",
+  "ptr": [
+   "0DD470"
+  ],
+  "codec": "game",
+  "jp": "{m}はヤリ床を踏んだ。{n}{m}は{d}のダメージを受けた。{e}",
+  "max": 47,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0AEA9C",
+  "ptr": [
+   "0DD484"
+  ],
+  "codec": "game",
+  "jp": "{m}はワープ床を踏んだ。{n}{m}は別の場所にワープした。{e}",
+  "max": 51,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0AEAD0",
+  "ptr": [
+   "0DD498"
+  ],
+  "codec": "game",
+  "jp": "{m}はインディ岩にぶつかった！{n}{m}は倒されてしまった。{e}",
+  "max": 51,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0AEB04",
+  "ptr": [
+   "0DD4AC"
+  ],
+  "codec": "game",
+  "jp": "倉庫に入るアイテムの限度数を１０個ふやします。{e}",
+  "max": 47,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0AEB34",
+  "ptr": [
+   "0DD4C0"
+  ],
+  "codec": "game",
+  "jp": "{m}の攻撃をはじきかえした！{n}{m}はしびれて動けなくなった。{e}",
+  "max": 55,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0AEB6C",
+  "ptr": [
+   "0DD4D4"
+  ],
+  "codec": "game",
+  "jp": "{m}にクリティカルヒット！{n}{m}は気絶した。{e}",
+  "max": 39,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0AEB94",
+  "ptr": [
+   "0DD4E8"
+  ],
+  "codec": "game",
+  "jp": "{p}は魔法攻撃をはじき返した！{e}",
+  "max": 31,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0AEBB4",
+  "ptr": [
+   "0DD4FC"
+  ],
+  "codec": "game",
+  "jp": "{m}は吐き出したアイテムをはじき返した！{e}",
+  "max": 39,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0AEBDC",
+  "ptr": [
+   "0DD510"
+  ],
+  "codec": "game",
+  "jp": "{g}{e}",
+  "max": 3,
+  "box": "messages",
+  "status": "control",
+  "notes": "Control bytes only",
+  "en": ""
+ },
+ {
+  "id": "0AEBE0",
+  "ptr": [
+   "0DD524"
+  ],
+  "codec": "game",
+  "jp": "{p}は毒におかされた！{e}",
+  "max": 23,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0AEBF8",
+  "ptr": [
+   "0DD538"
+  ],
+  "codec": "game",
+  "jp": "{p}は目が見えなくなった！{e}",
+  "max": 27,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0AEC14",
+  "ptr": [
+   "0DD54C"
+  ],
+  "codec": "game",
+  "jp": "{p}は反転効果でちゃんとした行動がとれなくなった！{e}",
+  "max": 51,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0AEC48",
+  "ptr": [
+   "0DD560"
+  ],
+  "codec": "game",
+  "jp": "盾の効果で目潰しを防いだ。{e}",
+  "max": 27,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0AEC64",
+  "ptr": [
+   "0DD574"
+  ],
+  "codec": "game",
+  "jp": "盾の効果で毒を防いだ。{e}",
+  "max": 23,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0AEC7C",
+  "ptr": [
+   "0DD588"
+  ],
+  "codec": "game",
+  "jp": "盾の効果で反転を防いだ。{e}",
+  "max": 27,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0AEC98",
+  "ptr": [
+   "0DD59C"
+  ],
+  "codec": "game",
+  "jp": "盾の効果でアイテムが盗まれなかった。{e}",
+  "max": 39,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0AECC0",
+  "ptr": [
+   "0DD5B0"
+  ],
+  "codec": "game",
+  "jp": "{h}{e}",
+  "max": 3,
+  "box": "messages",
+  "status": "control",
+  "notes": "Control bytes only",
+  "en": ""
+ },
+ {
+  "id": "0AECC4",
+  "ptr": [
+   "0DD5C4"
+  ],
+  "codec": "game",
+  "jp": "{q}クエスト{sep}操作説明を聞く{sep}家を出る{q}{e}",
+  "max": 35,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0AECE8",
+  "ptr": [
+   "0DD5D8"
+  ],
+  "codec": "game",
+  "jp": "ダンジョン内にモンスターを出現させるマテリアル。{e}",
+  "max": 51,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0AED1C",
+  "ptr": [
+   "0DD5EC"
+  ],
+  "codec": "game",
+  "jp": "ダンジョン内にトラップを出現させるマテリアル。{e}",
+  "max": 47,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0AED4C",
+  "ptr": [
+   "0DD600"
+  ],
+  "codec": "game",
+  "jp": "ダンジョン内の見た目を変化させるマテリアル。{e}",
+  "max": 47,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0AED7C",
+  "ptr": [
+   "0DD614"
+  ],
+  "codec": "game",
+  "jp": "ダンジョンを探索するときに新しいルールを{n}加えるマテリアル。{e}",
+  "max": 63,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0AEDBC",
+  "ptr": [
+   "0DD628"
+  ],
+  "codec": "game",
+  "jp": "モンスターや罠を強化することができる{n}マテリアル。{e}",
+  "max": 51,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0AEDF0",
+  "ptr": [
+   "0DD63C"
+  ],
+  "codec": "game",
+  "jp": "ダンジョン内にモンスターよりも強い{n}ボスモンスターを出現させるマテリアル。{e}",
+  "max": 75,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B049C",
+  "ptr": [
+   "0DD8BC"
+  ],
+  "codec": "game",
+  "jp": "{p}は目潰し攻撃を受けて{n}画面がフラッシュになった！{e}",
+  "max": 51,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B04D0",
+  "ptr": [
+   "0DD8D0"
+  ],
+  "codec": "game",
+  "jp": "{p}のＨＰが吸収された！{n}{m}はＨＰが{d}回復した。{e}",
+  "max": 43,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B04FC",
+  "ptr": [
+   "0DD8E4"
+  ],
+  "codec": "game",
+  "jp": "{p}のニオイが{d}増えた！{e}",
+  "max": 23,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B0514",
+  "ptr": [
+   "0DD8F8"
+  ],
+  "codec": "game",
+  "jp": "セーブ回数が{d}回分増えた。{e}",
+  "max": 27,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B0530",
+  "ptr": [
+   "0DD90C"
+  ],
+  "codec": "game",
+  "jp": "{m}はＨＰが回復した。{e}",
+  "max": 23,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B0548",
+  "ptr": [
+   "0DD920"
+  ],
+  "codec": "game",
+  "jp": "反転効果が解け、普通に歩けるようになった。{e}",
+  "max": 43,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B0574",
+  "ptr": [
+   "0DD934"
+  ],
+  "codec": "game",
+  "jp": "目潰しの効果が解け、目がみえるようになった。{e}",
+  "max": 47,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B05A4",
+  "ptr": [
+   "0DD948"
+  ],
+  "codec": "game",
+  "jp": "警報が鳴り止み、モンスターは追いかけなくなった。{e}",
+  "max": 51,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B05D8",
+  "ptr": [
+   "0DD95C"
+  ],
+  "codec": "game",
+  "jp": "通信の申し込み中です。{e}",
+  "max": 23,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B05F0",
+  "ptr": [
+   "0DD970"
+  ],
+  "codec": "game",
+  "jp": "{s}さんから通信の申し込みがありました。受けますか？{n}{ask}{e}",
+  "max": 55,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B0628",
+  "ptr": [
+   "0DD984"
+  ],
+  "codec": "game",
+  "jp": "ＨＰが{d}減った。{e}",
+  "max": 19,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B063C",
+  "ptr": [
+   "0DD998"
+  ],
+  "codec": "game",
+  "jp": "ニオイが{d}増えた。{e}",
+  "max": 19,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B0650",
+  "ptr": [
+   "0DD9AC"
+  ],
+  "codec": "game",
+  "jp": "フロア全体が見えるようになった。{e}",
+  "max": 35,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B0674",
+  "ptr": [
+   "0DD9C0"
+  ],
+  "codec": "game",
+  "jp": "出口が見えるようになった。{e}",
+  "max": 27,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B0690",
+  "ptr": [
+   "0DD9D4"
+  ],
+  "codec": "game",
+  "jp": "違う場所へと飛ばされてしまいました。{e}",
+  "max": 39,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B06B8",
+  "ptr": [
+   "0DD9E8"
+  ],
+  "codec": "game",
+  "jp": "結果をもらいました。{e}",
+  "max": 23,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B06D0",
+  "ptr": [
+   "0DD9FC"
+  ],
+  "codec": "game",
+  "jp": "結果をもらうことができませんでした。{n}もう一度、通信を行ってください。{e}",
+  "max": 71,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B0718",
+  "ptr": [
+   "0DDA10"
+  ],
+  "codec": "game",
+  "jp": "結果をあげました。{e}",
+  "max": 19,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B072C",
+  "ptr": [
+   "0DDA24"
+  ],
+  "codec": "game",
+  "jp": "結果をあげることができませんでした。{n}もう一度、通信を行ってください。{e}",
+  "max": 71,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B0774",
+  "ptr": [
+   "0DDA38"
+  ],
+  "codec": "game",
+  "jp": "申し込みを断られました。{e}",
+  "max": 27,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B0790",
+  "ptr": [
+   "0DDA4C"
+  ],
+  "codec": "game",
+  "jp": "切断中です。{e}",
+  "max": 15,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B07A0",
+  "ptr": [
+   "0DDA60"
+  ],
+  "codec": "game",
+  "jp": "接続エラーが発生しました。{e}",
+  "max": 27,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B07BC",
+  "ptr": [
+   "0DDA74"
+  ],
+  "codec": "game",
+  "jp": "ワイヤレスＬＡＮスイッチがオフになっています。{e}",
+  "max": 47,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B07EC",
+  "ptr": [
+   "0DDA88"
+  ],
+  "codec": "game",
+  "jp": "通信に失敗しました。{n}ワイヤレスＬＡＮスイッチをオンにして{n}もう一度、通信を行ってください。{e}{lf}",
+  "max": 95,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B084C",
+  "ptr": [
+   "0DDA9C"
+  ],
+  "codec": "game",
+  "jp": "選択されたグループとはチャンネル設定が{n}異なるため接続できません。{e}",
+  "max": 67,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B0890",
+  "ptr": [
+   "0DDAB0"
+  ],
+  "codec": "game",
+  "jp": "通信エラーが発生したため{n}中断してメニューへ戻ります。{e}",
+  "max": 55,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B08C8",
+  "ptr": [
+   "0DDAC4"
+  ],
+  "codec": "game",
+  "jp": "ｓさんと通信をしますか？{n}{ask}{e}",
+  "max": 27,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B08E4",
+  "ptr": [
+   "0DDAD8"
+  ],
+  "codec": "game",
+  "jp": "これ以上ダンジョンを貸すことはできません。{e}",
+  "max": 43,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B0910",
+  "ptr": [
+   "0DDAEC"
+  ],
+  "codec": "game",
+  "jp": "ダンジョンをもらいました。{n}上書したため以前のダンジョンは敗北したことになります。{e}",
+  "max": 83,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B0964",
+  "ptr": [
+   "0DDB00"
+  ],
+  "codec": "game",
+  "jp": "貸し出し中の相手しか見つかりませんでした。{e}",
+  "max": 43,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B0990",
+  "ptr": [
+   "0DDB14"
+  ],
+  "codec": "game",
+  "jp": "何も起こりませんでした。",
+  "max": 27,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B09AC",
+  "ptr": [
+   "0DDB28"
+  ],
+  "codec": "game",
+  "jp": "呼び出し床を踏んだ。{n}モンスターが近くに現れた！{e}",
+  "max": 51,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B09E0",
+  "ptr": [
+   "0DDB3C"
+  ],
+  "codec": "game",
+  "jp": "現在の奴のダンジョンを放棄し負けになりますがよろしいですか？",
+  "max": 63,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B0A20",
+  "ptr": [
+   "0DDB50"
+  ],
+  "codec": "game",
+  "jp": "スリープモードに切りかわったため、{n}通信に失敗しました。{n}もう一度通信を行ってください。{e}",
+  "max": 87,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B0A78",
+  "ptr": [
+   "0DDB64"
+  ],
+  "codec": "game",
+  "jp": "予備",
+  "max": 7,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B16AC",
+  "ptr": [
+   "0E1DC0",
+   "0E1E74"
+  ],
+  "codec": "game",
+  "jp": "{s}を手に入れた。{e}",
+  "max": 19,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B16C0",
+  "ptr": [
+   "0E1DD4"
+  ],
+  "codec": "game",
+  "jp": "新しいプレートを配置しました。{e}",
+  "max": 31,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B16E0",
+  "ptr": [
+   "0E1DE8"
+  ],
+  "codec": "game",
+  "jp": "プレートを削除しました。{n}削除したプレートは倉庫に戻します。{e}",
+  "max": 63,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B1720",
+  "ptr": [
+   "0E1DFC"
+  ],
+  "codec": "game",
+  "jp": "範囲内にプレートが収まっていません。{n}設定をしなおしてください。{e}",
+  "max": 67,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B1764",
+  "ptr": [
+   "0E1E10"
+  ],
+  "codec": "game",
+  "jp": "{s}を配置しました．{e}",
+  "max": 19,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B1778",
+  "ptr": [
+   "0E1E24"
+  ],
+  "codec": "game",
+  "jp": "このマテリアルは配置することができません。{e}",
+  "max": 43,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B17A4",
+  "ptr": [
+   "0E1E38"
+  ],
+  "codec": "game",
+  "jp": "{p}は気絶しました。{n}モンスターに身包みを全て剥ぎ取られました。{e}",
+  "max": 63,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B17E4",
+  "ptr": [
+   "0E1E4C"
+  ],
+  "codec": "game",
+  "jp": "街の入り口に戻りました。{e}",
+  "max": 27,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B1800",
+  "ptr": [
+   "0E1E60"
+  ],
+  "codec": "game",
+  "jp": "このアイテムを使うことはできません。{e}",
+  "max": 39,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B1828",
+  "ptr": [
+   "0E1E88"
+  ],
+  "codec": "game",
+  "jp": "合成して{s}が出来ました。{e}",
+  "max": 27,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B1844",
+  "ptr": [
+   "0E1E9C"
+  ],
+  "codec": "game",
+  "jp": "次の階に行きますか？{n}{ask}{e}",
+  "max": 23,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B185C",
+  "ptr": [
+   "0E1EB0"
+  ],
+  "codec": "game",
+  "jp": "今までの冒険をセーブをしますか？{n}{ask}{e}",
+  "max": 35,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B1880",
+  "ptr": [
+   "0E1EC4"
+  ],
+  "codec": "game",
+  "jp": "宝箱を開けますか？{n}{ask}{e}",
+  "max": 23,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B1898",
+  "ptr": [
+   "0E1ED8"
+  ],
+  "codec": "game",
+  "jp": "名前を入力してください。{e}",
+  "max": 27,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B18B4",
+  "ptr": [
+   "0E1EEC"
+  ],
+  "codec": "game",
+  "jp": "倉庫がいっぱいで削除できません。{n}削除する場合は倉庫を整理してください。{e}",
+  "max": 75,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B1900",
+  "ptr": [
+   "0E1F00"
+  ],
+  "codec": "game",
+  "jp": "これでよろしいですか？{n}{ask}{e}",
+  "max": 27,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B191C",
+  "ptr": [
+   "0E1F14"
+  ],
+  "codec": "game",
+  "jp": "このアイテムを使いますか？{n}{ask}{e}",
+  "max": 31,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B193C",
+  "ptr": [
+   "0E1F28"
+  ],
+  "codec": "game",
+  "jp": "合成元はこのアイテムにしますか？{n}{ask}{e}",
+  "max": 35,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B1960",
+  "ptr": [
+   "0E1F3C"
+  ],
+  "codec": "game",
+  "jp": "この２つを合成しますか？{n}{ask}{e}",
+  "max": 27,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B197C",
+  "ptr": [
+   "0E1F50"
+  ],
+  "codec": "game",
+  "jp": "これを合成することはできません。{e}",
+  "max": 35,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B19A0",
+  "ptr": [
+   "0E1F64"
+  ],
+  "codec": "game",
+  "jp": "合成できるアイテムがありません。{e}",
+  "max": 35,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B19C4",
+  "ptr": [
+   "0E1F78"
+  ],
+  "codec": "game",
+  "jp": " どうしますか？{n}{q}使う{sep}捨てる{q}{e}",
+  "max": 31,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B19E4",
+  "ptr": [
+   "0E1F8C"
+  ],
+  "codec": "game",
+  "jp": "このアイテムを捨てますか？{n}{ask}{e}",
+  "max": 31,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B1A04",
+  "ptr": [
+   "0E1FA0"
+  ],
+  "codec": "game",
+  "jp": "どうしますか？{n}{q}装備{sep}捨てる{q}{e}",
+  "max": 31,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B1A24",
+  "ptr": [
+   "0E1FB4"
+  ],
+  "codec": "game",
+  "jp": "どうしますか？{n}{q}はずす{sep}捨てる{q}{e}",
+  "max": 31,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B1A44",
+  "ptr": [
+   "0E1FC8"
+  ],
+  "codec": "game",
+  "jp": "装備しますか？{n}{ask}{e}",
+  "max": 19,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B1A58",
+  "ptr": [
+   "0E1FDC"
+  ],
+  "codec": "game",
+  "jp": "装備をはずしますか？{n}{ask}{e}",
+  "max": 23,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B1A70",
+  "ptr": [
+   "0E1FF0"
+  ],
+  "codec": "game",
+  "jp": "装備がはずれますがよろしいですか？{n}{ask}{e}",
+  "max": 39,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B1A98",
+  "ptr": [
+   "0E2004"
+  ],
+  "codec": "game",
+  "jp": "リュックの中身が一杯です。{n}アイテムを入手できませんでした。{e}",
+  "max": 63,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B1AD8",
+  "ptr": [
+   "0E2018"
+  ],
+  "codec": "game",
+  "jp": "{s}さんと通信する{e}",
+  "max": 19,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B1AEC",
+  "ptr": [
+   "0E202C"
+  ],
+  "codec": "game",
+  "jp": "{s}さんと通信をしますか？{n}{ask}{e}",
+  "max": 27,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B1B08",
+  "ptr": [
+   "0E2040"
+  ],
+  "codec": "game",
+  "jp": "プレートをまだ入手しておりません。{n}プレートを入手してから来てください{e}",
+  "max": 71,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B1B50",
+  "ptr": [
+   "0E2054"
+  ],
+  "codec": "game",
+  "jp": "己のダンジョンが作成されていないので、{n}ダンジョンを攻略する事ができません。{e}",
+  "max": 79,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B1BA0",
+  "ptr": [
+   "0E2068"
+  ],
+  "codec": "game",
+  "jp": "期限が残り{d}日となりました！{n}頑張って奴のダンジョンをクリアしましょう。{e}",
+  "max": 71,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B1BE8",
+  "ptr": [
+   "0E207C"
+  ],
+  "codec": "game",
+  "jp": "奴のダンジョンの期限が過ぎました！{n}あなたの負けです。懸賞分のお金が減ります。{e}",
+  "max": 79,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B1C38",
+  "ptr": [
+   "0E2090"
+  ],
+  "codec": "game",
+  "jp": "己のダンジョンの期限が過ぎました！{n}あなたの勝ちです。懸賞分のお金が増えます。{e}",
+  "max": 79,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B1C88",
+  "ptr": [
+   "0E20A4"
+  ],
+  "codec": "game",
+  "jp": "マテリアルを配置する{n}プレートを削除する{e}",
+  "max": 43,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B1CB4",
+  "ptr": [
+   "0E20B8"
+  ],
+  "codec": "game",
+  "jp": "配置したマテリアルは外れますがよろしいですか？{n}{ask}{e}",
+  "max": 51,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B1CE8",
+  "ptr": [
+   "0E20CC"
+  ],
+  "codec": "game",
+  "jp": "プレートにマテリアルを配置の編集することが{n}できます。{e}",
+  "max": 55,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B1D20",
+  "ptr": [
+   "0E20E0"
+  ],
+  "codec": "game",
+  "jp": "マテリアルをはずしますがよろしいですか？{n}{ask}{e}",
+  "max": 43,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B1D4C",
+  "ptr": [
+   "0E20F4"
+  ],
+  "codec": "game",
+  "jp": "己のダンジョンを攻略しますか？{n}{ask}{e}",
+  "max": 35,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B1D70",
+  "ptr": [
+   "0E2108",
+   "0E239C"
+  ],
+  "codec": "game",
+  "jp": "ダンジョンを脱出します。{e}",
+  "max": 27,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B1D8C",
+  "ptr": [
+   "0E211C",
+   "0E2180"
+  ],
+  "codec": "game",
+  "jp": "荷物が一杯です。{n}荷物を減らしてからまた来てください。{e}",
+  "max": 55,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B1DC4",
+  "ptr": [
+   "0E2130"
+  ],
+  "codec": "game",
+  "jp": "所持金がたりていません。{n}お金をたくさん集めてからまた来てください。{e}",
+  "max": 71,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B1E0C",
+  "ptr": [
+   "0E2144"
+  ],
+  "codec": "game",
+  "jp": "{i}を買いました。{e}",
+  "max": 19,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B1E20",
+  "ptr": [
+   "0E2158"
+  ],
+  "codec": "game",
+  "jp": "{i}を売りました。{e}",
+  "max": 19,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B1E34",
+  "ptr": [
+   "0E216C"
+  ],
+  "codec": "game",
+  "jp": "依頼を受けています。{n}《クエストをキャンセル》してからきてください。{e}",
+  "max": 71,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B1E7C",
+  "ptr": [
+   "0E2194"
+  ],
+  "codec": "game",
+  "jp": "受けていたクエストを破棄しました。{e}",
+  "max": 35,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B1EA0",
+  "ptr": [
+   "0E21A8"
+  ],
+  "codec": "game",
+  "jp": "荷物が一杯で、アイテムを受け取ることができませんでした。{e}",
+  "max": 59,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B1EDC",
+  "ptr": [
+   "0E21BC"
+  ],
+  "codec": "game",
+  "jp": "このアイテムは移動することはできません。{e}",
+  "max": 43,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B1F08",
+  "ptr": [
+   "0E21D0"
+  ],
+  "codec": "game",
+  "jp": "倉庫の増加を行いました。{e}",
+  "max": 27,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B1F24",
+  "ptr": [
+   "0E21E4"
+  ],
+  "codec": "game",
+  "jp": "倉庫の増加を最大まで行いました。{n}これ以上、倉庫の増加はできません。{e}",
+  "max": 71,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B1F6C",
+  "ptr": [
+   "0E21F8"
+  ],
+  "codec": "game",
+  "jp": "これ以上、倉庫の増加はできません。{e}",
+  "max": 35,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B1F90",
+  "ptr": [
+   "0E220C"
+  ],
+  "codec": "game",
+  "jp": "ダンジョンをクリアしたことにより、{n}新しい商品が追加されました。{e}",
+  "max": 67,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B1FD4",
+  "ptr": [
+   "0E2220"
+  ],
+  "codec": "game",
+  "jp": "ダンジョンをクリアしたことにより、{n}新しいクエストが追加されました。{e}",
+  "max": 71,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B201C",
+  "ptr": [
+   "0E2234"
+  ],
+  "codec": "game",
+  "jp": "装備していますがよろしいですか？{n}{ask}{e}",
+  "max": 35,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B2040",
+  "ptr": [
+   "0E2248"
+  ],
+  "codec": "game",
+  "jp": "アイテムが一杯です。整理しますか？{n}{ask}{e}",
+  "max": 39,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B2068",
+  "ptr": [
+   "0E225C"
+  ],
+  "codec": "game",
+  "jp": "選んだアイテムを移動させて、{n}捨てる物をドロップに入れかえてください。{e}",
+  "max": 71,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B20B0",
+  "ptr": [
+   "0E2270"
+  ],
+  "codec": "game",
+  "jp": "ドロップにあるアイテムを捨てますか？{n}{ask}{e}",
+  "max": 39,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B20D8",
+  "ptr": [
+   "0E2284"
+  ],
+  "codec": "game",
+  "jp": "ドロップにあるアイテムを捨てた。{e}",
+  "max": 35,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B20FC",
+  "ptr": [
+   "0E2298"
+  ],
+  "codec": "game",
+  "jp": "手に入れるのをあきらめますか？{n}{ask}{e}",
+  "max": 35,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B2120",
+  "ptr": [
+   "0E22AC"
+  ],
+  "codec": "game",
+  "jp": "{i}をあきらめた。{e}",
+  "max": 19,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B2134",
+  "ptr": [
+   "0E22C0"
+  ],
+  "codec": "game",
+  "jp": "体内から毒が消えた。{e}",
+  "max": 23,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B214C",
+  "ptr": [
+   "0E22D4"
+  ],
+  "codec": "game",
+  "jp": "フロア内では、毒を受けなくなった。{e}",
+  "max": 35,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B2170",
+  "ptr": [
+   "0E22E8"
+  ],
+  "codec": "game",
+  "jp": "フロア内では、ダメージを受けなくなった。{e}",
+  "max": 43,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B219C",
+  "ptr": [
+   "0E22FC"
+  ],
+  "codec": "game",
+  "jp": "攻撃力が２倍になった。{e}",
+  "max": 23,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B21B4",
+  "ptr": [
+   "0E2310"
+  ],
+  "codec": "game",
+  "jp": "防御力が１．５倍になった。{e}",
+  "max": 27,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B21D0",
+  "ptr": [
+   "0E2324"
+  ],
+  "codec": "game",
+  "jp": "ニオイが０になった。{e}",
+  "max": 23,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B21E8",
+  "ptr": [
+   "0E2338"
+  ],
+  "codec": "game",
+  "jp": "ここでは、ニオイが増えなくなった。{e}",
+  "max": 35,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B220C",
+  "ptr": [
+   "0E234C"
+  ],
+  "codec": "game",
+  "jp": "トラップがすべて見えるようになった。{e}",
+  "max": 39,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B2234",
+  "ptr": [
+   "0E2360"
+  ],
+  "codec": "game",
+  "jp": "モンスターのレベルが見えるようになった。{e}",
+  "max": 43,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B2260",
+  "ptr": [
+   "0E2374"
+  ],
+  "codec": "game",
+  "jp": "宝箱のある場所が見えるようになった。{e}",
+  "max": 39,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B2288",
+  "ptr": [
+   "0E2388"
+  ],
+  "codec": "game",
+  "jp": "階層扉の方向を向くとスズがなります。{e}",
+  "max": 39,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B22B0",
+  "ptr": [
+   "0E23B0"
+  ],
+  "codec": "game",
+  "jp": "{d}階先へ移動します。{e}",
+  "max": 23,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B22C8",
+  "ptr": [
+   "0E23C4"
+  ],
+  "codec": "game",
+  "jp": "{d}階前へ戻ります。{e}",
+  "max": 19,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B22DC",
+  "ptr": [
+   "0E23D8"
+  ],
+  "codec": "game",
+  "jp": "耐久度が{d}上がった。{e}",
+  "max": 23,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B22F4",
+  "ptr": [
+   "0E23EC"
+  ],
+  "codec": "game",
+  "jp": "耐久度が{d}下がった。{e}",
+  "max": 23,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B230C",
+  "ptr": [
+   "0E2400"
+  ],
+  "codec": "game",
+  "jp": "スロットに補充された。{e}",
+  "max": 23,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B2324",
+  "ptr": [
+   "0E2414"
+  ],
+  "codec": "game",
+  "jp": "フロア内では、トラップに掛からなくなった。{e}",
+  "max": 43,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B2350",
+  "ptr": [
+   "0E2428"
+  ],
+  "codec": "game",
+  "jp": "弱いモンスターが近づかなくなりました。{e}",
+  "max": 39,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B2378",
+  "ptr": [
+   "0E243C"
+  ],
+  "codec": "game",
+  "jp": "フロアにいるモンスターをすべて消した。{e}",
+  "max": 39,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B23A0",
+  "ptr": [
+   "0E2450"
+  ],
+  "codec": "game",
+  "jp": "フロアにあるトラップを全て消した。{e}",
+  "max": 35,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B23C4",
+  "ptr": [
+   "0E2464"
+  ],
+  "codec": "game",
+  "jp": "トラップルーレットが回避しやすくなった。{e}",
+  "max": 43,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B23F0",
+  "ptr": [
+   "0E2478"
+  ],
+  "codec": "game",
+  "jp": "{m}は動けなくなりました。{e}",
+  "max": 27,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B240C",
+  "ptr": [
+   "0E248C"
+  ],
+  "codec": "game",
+  "jp": "{m}は目が潰されました。{e}",
+  "max": 23,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B2424",
+  "ptr": [
+   "0E24A0"
+  ],
+  "codec": "game",
+  "jp": "フロア内の別の場所に移動した。{e}",
+  "max": 31,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B2444",
+  "ptr": [
+   "0E24B4"
+  ],
+  "codec": "game",
+  "jp": "敵が近づくようになった。{e}",
+  "max": 27,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B2460",
+  "ptr": [
+   "0E24C8"
+  ],
+  "codec": "game",
+  "jp": "瀕死状態での攻撃力が１０倍になった。{e}",
+  "max": 39,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B2488",
+  "ptr": [
+   "0E24DC"
+  ],
+  "codec": "game",
+  "jp": "{m}のレベルが{d}下がった。{e}",
+  "max": 23,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B24A0",
+  "ptr": [
+   "0E24F0"
+  ],
+  "codec": "game",
+  "jp": "{m}のレベルが{d}上がった。{e}",
+  "max": 23,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B24B8",
+  "ptr": [
+   "0E2504"
+  ],
+  "codec": "game",
+  "jp": "ＨＰが{d}回復した。{e}",
+  "max": 19,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B24CC",
+  "ptr": [
+   "0E2518"
+  ],
+  "codec": "game",
+  "jp": "ニオイを{d}消した。{e}",
+  "max": 19,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B24E0",
+  "ptr": [
+   "0E252C"
+  ],
+  "codec": "game",
+  "jp": "ＨＰが{d}減った。{e}",
+  "max": 19,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B24F4",
+  "ptr": [
+   "0E2540"
+  ],
+  "codec": "game",
+  "jp": "ニオイが{d}増えた。{e}",
+  "max": 19,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B2508",
+  "ptr": [
+   "0E2554"
+  ],
+  "codec": "game",
+  "jp": "フロア全体が見えるようになった。{e}",
+  "max": 35,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B252C",
+  "ptr": [
+   "0E2568"
+  ],
+  "codec": "game",
+  "jp": "出口が見えるようになった。{e}",
+  "max": 27,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B2548",
+  "ptr": [
+   "0E257C"
+  ],
+  "codec": "game",
+  "jp": "違う場所へと飛ばされてしまった。{e}",
+  "max": 35,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B256C",
+  "ptr": [
+   "0E2590"
+  ],
+  "codec": "game",
+  "jp": "セーブ回数が{d}回分増えた。{e}",
+  "max": 27,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B2588",
+  "ptr": [
+   "0E25A4"
+  ],
+  "codec": "game",
+  "jp": "レベルが{d}上がった。{e}",
+  "max": 23,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B25A0",
+  "ptr": [
+   "0E25B8"
+  ],
+  "codec": "game",
+  "jp": "レベルが{d}下がった。{e}",
+  "max": 23,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B25B8",
+  "ptr": [
+   "0E25CC"
+  ],
+  "codec": "game",
+  "jp": "何も起こりませんでした。{e}",
+  "max": 27,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B25D4",
+  "ptr": [
+   "0E25E0"
+  ],
+  "codec": "game",
+  "jp": "ダンジョンを貸していません。{e}",
+  "max": 31,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B25F4",
+  "ptr": [
+   "0E25F4"
+  ],
+  "codec": "game",
+  "jp": "ダンジョンを借りていません。{e}",
+  "max": 31,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B2614",
+  "ptr": [
+   "0E2608"
+  ],
+  "codec": "game",
+  "jp": "あなたの負けです。懸賞分のお金が減ります。{e}",
+  "max": 43,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B2640",
+  "ptr": [
+   "0E261C"
+  ],
+  "codec": "game",
+  "jp": "あなたの勝ちです。懸賞分のお金が増えます。{e}",
+  "max": 43,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B266C",
+  "ptr": [
+   "0E2630"
+  ],
+  "codec": "game",
+  "jp": "己のダンジョンが作成されていないので、{n}ダンジョンを渡す事ができません。{e}",
+  "max": 75,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0B26B8",
+  "ptr": [
+   "0E2644"
+  ],
+  "codec": "game",
+  "jp": "予備",
+  "max": 7,
+  "box": "messages",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

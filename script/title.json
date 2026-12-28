@@ -1,0 +1,28 @@
+[
+ {
+  "id": "08E880",
+  "ptr": [
+   "0B4370"
+  ],
+  "codec": "plain",
+  "jp": "ゲームスタート",
+  "max": 15,
+  "box": "title",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "08E890",
+  "ptr": [
+   "0B4374"
+  ],
+  "codec": "plain",
+  "jp": "ゲームロード",
+  "max": 15,
+  "box": "title",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

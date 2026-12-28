@@ -7,3 +7,4 @@ One line each: the skill file it belongs in, then the fact.
 - `references/platform-psp.md`: `SYSDIR/BOOT.BIN` can be the plain ELF (here, sections and relocations included), so look there before decrypting EBOOT.BIN.
 - `references/emulator-qa.md` §Debug tool (PSP): a warp that forces the title scene out skips its audio shutdown and a movie started afterwards ends at once; reach movies through the title's own New Game with the movie id patched.
 - `references/platform-psp.md`: REA has no MIPS provider on Windows (Ghidra lane is PE only); capstone plus lui/addiu tracking over the PRX (base 0) is enough (`tools/mips.py` in ore-no-dungeon-en).
+- `references/platform-psp.md`: PRX relocations can group several HI16 sites before a shared LO16 (three at BOOT.BIN string 0x8fe34). Pair every pending high half with the signed low half, including across branches.

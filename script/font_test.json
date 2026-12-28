@@ -1,0 +1,82 @@
+[
+ {
+  "id": "094254",
+  "ptr": [
+   [
+    "08BB08",
+    "08BB30"
+   ]
+  ],
+  "codec": "game",
+  "jp": "あいうえお憂鬱",
+  "max": 15,
+  "box": "font_test",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "094264",
+  "ptr": [
+   [
+    "08BB34",
+    "08BB4C"
+   ]
+  ],
+  "codec": "game",
+  "jp": "■０１２３階段",
+  "max": 15,
+  "box": "font_test",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "094274",
+  "ptr": [
+   [
+    "08BB58",
+    "08BB74"
+   ]
+  ],
+  "codec": "game",
+  "jp": "アイウエオ",
+  "max": 11,
+  "box": "font_test",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "094280",
+  "ptr": [
+   [
+    "08BB80",
+    "08BB9C"
+   ]
+  ],
+  "codec": "game",
+  "jp": "かいぎょうテスト{lf}されたはず？",
+  "max": 31,
+  "box": "font_test",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "0942A0",
+  "ptr": [
+   [
+    "08BBE4",
+    "08BBF0"
+   ]
+  ],
+  "codec": "game",
+  "jp": "マイナス符号付{e}",
+  "max": 15,
+  "box": "font_test",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]

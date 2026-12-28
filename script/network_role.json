@@ -1,0 +1,28 @@
+[
+ {
+  "id": "090290",
+  "ptr": [
+   "0B86FC"
+  ],
+  "codec": "plain",
+  "jp": "ちゃいるど",
+  "max": 11,
+  "box": "network_role",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "09029C",
+  "ptr": [
+   "0B8700"
+  ],
+  "codec": "plain",
+  "jp": "ぺあれんと",
+  "max": 11,
+  "box": "network_role",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ }
+]
