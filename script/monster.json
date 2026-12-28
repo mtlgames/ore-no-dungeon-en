@@ -7,9 +7,9 @@
   "jp": "ー",
   "max": 31,
   "box": "monster",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "-"
  },
  {
   "id": "0DEC08",
@@ -19,9 +19,9 @@
   "jp": "スライム",
   "max": 31,
   "box": "monster",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Slime"
  },
  {
   "id": "0DEC2C",
@@ -31,9 +31,9 @@
   "jp": "レッドスライム",
   "max": 31,
   "box": "monster",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Red Slime"
  },
  {
   "id": "0DEC50",
@@ -43,9 +43,9 @@
   "jp": "ブラックスライム",
   "max": 31,
   "box": "monster",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Black Slime"
  },
  {
   "id": "0DEC74",
@@ -55,9 +55,9 @@
   "jp": "オーク",
   "max": 31,
   "box": "monster",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Orc"
  },
  {
   "id": "0DEC98",
@@ -67,9 +67,9 @@
   "jp": "オーク軍曹",
   "max": 31,
   "box": "monster",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Orc Sergeant"
  },
  {
   "id": "0DECBC",
@@ -79,9 +79,9 @@
   "jp": "オーク大将軍",
   "max": 31,
   "box": "monster",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Orc Warlord"
  },
  {
   "id": "0DECE0",
@@ -91,9 +91,9 @@
   "jp": "バンパイア",
   "max": 31,
   "box": "monster",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Vampire"
  },
  {
   "id": "0DED04",
@@ -103,9 +103,9 @@
   "jp": "ブラッドサッカー",
   "max": 31,
   "box": "monster",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Bloodsucker"
  },
  {
   "id": "0DED28",
@@ -115,9 +115,9 @@
   "jp": "アンデッド",
   "max": 31,
   "box": "monster",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Undead"
  },
  {
   "id": "0DED4C",
@@ -127,9 +127,9 @@
   "jp": "石の女神像",
   "max": 31,
   "box": "monster",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Stone Goddess"
  },
  {
   "id": "0DED70",
@@ -139,9 +139,9 @@
   "jp": "鋼の女神像",
   "max": 31,
   "box": "monster",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Steel Goddess"
  },
  {
   "id": "0DED94",
@@ -151,9 +151,9 @@
   "jp": "黄金の女神像",
   "max": 31,
   "box": "monster",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Golden Goddess"
  },
  {
   "id": "0DEDB8",
@@ -163,9 +163,9 @@
   "jp": "べろんちょ",
   "max": 31,
   "box": "monster",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Beroncho"
  },
  {
   "id": "0DEDDC",
@@ -175,9 +175,9 @@
   "jp": "ぺろりんちょ",
   "max": 31,
   "box": "monster",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Perorincho"
  },
  {
   "id": "0DEE00",
@@ -187,9 +187,9 @@
   "jp": "もろりんちょ",
   "max": 31,
   "box": "monster",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Mororincho"
  },
  {
   "id": "0DEE24",
@@ -199,9 +199,9 @@
   "jp": "鎧魂",
   "max": 31,
   "box": "monster",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Armor Soul"
  },
  {
   "id": "0DEE48",
@@ -211,9 +211,9 @@
   "jp": "魔王の鎧魂",
   "max": 31,
   "box": "monster",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Demon King Armor"
  },
  {
   "id": "0DEE6C",
@@ -223,9 +223,9 @@
   "jp": "竜神の鎧魂",
   "max": 31,
   "box": "monster",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Dragon God Armor"
  },
  {
   "id": "0DEE90",
@@ -235,9 +235,9 @@
   "jp": "ドラゴンロード",
   "max": 31,
   "box": "monster",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Dragon Lord"
  },
  {
   "id": "0DEEB4",
@@ -247,9 +247,9 @@
   "jp": "真ドラゴンロード",
   "max": 31,
   "box": "monster",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "True Dragon Lord"
  },
  {
   "id": "0DEED8",
@@ -259,9 +259,9 @@
   "jp": "神ドラゴンロード",
   "max": 31,
   "box": "monster",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "God Dragon Lord"
  },
  {
   "id": "0DEEFC",
@@ -271,9 +271,9 @@
   "jp": "ブルーナイト",
   "max": 31,
   "box": "monster",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Blue Knight"
  },
  {
   "id": "0DEF20",
@@ -283,9 +283,9 @@
   "jp": "レッドナイト",
   "max": 31,
   "box": "monster",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Red Knight"
  },
  {
   "id": "0DEF44",
@@ -295,9 +295,9 @@
   "jp": "ブラックナイト",
   "max": 31,
   "box": "monster",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Black Knight"
  },
  {
   "id": "0DEF68",
@@ -307,9 +307,9 @@
   "jp": "デーモン",
   "max": 31,
   "box": "monster",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Demon"
  },
  {
   "id": "0DEF8C",
@@ -319,9 +319,9 @@
   "jp": "デーモロン",
   "max": 31,
   "box": "monster",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Demoron"
  },
  {
   "id": "0DEFB0",
@@ -331,9 +331,9 @@
   "jp": "デーモスター",
   "max": 31,
   "box": "monster",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Demostar"
  },
  {
   "id": "0DEFD4",
@@ -343,9 +343,9 @@
   "jp": "レディデビル",
   "max": 31,
   "box": "monster",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Lady Devil"
  },
  {
   "id": "0DEFF8",
@@ -355,9 +355,9 @@
   "jp": "プリンセスデビル",
   "max": 31,
   "box": "monster",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Princess Devil"
  },
  {
   "id": "0DF01C",
@@ -367,9 +367,9 @@
   "jp": "クイーンデビル",
   "max": 31,
   "box": "monster",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Queen Devil"
  },
  {
   "id": "0DF040",
@@ -379,9 +379,9 @@
   "jp": "ムクロ足軽",
   "max": 31,
   "box": "monster",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Bone Footman"
  },
  {
   "id": "0DF064",
@@ -391,9 +391,9 @@
   "jp": "ムクロ武者",
   "max": 31,
   "box": "monster",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Bone Samurai"
  },
  {
   "id": "0DF088",
@@ -403,9 +403,9 @@
   "jp": "ムクロ将軍",
   "max": 31,
   "box": "monster",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Bone Shogun"
  },
  {
   "id": "0DF0AC",
@@ -415,9 +415,9 @@
   "jp": "マジシャン",
   "max": 31,
   "box": "monster",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Magician"
  },
  {
   "id": "0DF0D0",
@@ -427,9 +427,9 @@
   "jp": "ソーサラー",
   "max": 31,
   "box": "monster",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Sorcerer"
  },
  {
   "id": "0DF0F4",
@@ -439,9 +439,9 @@
   "jp": "ドルイド",
   "max": 31,
   "box": "monster",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Druid"
  },
  {
   "id": "0DF118",
@@ -451,9 +451,9 @@
   "jp": "ムクロ盗っ人",
   "max": 31,
   "box": "monster",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Bone Thief"
  },
  {
   "id": "0DF13C",
@@ -463,9 +463,9 @@
   "jp": "ムクロ追い剥ぎ",
   "max": 31,
   "box": "monster",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Bone Mugger"
  },
  {
   "id": "0DF160",
@@ -475,9 +475,9 @@
   "jp": "ムクロ盗賊",
   "max": 31,
   "box": "monster",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Bone Bandit"
  },
  {
   "id": "0DF184",
@@ -487,9 +487,9 @@
   "jp": "サッキュバス",
   "max": 31,
   "box": "monster",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Succubus"
  },
  {
   "id": "0DF1A8",
@@ -499,9 +499,9 @@
   "jp": "ラミア",
   "max": 31,
   "box": "monster",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Lamia"
  },
  {
   "id": "0DF1CC",
@@ -511,9 +511,9 @@
   "jp": "エンプーサ",
   "max": 31,
   "box": "monster",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Empusa"
  },
  {
   "id": "0DF1F0",
@@ -523,9 +523,9 @@
   "jp": "メデューサ",
   "max": 31,
   "box": "monster",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Medusa"
  },
  {
   "id": "0DF214",
@@ -535,9 +535,9 @@
   "jp": "ステノー",
   "max": 31,
   "box": "monster",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Stheno"
  },
  {
   "id": "0DF238",
@@ -547,9 +547,9 @@
   "jp": "エウリュアレー",
   "max": 31,
   "box": "monster",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Euryale"
  },
  {
   "id": "0DF25C",
@@ -559,9 +559,9 @@
   "jp": "魔法使いの弟子",
   "max": 31,
   "box": "monster",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Magic Apprentice"
  },
  {
   "id": "0DF280",
@@ -571,9 +571,9 @@
   "jp": "ウィッチ",
   "max": 31,
   "box": "monster",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Witch"
  },
  {
   "id": "0DF2A4",
@@ -583,9 +583,9 @@
   "jp": "大魔女",
   "max": 31,
   "box": "monster",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Grand Witch"
  },
  {
   "id": "0DF2C8",
@@ -595,9 +595,9 @@
   "jp": "スカラベマミー",
   "max": 31,
   "box": "monster",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Scarab Mummy"
  },
  {
   "id": "0DF2EC",
@@ -607,9 +607,9 @@
   "jp": "アヌビスマミー",
   "max": 31,
   "box": "monster",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Anubis Mummy"
  },
  {
   "id": "0DF310",
@@ -619,9 +619,9 @@
   "jp": "ファラオマミー",
   "max": 31,
   "box": "monster",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Pharaoh Mummy"
  },
  {
   "id": "0DF334",
@@ -631,9 +631,9 @@
   "jp": "ヘルハウンド",
   "max": 31,
   "box": "monster",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Hellhound"
  },
  {
   "id": "0DF358",
@@ -643,9 +643,9 @@
   "jp": "オルトロス",
   "max": 31,
   "box": "monster",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Orthrus"
  },
  {
   "id": "0DF37C",
@@ -655,9 +655,9 @@
   "jp": "ケルベロス",
   "max": 31,
   "box": "monster",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Cerberus"
  },
  {
   "id": "0DF3A0",
@@ -667,9 +667,9 @@
   "jp": "フーセンガエル",
   "max": 31,
   "box": "monster",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Balloon Frog"
  },
  {
   "id": "0DF3C4",
@@ -679,9 +679,9 @@
   "jp": "マリガエル",
   "max": 31,
   "box": "monster",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Ball Frog"
  },
  {
   "id": "0DF3E8",
@@ -691,9 +691,9 @@
   "jp": "オオダマガエル",
   "max": 31,
   "box": "monster",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Giant Ball Frog"
  },
  {
   "id": "0DF40C",
@@ -703,9 +703,9 @@
   "jp": "扉男１",
   "max": 31,
   "box": "monster",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Door Man 1"
  },
  {
   "id": "0DF430",
@@ -715,9 +715,9 @@
   "jp": "扉男２",
   "max": 31,
   "box": "monster",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Door Man 2"
  },
  {
   "id": "0DF454",
@@ -727,9 +727,9 @@
   "jp": "扉男３",
   "max": 31,
   "box": "monster",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Door Man 3"
  },
  {
   "id": "0DF478",
@@ -739,9 +739,9 @@
   "jp": "ストーンゴーレム",
   "max": 31,
   "box": "monster",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Stone Golem"
  },
  {
   "id": "0DF49C",
@@ -751,9 +751,9 @@
   "jp": "アイアンゴーレム",
   "max": 31,
   "box": "monster",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Iron Golem"
  },
  {
   "id": "0DF4C0",
@@ -763,9 +763,9 @@
   "jp": "オメガゴーレム",
   "max": 31,
   "box": "monster",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Omega Golem"
  },
  {
   "id": "0DF4E4",
@@ -775,9 +775,9 @@
   "jp": "ブルードラゴン",
   "max": 31,
   "box": "monster",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Blue Dragon"
  },
  {
   "id": "0DF508",
@@ -787,9 +787,9 @@
   "jp": "レッドドラゴン",
   "max": 31,
   "box": "monster",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Red Dragon"
  },
  {
   "id": "0DF52C",
@@ -799,8 +799,8 @@
   "jp": "グリーンドラゴン",
   "max": 31,
   "box": "monster",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Green Dragon"
  }
 ]

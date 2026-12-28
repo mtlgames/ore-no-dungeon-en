@@ -1,4 +1,6 @@
 """Original 5x7 bitmap designs, one extra row for descenders. Hex rows, MSB left."""
+import re
+
 GLYPHS = """
 00000000000000 04040404040004 0a0a0a00000000 0a0a1f0a1f0a0a
 040f140e051e04 19190204081313 0c12140815120d 04040800000000
@@ -33,6 +35,14 @@ ESCAPE = dict(zip(b"adefghimnpqsy?|", range(0x10, 0x1f), strict=True))
 
 def encode(text):
     return text.encode("ascii").translate(bytes.maketrans(bytes(ESCAPE), bytes(ESCAPE.values())))
+
+
+def encode_script(text):
+    """Script text with {command} tokens to game bytes."""
+    controls = {c: c.encode() for c in "nadefghimpqsy"}
+    controls.update(lf=b"\n", sep=b"|", ask=b"?")
+    return b"".join(controls[part[1:-1]] if part.startswith("{") else encode(part)
+                    for part in re.split(r"(\{[a-z]+\})", text) if part)
 
 
 def bitmaps():

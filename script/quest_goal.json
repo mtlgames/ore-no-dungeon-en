@@ -7,9 +7,9 @@
   "jp": "なし{e}",
   "max": 63,
   "box": "quest_goal",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "None{e}"
  },
  {
   "id": "0BC878",
@@ -19,9 +19,9 @@
   "jp": "※《せっけん》を手に入れろ{e}",
   "max": 63,
   "box": "quest_goal",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "* Obtain [Soap]{e}"
  },
  {
   "id": "0BC9DC",
@@ -31,9 +31,9 @@
   "jp": "※《回復まん》を手に入れろ{e}",
   "max": 63,
   "box": "quest_goal",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "* Obtain [Healing Bun]{e}"
  },
  {
   "id": "0BCB40",
@@ -43,9 +43,9 @@
   "jp": "※《解毒まん》を手に入れろ{e}",
   "max": 63,
   "box": "quest_goal",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "* Obtain [Antidote Bun]{e}"
  },
  {
   "id": "0BCCA4",
@@ -55,9 +55,9 @@
   "jp": "※《無毒まん》を手に入れろ{e}",
   "max": 63,
   "box": "quest_goal",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "* Obtain [Poison-Proof Bun]{e}"
  },
  {
   "id": "0BCE08",
@@ -67,9 +67,9 @@
   "jp": "※《ダイナマイト》を手に入れろ{e}",
   "max": 63,
   "box": "quest_goal",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "* Obtain [Dynamite]{e}"
  },
  {
   "id": "0BCF6C",
@@ -79,9 +79,9 @@
   "jp": "※《どろぼう目玉》を手に入れろ",
   "max": 63,
   "box": "quest_goal",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "* Obtain [Thief's Eyeball]"
  },
  {
   "id": "0BD0D0",
@@ -91,9 +91,9 @@
   "jp": "※《アイス玉》を手に入れろ{e}",
   "max": 63,
   "box": "quest_goal",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "* Obtain [Ice Orb]{e}"
  },
  {
   "id": "0BD234",
@@ -103,9 +103,9 @@
   "jp": "※《ファイア玉》を手に入れろ{e}",
   "max": 63,
   "box": "quest_goal",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "* Obtain [Fire Orb]{e}"
  },
  {
   "id": "0BD398",
@@ -115,9 +115,9 @@
   "jp": "※《ここでも扉》を手に入れろ{e}",
   "max": 63,
   "box": "quest_goal",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "* Obtain [Right-Here Door]{e}"
  },
  {
   "id": "0BD4FC",
@@ -127,9 +127,9 @@
   "jp": "※《ラッキーらっきょう》を手に入れろ{e}",
   "max": 63,
   "box": "quest_goal",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "* Obtain [Lucky Leek]{e}"
  },
  {
   "id": "0BD660",
@@ -139,9 +139,9 @@
   "jp": "※《アンシンマジック》を手に入れろ{e}",
   "max": 63,
   "box": "quest_goal",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "* Obtain [Worry-Free Magic]{e}"
  },
  {
   "id": "0BD7C4",
@@ -151,9 +151,9 @@
   "jp": "※《マヨワズマップ》を手に入れろ{e}",
   "max": 63,
   "box": "quest_goal",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "* Obtain [Never-Lost Map]{e}"
  },
  {
   "id": "0BD928",
@@ -163,9 +163,9 @@
   "jp": "※《タウリンまん》を手に入れろ{e}",
   "max": 63,
   "box": "quest_goal",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "* Obtain [Taurine Bun]{e}"
  },
  {
   "id": "0BDA8C",
@@ -175,9 +175,9 @@
   "jp": "※《エメラルドの指輪》を手に入れろ{e}",
   "max": 63,
   "box": "quest_goal",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "* Obtain [Emerald Ring]{e}"
  },
  {
   "id": "0BDBF0",
@@ -187,9 +187,9 @@
   "jp": "※《トラップな瞳》を手に入れろ{e}",
   "max": 63,
   "box": "quest_goal",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "* Obtain [Eyes for Traps]{e}"
  },
  {
   "id": "0BDD54",
@@ -199,9 +199,9 @@
   "jp": "※《デラ回復まん》を手に入れろ{e}",
   "max": 63,
   "box": "quest_goal",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "* Obtain [Deluxe Healing Bun]{e}"
  },
  {
   "id": "0BDEB8",
@@ -211,9 +211,9 @@
   "jp": "※《レベルアップの元》を手に入れろ{e}",
   "max": 63,
   "box": "quest_goal",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "* Obtain [Level-Up Tonic]{e}"
  },
  {
   "id": "0BE01C",
@@ -223,9 +223,9 @@
   "jp": "※《究極のダイヤ》を手に入れろ{e}",
   "max": 63,
   "box": "quest_goal",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "* Obtain [Ultimate Diamond]{e}"
  },
  {
   "id": "0BE180",
@@ -235,9 +235,9 @@
   "jp": "※《高級香水》を手に入れろ{e}",
   "max": 63,
   "box": "quest_goal",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "* Obtain [Luxury Perfume]{e}"
  },
  {
   "id": "0BE2E4",
@@ -247,9 +247,9 @@
   "jp": "※《デオドラント》を手に入れろ{e}",
   "max": 63,
   "box": "quest_goal",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "* Obtain [Deodorant]{e}"
  },
  {
   "id": "0BE448",
@@ -259,9 +259,9 @@
   "jp": "※《宝箱を１００回》開けろ{e}",
   "max": 63,
   "box": "quest_goal",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "* Open [100 chests]{e}"
  },
  {
   "id": "0BE5AC",
@@ -271,9 +271,9 @@
   "jp": "※《ダンジョン５階》まで行け{e}",
   "max": 63,
   "box": "quest_goal",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "* Reach [floor 5 of a dungeon]{e}"
  },
  {
   "id": "0BE710",
@@ -283,9 +283,9 @@
   "jp": "※《ダンジョン１０階》まで行け{e}",
   "max": 63,
   "box": "quest_goal",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "* Reach [floor 10 of a dungeon]{e}"
  },
  {
   "id": "0BE874",
@@ -295,9 +295,9 @@
   "jp": "※《ダンジョン２０階》まで行け{e}",
   "max": 63,
   "box": "quest_goal",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "* Reach [floor 20 of a dungeon]{e}"
  },
  {
   "id": "0BE9D8",
@@ -307,9 +307,9 @@
   "jp": "※《ダンジョン３０階》まで行け{e}",
   "max": 63,
   "box": "quest_goal",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "* Reach [floor 30 of a dungeon]{e}"
  },
  {
   "id": "0BEB3C",
@@ -319,9 +319,9 @@
   "jp": "※《ダンジョン５０階》まで行け{e}",
   "max": 63,
   "box": "quest_goal",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "* Reach [floor 50 of a dungeon]{e}"
  },
  {
   "id": "0BECA0",
@@ -331,9 +331,9 @@
   "jp": "※《ダンジョン１００階》まで行け{e}",
   "max": 63,
   "box": "quest_goal",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "* Reach [floor 100 of a dungeon]{e}"
  },
  {
   "id": "0BEE04",
@@ -343,9 +343,9 @@
   "jp": "※《スライムを５匹》倒せ{e}",
   "max": 63,
   "box": "quest_goal",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "* Defeat [Slime x5]{e}"
  },
  {
   "id": "0BEF68",
@@ -355,9 +355,9 @@
   "jp": "※《オークを５匹》倒せ{e}",
   "max": 63,
   "box": "quest_goal",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "* Defeat [Orc x5]{e}"
  },
  {
   "id": "0BF0CC",
@@ -367,9 +367,9 @@
   "jp": "※《マリガエル》を倒せ{e}",
   "max": 63,
   "box": "quest_goal",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "* Defeat [Ball Frog]{e}"
  },
  {
   "id": "0BF230",
@@ -379,9 +379,9 @@
   "jp": "※《レッドスライム》を倒せ{e}",
   "max": 63,
   "box": "quest_goal",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "* Defeat [Red Slime]{e}"
  },
  {
   "id": "0BF394",
@@ -391,9 +391,9 @@
   "jp": "※《バンパイア》を倒せ{e}",
   "max": 63,
   "box": "quest_goal",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "* Defeat [Vampire]{e}"
  },
  {
   "id": "0BF4F8",
@@ -403,9 +403,9 @@
   "jp": "※《鋼の女神像》を倒せ{e}",
   "max": 63,
   "box": "quest_goal",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "* Defeat [Steel Goddess]{e}"
  },
  {
   "id": "0BF65C",
@@ -415,9 +415,9 @@
   "jp": "※《ウィッチ》を倒せ{e}",
   "max": 63,
   "box": "quest_goal",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "* Defeat [Witch]{e}"
  },
  {
   "id": "0BF7C0",
@@ -427,9 +427,9 @@
   "jp": "※《サッキュバスを５匹》倒せ{e}",
   "max": 63,
   "box": "quest_goal",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "* Defeat [Succubus x5]{e}"
  },
  {
   "id": "0BF924",
@@ -439,9 +439,9 @@
   "jp": "※《スカラベマミーを５匹》倒せ{e}",
   "max": 63,
   "box": "quest_goal",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "* Defeat [Scarab Mummy x5]{e}"
  },
  {
   "id": "0BFA88",
@@ -451,9 +451,9 @@
   "jp": "※《レッドドラゴンを３匹》倒せ{e}",
   "max": 63,
   "box": "quest_goal",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "* Defeat [Red Dragon x3]{e}"
  },
  {
   "id": "0BFBEC",
@@ -463,9 +463,9 @@
   "jp": "※《オーク大将軍を５匹》倒せ{e}",
   "max": 63,
   "box": "quest_goal",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "* Defeat [Orc Warlord x5]{e}"
  },
  {
   "id": "0BFD50",
@@ -475,9 +475,9 @@
   "jp": "※《竜神の鎧魂を５匹》倒せ{e}",
   "max": 63,
   "box": "quest_goal",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "* Defeat [Dragon God Armor x5]{e}"
  },
  {
   "id": "0BFEB4",
@@ -487,9 +487,9 @@
   "jp": "※《べろんちょを５匹》倒せ{e}",
   "max": 63,
   "box": "quest_goal",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "* Defeat [Beroncho x5]{e}"
  },
  {
   "id": "0C0018",
@@ -499,9 +499,9 @@
   "jp": "※《５０匹のモンスター》を倒せ{e}",
   "max": 63,
   "box": "quest_goal",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "* Defeat [50 monsters]{e}"
  },
  {
   "id": "0C017C",
@@ -511,9 +511,9 @@
   "jp": "※《お金を１０００ＧＯＬＤ》ためろ{e}",
   "max": 63,
   "box": "quest_goal",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "* Save up [1,000 GOLD]{e}"
  },
  {
   "id": "0C02E0",
@@ -523,9 +523,9 @@
   "jp": "※《トラップに１０回》ひっかかれ{e}",
   "max": 63,
   "box": "quest_goal",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "* Get caught in [traps 10 times]{e}"
  },
  {
   "id": "0C0444",
@@ -535,9 +535,9 @@
   "jp": "※《２０匹のモンスター》を倒せ{e}",
   "max": 63,
   "box": "quest_goal",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "* Defeat [20 monsters]{e}"
  },
  {
   "id": "0C05A8",
@@ -547,9 +547,9 @@
   "jp": "※《石碑の謎を１回》解け{e}",
   "max": 63,
   "box": "quest_goal",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "* Solve [1 tablet riddle]{e}"
  },
  {
   "id": "0C070C",
@@ -559,9 +559,9 @@
   "jp": "※《吐き出しを１０回》しろ{e}",
   "max": 63,
   "box": "quest_goal",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "* Do [10 spits]{e}"
  },
  {
   "id": "0C0870",
@@ -571,9 +571,9 @@
   "jp": "※《７回以上気絶》しろ{e}",
   "max": 63,
   "box": "quest_goal",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "* Pass out [7 times or more]{e}"
  },
  {
   "id": "0C09D4",
@@ -583,9 +583,9 @@
   "jp": "※《石碑の謎を１０回》解け{e}",
   "max": 63,
   "box": "quest_goal",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "* Solve [10 tablet riddles]{e}"
  },
  {
   "id": "0C0B38",
@@ -595,9 +595,9 @@
   "jp": "※《お金を１００万ＧＯＬＤ》ためろ{e}",
   "max": 63,
   "box": "quest_goal",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "* Save up [1,000,000 GOLD]{e}"
  },
  {
   "id": "0C0C9C",
@@ -607,9 +607,9 @@
   "jp": "※《石碑の謎を２０回》解け{e}",
   "max": 63,
   "box": "quest_goal",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "* Solve [20 tablet riddles]{e}"
  },
  {
   "id": "0C0E00",
@@ -619,9 +619,9 @@
   "jp": "※《奴のダンジョンを１回》遊べ{e}",
   "max": 63,
   "box": "quest_goal",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "* Play [a Rival's Dungeon once]{e}"
  },
  {
   "id": "0C0F64",
@@ -631,9 +631,9 @@
   "jp": "※《石碑の謎を５０回》解け{e}",
   "max": 63,
   "box": "quest_goal",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "* Solve [50 tablet riddles]{e}"
  },
  {
   "id": "0C10C8",
@@ -643,9 +643,9 @@
   "jp": "※《トラップに５０回》ひっかかれ{e}",
   "max": 63,
   "box": "quest_goal",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "* Get caught in [traps 50 times]{e}"
  },
  {
   "id": "0C122C",
@@ -655,9 +655,9 @@
   "jp": "※《トラップに１００回》ひっかかれ{e}",
   "max": 63,
   "box": "quest_goal",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "* Get caught in [traps 100 times]{e}"
  },
  {
   "id": "0C1390",
@@ -667,9 +667,9 @@
   "jp": "※《３０回以上気絶》しろ{e}",
   "max": 63,
   "box": "quest_goal",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "* Pass out [30 times or more]{e}"
  },
  {
   "id": "0C14F4",
@@ -679,9 +679,9 @@
   "jp": "※《吐き出しを１００回》しろ{e}",
   "max": 63,
   "box": "quest_goal",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "* Do [100 spits]{e}"
  },
  {
   "id": "0C1658",
@@ -691,9 +691,9 @@
   "jp": "※《お金を１０万ＧＯＬＤ》ためろ{e}",
   "max": 63,
   "box": "quest_goal",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "* Save up [100,000 GOLD]{e}"
  },
  {
   "id": "0C17BC",
@@ -703,9 +703,9 @@
   "jp": "※《２００匹のモンスター》を倒せ{e}",
   "max": 63,
   "box": "quest_goal",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "* Defeat [200 monsters]{e}"
  },
  {
   "id": "0C1920",
@@ -715,9 +715,9 @@
   "jp": "※《１００匹のモンスター》を倒せ{e}",
   "max": 63,
   "box": "quest_goal",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "* Defeat [100 monsters]{e}"
  },
  {
   "id": "0C1A84",
@@ -727,8 +727,8 @@
   "jp": "※《お金を１万ＧＯＬＤ》ためろ{e}",
   "max": 63,
   "box": "quest_goal",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "* Save up [10,000 GOLD]{e}"
  }
 ]

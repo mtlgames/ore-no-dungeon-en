@@ -27,9 +27,9 @@
   "jp": "ダンジョン名　%sのダンジョン{lf}",
   "max": 31,
   "box": "save_detail",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "%s's Dungeon{lf}"
  },
  {
   "id": "08E77C",
@@ -43,9 +43,9 @@
   "jp": "己のデータ",
   "max": 11,
   "box": "save_detail",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "My Data"
  },
  {
   "id": "08E788",

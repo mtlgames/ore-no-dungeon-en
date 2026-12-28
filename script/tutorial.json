@@ -8,9 +8,9 @@
   "jp": "－基本戦闘１－{n}『戦闘概要』{n}　モンスターとの戦闘は《攻撃》、{n}　《防御》、《吐き出し（特殊攻撃）》を{n}　使って闘います。{e}",
   "max": 119,
   "box": "tutorial",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "- Combat Basics 1 -{n}'Overview'{n}You fight monsters with [Attack],{n}[Guard] and [Spit (special attack)].{e}"
  },
  {
   "id": "0AEEB4",
@@ -21,9 +21,9 @@
   "jp": "－基本戦闘２－{n}『三すくみの戦闘』{n}　《攻撃》、《防御》、《吐き出し》は{n}　じゃんけんのように三すくみの形に{n}　なっています。{e}",
   "max": 123,
   "box": "tutorial",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "- Combat Basics 2 -{n}'Three-Way Combat'{n}[Attack], [Guard] and [Spit] work in a{n}three-way relation, like{n}rock-paper-scissors.{e}"
  },
  {
   "id": "0AEF30",
@@ -34,9 +34,9 @@
   "jp": "－基本戦闘３－{n}『三すくみの説明』{n}・《攻撃》は、《吐き出し》に強く、{n}　《防御》に弱い。{n}・《防御》は、《攻撃》に強く、{n}　《吐き出し》に弱い。{n}・《吐き出し》は、《防御》に強く、{n}　《攻撃》に弱い。{n}　となっています。{e}",
   "max": 215,
   "box": "tutorial",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "- Combat Basics 3 -{n}'Three-Way Rules'{n}* [Attack] beats [Spit] but loses to{n}[Guard].{n}* [Guard] beats [Attack] but loses to{n}[Spit].{n}* [Spit] beats [Guard] but loses to{n}[Attack].{e}"
  },
  {
   "id": "0AF008",
@@ -47,9 +47,9 @@
   "jp": "－基本戦闘４－{n}『攻撃』{n}　〇ボタンで通常攻撃。{n}　〇ボタンを押しっぱなしで、パワー{n}　ゲージを溜めることができ、{n}　溜まった状態で攻撃すると{n}　敵に大ダメージを与えます。{n}　ただし、敵の防御中に攻撃をすると、{n}　一定時間動けなくなります。{e}",
   "max": 235,
   "box": "tutorial",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "- Combat Basics 4 -{n}'Attack'{n}Circle attacks. Hold it down to fill the{n}power gauge. A charged attack deals{n}heavy damage. But if you attack an enemy{n}on guard, you can't move for a while.{e}"
  },
  {
   "id": "0AF0F4",
@@ -60,9 +60,9 @@
   "jp": "－基本戦闘５－{n}『防御』{n}　×ボタンで防御。{n}　防御している状態で敵の攻撃を{n}　受けると、敵を一定時間動けなく{n}　することができます。{n}　ただし、《敵の特殊攻撃》は防御する{n}　ことはできません。{e}",
   "max": 191,
   "box": "tutorial",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "- Combat Basics 5 -{n}'Guard'{n}Cross guards. An enemy that hits you{n}while you guard can't move for a while.{n}But you can't guard against an [enemy's{n}special attack].{e}"
  },
  {
   "id": "0AF1B4",
@@ -73,9 +73,9 @@
   "jp": "－基本戦闘６－{n}『耐久度』{n}　武器や盾には《耐久度》があります。{n}　装備した武器でモンスターを攻撃、{n}　モンスターの攻撃を盾で防御すると{n}　耐久度が減少します。{n}　耐久度がゼロになると装備していた{n}　装備品は壊れてしまいます。{e}",
   "max": 223,
   "box": "tutorial",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "- Combat Basics 6 -{n}'Durability'{n}Weapons and shields have [durability].{n}Hitting monsters with a weapon or{n}guarding with a shield wears it down. At{n}zero, the equipment breaks.{e}"
  },
  {
   "id": "0AF294",
@@ -86,9 +86,9 @@
   "jp": "－基本戦闘７－{n}『アイテム』{n}　△ボタンでメニューを表示。{n}　メニューの《アイテム》にある、{n}　《リュック》でアイテムを使ったり、{n}　武器や盾を装備することができます。{n}　また、《ストックアイテム》では、{n}　アイテムや装備品の合成ができます。{e}",
   "max": 239,
   "box": "tutorial",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "- Combat Basics 7 -{n}'Items'{n}Triangle opens the menu. Under [Items],{n}use items or equip weapons and shields{n}from your [Bag]. In [Stock Items] you{n}can combine items and equipment.{e}"
  },
  {
   "id": "0AF384",
@@ -99,9 +99,9 @@
   "jp": "－ニオイ１－{n}『ニオイ』{n}　ダンジョンを移動していると画面左下の{n}《ＳＭＥＬＬ（ニオイ）》の数値が{n}　徐々に増えていきます。{e}",
   "max": 123,
   "box": "tutorial",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "- Smell 1 -{n}'Smell'{n}As you move through a dungeon, the{n}[SMELL] number at the lower left slowly{n}goes up.{e}"
  },
  {
   "id": "0AF400",
@@ -112,9 +112,9 @@
   "jp": "－ニオイ２－{n}『ニオイの影響』{n}　《ニオイ》の数値が増えていくと{n}　モンスターが強くなります。{n}　また、数値が《１００》になると{n}《おそろしいモンスター》が出現します。{e}",
   "max": 167,
   "box": "tutorial",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "- Smell 2 -{n}'The Influence of Smell'{n}The higher your [Smell], the stronger{n}the monsters get. When it hits [100], a{n}[terrifying monster] appears.{e}"
  },
  {
   "id": "0AF4A8",
@@ -125,9 +125,9 @@
   "jp": "－ニオイ３－{n}『ニオイを消す』{n}　《せっけん》、《香水》などの{n}　アイテムを使って、《ニオイ》を{n}　消すことができます。{e}",
   "max": 119,
   "box": "tutorial",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "- Smell 3 -{n}'Removing Smell'{n}Use items like [Soap] and [Perfume] to{n}remove your [Smell].{e}"
  },
  {
   "id": "0AF520",
@@ -138,9 +138,9 @@
   "jp": "－トラップ１－{n}『トラップの種類』{n}　床、壁、ドア、置物などに{n}《トラップ》がしかけられています。{n}　ほとんどの《トラップ》は踏んで発動{n}　します。{e}",
   "max": 147,
   "box": "tutorial",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "- Traps 1 -{n}'Kinds of Traps'{n}[Traps] are set in floors, walls, doors,{n}ornaments and more. Most [traps] go off{n}when you step on them.{e}"
  },
  {
   "id": "0AF5B4",
@@ -151,9 +151,9 @@
   "jp": "－トラップ２－{n}『トラップルーレット』{n}　ある一定のトラップを踏むと{n}　ルーレットが回転します。{n}《ＳＡＦＥ》だとトラップは解除され、{n}《ＯＵＴ》だとトラップが発動して、{n}　ダメージやトラップの効能を与えます。{e}",
   "max": 207,
   "box": "tutorial",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "- Traps 2 -{n}'Trap Roulette'{n}Some traps spin a roulette when you step{n}on them. [SAFE] disarms the trap. [OUT]{n}sets it off, and it hurts you or does{n}whatever it does.{e}"
  },
  {
   "id": "0AF684",
@@ -164,9 +164,9 @@
   "jp": "－トラップ３－{n}『トラップの破壊』{n}　表示してある床トラップは{n}　武器の《斧》で攻撃すると、{n}　壊すことができます。{n}　邪魔なトラップは斧で壊していくと{n}　いいでしょう。{e}",
   "max": 167,
   "box": "tutorial",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "- Traps 3 -{n}'Breaking Traps'{n}You can break a visible floor trap by{n}hitting it with an [axe] weapon. It's a{n}good idea to break the ones in your way.{e}"
  },
  {
   "id": "0AF72C",
@@ -177,9 +177,9 @@
   "jp": "－吸い込み１－{n}『吸い込み』{n}　□ボタンを押しっぱなしにすると、{n}　ダン吉は物を吸い込むことができます。{n}　吸い込んだ物は《ストックアイテム》{n}　のなかに入ります。{e}",
   "max": 163,
   "box": "tutorial",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "- Inhaling 1 -{n}'Inhaling'{n}Hold down Square and Dankichi will{n}inhale things. What he inhales goes into{n}your [Stock Items].{e}"
  },
  {
   "id": "0AF7D0",
@@ -190,9 +190,9 @@
   "jp": "－吸い込み２－{n}『吸い込めるもの』{n}　ダンジョン内で吸い込めるものは{n}《モンスター》、《トラップ》、《宝箱》、{n}《敵の特殊攻撃》を吸い込むことが{n}　できます。{e}",
   "max": 155,
   "box": "tutorial",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "- Inhaling 2 -{n}'What You Can Inhale'{n}In a dungeon you can inhale [monsters],{n}[traps], [chests] and [enemy special{n}attacks].{e}"
  },
  {
   "id": "0AF86C",
@@ -203,9 +203,9 @@
   "jp": "－吸い込み３－{n}『吸い込みと重量』{n}　吸い込める物には《重量》というものが{n}　存在して見た目からして重そうなものは{n}　吸い込むのに時間がかかります。{e}",
   "max": 147,
   "box": "tutorial",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "- Inhaling 3 -{n}'Inhaling and Weight'{n}Everything you can inhale has a{n}[weight]. Things that look heavy take{n}longer to inhale.{e}"
  },
  {
   "id": "0AF900",
@@ -216,9 +216,9 @@
   "jp": "－吸い込み４－{n}『吸い込みの中断』{n}　吸い込み中に何かしら攻撃を{n}　されてしまうと、初めから吸い込まない{n}　といけません。{e}",
   "max": 119,
   "box": "tutorial",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "- Inhaling 4 -{n}'Interrupted Inhaling'{n}If anything hits you while you inhale,{n}you have to start over.{e}"
  },
  {
   "id": "0AF978",
@@ -229,9 +229,9 @@
   "jp": "－吐き出し１－{n}『吐き出し』{n}　吸い込んだ物は□ボタンで{n}　吐き出すことができます。{n}　Ｌ、Ｒボタンで《ストックアイテム》{n}　にある物を選ぶことができ、{n}　また吐き出した物によっては{n}　相手にダメージを与えたり、効能を付加{n}　することができます。{e}",
   "max": 239,
   "box": "tutorial",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "- Spitting 1 -{n}'Spitting'{n}Square spits out what you inhaled. L and{n}R choose from your [Stock Items]. Some{n}things hurt whoever they hit or have{n}other effects.{e}"
  },
  {
   "id": "0AFA68",
@@ -242,9 +242,9 @@
   "jp": "－吐き出し２－{n}『モンスターを吐き出す』{n}　吸い込んだモンスターを敵モンスターに{n}　向かって吐き出すとダメージを与えます。{n}　しかし、同種族のモンスター、たとえば{n}《レッドスライム》に《スライム》を{n}　吐き出すと《レッドスライム》の{n}　レベルがあがります。{e}",
   "max": 251,
   "box": "tutorial",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "- Spitting 2 -{n}'Spitting Out Monsters'{n}A monster spat at an enemy hurts it. But{n}spit a monster at its own kind, like a{n}[Slime] at a [Red Slime], and the [Red{n}Slime] levels up.{e}"
  },
  {
   "id": "0AFB64",
@@ -255,9 +255,9 @@
   "jp": "－吐き出し３－{n}『トラップを吐き出す』{n}　プレイヤーの足元にトラップを{n}　置きます。{n}　置いたトラップはモンスターに{n}　ダメージを与えたり、邪魔をすることが{n}　できます。{e}",
   "max": 167,
   "box": "tutorial",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "- Spitting 3 -{n}'Spitting Out Traps'{n}This sets the trap at your feet. It can{n}hurt monsters or get in their way.{e}"
  },
  {
   "id": "0AFC0C",
@@ -268,9 +268,9 @@
   "jp": "－吐き出し４－{n}『アイテムを吐き出す』{n}　敵にダメージを与えます。{n}　アイテムによっては、モンスターに{n}　特殊な効能を与えることができます。{e}",
   "max": 139,
   "box": "tutorial",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "- Spitting 4 -{n}'Spitting Out Items'{n}This hurts the enemy. Some items also{n}have special effects on monsters.{e}"
  },
  {
   "id": "0AFC98",
@@ -281,9 +281,9 @@
   "jp": "－吐き出し５－{n}『魔法を吐き出す』{n}　モンスターと魔法にはそれぞれ属性{n}　というものが存在します。{n}　同じ属性の魔法をヒットさせると、{n}　モンスターのＨＰは回復します。{e}{lf}",
   "max": 167,
   "box": "tutorial",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "- Spitting 5 -{n}'Spitting Out Magic'{n}Monsters and magic each have an element.{n}Hit a monster with magic of its own{n}element and it recovers HP.{e}{lf}"
  },
  {
   "id": "0AFD40",
@@ -294,9 +294,9 @@
   "jp": "－合成１－{n}『アイテムの合成』{n}　ストックアイテムにあるもので{n}　合成ができます。{n}　武器と武器、盾と盾を合成することで{n}　耐久度をあげたり、組み合わせによって{n}　新たな武器や盾、アイテムが作れます。{e}",
   "max": 195,
   "box": "tutorial",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "- Combining 1 -{n}'Combining Items'{n}You can combine Stock Items. Two weapons{n}or two shields give better durability,{n}and some combinations make new weapons,{n}shields and items.{e}"
  },
  {
   "id": "0AFE04",
@@ -307,9 +307,9 @@
   "jp": "－合成２－{n}『マテリアルの合成』{n}　合成で、ダンジョン生成に必要な{n}《マテリアル》を作ることができます。{n}　マテリアルを生成するためには、{n}　同じモンスター同士、トラップ同士を{n}　使って合成しなければなりません。{e}",
   "max": 207,
   "box": "tutorial",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "- Combining 2 -{n}'Combining Materials'{n}Combining can make the [Materials] you{n}need to build a dungeon. To make one,{n}combine two of the same monster or two{n}of the same trap.{e}"
  },
  {
   "id": "0AFED4",
@@ -320,9 +320,9 @@
   "jp": "－合成３－{n}『合成できるマテリアル』{n}　作れるマテリアルは３種類あり、{n}《モンスターＭ》、《トラップＭ》{n}《属性Ｍ》を生み出せます。{e}",
   "max": 131,
   "box": "tutorial",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "- Combining 3 -{n}'Available Materials'{n}You can make three kinds of Material:{n}[monster M], [trap M] and [element M].{e}"
  },
  {
   "id": "0AFF58",
@@ -333,9 +333,9 @@
   "jp": "－合成４－{n}『合成・例』{n}・《スライム》＋《スライム》＝{n}　モンスターＭ《スライムＭ》{n}・《毒ガス床》＋《毒ガス床》＝{n}　トラップＭ《毒ガス床Ｍ》{n}・《ファイア》＋《ファイア》＝{n}　属性Ｍ《ファイアＭ》{n}　などができます。{e}",
   "max": 215,
   "box": "tutorial",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "- Combining 4 -{n}'Sample Combinations'{n}* [Slime] + [Slime]{n}  = monster M [Slime M]{n}* [Poison Gas Floor] x 2{n}  = trap M [Poison Gas Floor M]{n}* [Fire] + [Fire]{n}  = element M [Fire M]{e}"
  },
  {
   "id": "0B0030",
@@ -346,9 +346,9 @@
   "jp": "－己のダンジョン１－{n}『ダンジョン生成』{n}　ダンジョン内を探索すると元素盤{n}（マテリアルプレート）を手に入れる{n}　ことができます。これに{n}　《マテリアル》というアイテムを{n}　はめ込むことによって、自分の作りたい{n}　ダンジョンを作ることができます。{e}",
   "max": 243,
   "box": "tutorial",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "- My Dungeon 1 -{n}'Building a Dungeon'{n}Exploring dungeons earns you Material{n}Plates. Fit them with items called{n}[Materials] and you can build the{n}dungeon you want.{e}"
  },
  {
   "id": "0B0124",
@@ -359,9 +359,9 @@
   "jp": "－己のダンジョン２－{n}『マテリアル１』{n}・《モンスターＭ》はダンジョン内に{n}　モンスターを出現させるマテリアル。{n}・《トラップＭ》はダンジョン内に{n}　トラップを出現させるマテリアル。{e}",
   "max": 179,
   "box": "tutorial",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "- My Dungeon 2 -{n}'Materials 1'{n}* [Monster M] makes a monster appear in{n}the dungeon.{n}* [Trap M] makes a trap appear in the{n}dungeon.{e}"
  },
  {
   "id": "0B01D8",
@@ -372,9 +372,9 @@
   "jp": "－己のダンジョン３－{n}『マテリアル２』{n}・《属性Ｍ》はダンジョン内の見た目を{n}　変化させるマテリアル。{n}・《影響Ｍ》はプレート内にはめこんだ{n}　モンスターや罠を強化するマテリアル。{n}・《ルーラＭ》はダンジョン探索に{n}　新しいルールを加えるマテリアル。{e}",
   "max": 247,
   "box": "tutorial",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "- My Dungeon 3 -{n}'Materials 2'{n}* [Element M] changes the dungeon's{n}look.{n}* [Influence M] strengthens monsters and{n}traps on its Plate.{n}* [Rule M] adds a new rule.{e}"
  },
  {
   "id": "0B02D0",
@@ -385,9 +385,9 @@
   "jp": "－己のダンジョン４－{n}『マテリアル３』{n}・《ボスＭ》の所に《モンスターＭ》を{n}　はめ込むとモンスターよりも強い{n}　ボスを出現させることができます。{n}　ボスはレベルが存在し、吸い込んだ{n}　同種族のモンスターを吐き出すことで、{n}　ボスを強化できます。{e}",
   "max": 243,
   "box": "tutorial",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "- My Dungeon 4 -{n}'Materials 3'{n}Fit a [monster M] into the [Boss M] spot{n}and a Boss appears. A Boss has a level.{n}Spit monsters of its own kind at it to{n}make it stronger.{e}"
  },
  {
   "id": "0B03C4",
@@ -398,8 +398,8 @@
   "jp": "－石碑－{n}『石碑の謎解き』{n}　ダンジョン内には石碑という物が{n}　存在します。石碑に触れることによって、{n}　謎を解くためのヒントが浮かびます。{n}　このヒントをもとに謎をクリアすると、{n}　フロア内に金色の宝箱が出現します。{e}",
   "max": 215,
   "box": "tutorial",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "- Tablets -{n}'Tablet Riddles'{n}Dungeons hold stone tablets. Touch one{n}to see a hint for its riddle. Solve the{n}riddle and a golden chest appears on the{n}floor.{e}"
  }
 ]

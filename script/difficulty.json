@@ -25,9 +25,9 @@
   "jp": "難易度１",
   "max": 11,
   "box": "difficulty",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Level 1"
  },
  {
   "id": "08F1CC",
@@ -38,9 +38,9 @@
   "jp": "難易度２",
   "max": 11,
   "box": "difficulty",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Level 2"
  },
  {
   "id": "08F1D8",
@@ -51,9 +51,9 @@
   "jp": "難易度３",
   "max": 11,
   "box": "difficulty",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Level 3"
  },
  {
   "id": "08F1E4",
@@ -64,9 +64,9 @@
   "jp": "難易度４",
   "max": 11,
   "box": "difficulty",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Level 4"
  },
  {
   "id": "08F1F0",
@@ -77,8 +77,8 @@
   "jp": "難易度５",
   "max": 11,
   "box": "difficulty",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Level 5"
  }
 ]

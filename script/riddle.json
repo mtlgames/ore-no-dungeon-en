@@ -7,9 +7,9 @@
   "jp": "北極星に進路を取れ。{n}しからば、道は開かれる{e}",
   "max": 127,
   "box": "riddle",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Set your course for the North{n}Star, and the way shall open.{e}"
  },
  {
   "id": "0DF600",
@@ -19,9 +19,9 @@
   "jp": "南十字星に近づくことが{n}宝に通じるただひとつの道{e}",
   "max": 127,
   "box": "riddle",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "To draw near the Southern Cross is{n}the one and only path to the treasure.{e}"
  },
  {
   "id": "0DF6AC",
@@ -31,9 +31,9 @@
   "jp": "日いずる方角に求める宝あり{e}",
   "max": 127,
   "box": "riddle",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "The treasure you seek{n}lies where the sun rises.{e}"
  },
  {
   "id": "0DF758",
@@ -43,9 +43,9 @@
   "jp": "夕日に向かって走れ。青春が君の宝だ{e}",
   "max": 127,
   "box": "riddle",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Run toward the setting sun!{n}Youth is your treasure.{e}"
  },
  {
   "id": "0DF804",
@@ -55,9 +55,9 @@
   "jp": "針が飛びだしゃ、宝も飛び出す{e}",
   "max": 127,
   "box": "riddle",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "When the needles pop out,{n}so does the treasure.{e}"
  },
  {
   "id": "0DF8B0",
@@ -67,9 +67,9 @@
   "jp": "静けさは罪。みんな集まれ！！{e}",
   "max": 127,
   "box": "riddle",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Silence is a sin. Gather round, everyone!!{e}"
  },
  {
   "id": "0DF95C",
@@ -79,9 +79,9 @@
   "jp": "宝の代償はあなたの命の半分！{e}",
   "max": 127,
   "box": "riddle",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "The price of the treasure is half your life!{e}"
  },
  {
   "id": "0DFA08",
@@ -91,9 +91,9 @@
   "jp": "軽快に歩くムクロ足軽{e}",
   "max": 127,
   "box": "riddle",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "A Bone Footman with a spring in his step.{e}"
  },
  {
   "id": "0DFAB4",
@@ -103,9 +103,9 @@
   "jp": "命、満ち溢れ宝得る{e}",
   "max": 127,
   "box": "riddle",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Be brimming with life and gain the treasure.{e}"
  },
  {
   "id": "0DFB60",
@@ -115,9 +115,9 @@
   "jp": "バスガス爆発、バスガス爆発{n}バスガス・・イテ、舌噛んだ{e}",
   "max": 127,
   "box": "riddle",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Bus gas blast, bus gas blast,{n}bus glass... Ow, bit my tongue.{e}"
  },
  {
   "id": "0DFC0C",
@@ -127,9 +127,9 @@
   "jp": "無我の境地。私は壁、壁なのよ！{e}",
   "max": 127,
   "box": "riddle",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "A state of perfect selflessness.{n}I am a wall. A wall, I tell you!{e}"
  },
  {
   "id": "0DFCB8",
@@ -139,9 +139,9 @@
   "jp": "ドアの神に敬意をはらい、{n}本来の役目を１０回行え！{e}",
   "max": 127,
   "box": "riddle",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Honor the god of doors: make them{n}do their proper job 10 times!{e}"
  },
  {
   "id": "0DFD64",
@@ -151,9 +151,9 @@
   "jp": "ダックスフンドじゃないのよ{n}首が長いモンスターなのよ{e}",
   "max": 127,
   "box": "riddle",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "I'm no dachshund, you know.{n}I'm a monster with a long neck.{e}"
  },
  {
   "id": "0DFE10",
@@ -163,9 +163,9 @@
   "jp": "神話との闘い、機械仕掛けのトロイの木馬{e}",
   "max": 127,
   "box": "riddle",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "A battle with myth: the{n}clockwork Trojan horse.{e}"
  },
  {
   "id": "0DFEBC",
@@ -175,9 +175,9 @@
   "jp": "ビックリマジック。壁通り抜け男に、お宝進呈{e}",
   "max": 127,
   "box": "riddle",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Surprise magic! A treasure to the{n}man who can walk through walls.{e}"
  },
  {
   "id": "0DFF68",
@@ -187,9 +187,9 @@
   "jp": "東西横断レース開催中。{n}優勝賞品あり。開始地点は西です{e}",
   "max": 127,
   "box": "riddle",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "East-west race now on. Prize for the{n}winner. The starting line is in the west.{e}"
  },
  {
   "id": "0E0014",
@@ -199,9 +199,9 @@
   "jp": "工事中のモンスター。{n}ニオイを増やすのを止めさせろ！{e}",
   "max": 127,
   "box": "riddle",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "A monster under construction.{n}Stop it from raising your Smell!{e}"
  },
  {
   "id": "0E00C0",
@@ -211,9 +211,9 @@
   "jp": "南北横断レース開催中。{n}優勝賞品あり。開始地点は南です。{e}",
   "max": 127,
   "box": "riddle",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "North-south race now on. Prize for the{n}winner. The starting line is in the south.{e}"
  },
  {
   "id": "0E016C",
@@ -223,9 +223,9 @@
   "jp": "欲深き者のみ宝も見える{e}",
   "max": 127,
   "box": "riddle",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Only the greedy can see the treasure.{e}"
  },
  {
   "id": "0E0218",
@@ -235,9 +235,9 @@
   "jp": "人生の罠に落ちるものに宝はやれん{e}",
   "max": 127,
   "box": "riddle",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "No treasure for those who{n}fall into the traps of life.{e}"
  },
  {
   "id": "0E02C4",
@@ -247,9 +247,9 @@
   "jp": "強力な魔法を唱える仮面の魔術師。{n}その者の命を絶て{e}",
   "max": 127,
   "box": "riddle",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "The masked mage who chants mighty{n}spells. End that one's life.{e}"
  },
  {
   "id": "0E0370",
@@ -259,9 +259,9 @@
   "jp": "この階の開始から１分以内に石碑を見る{e}",
   "max": 127,
   "box": "riddle",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Look at the tablet within 1{n}minute of reaching this floor.{e}"
  },
  {
   "id": "0E041C",
@@ -271,9 +271,9 @@
   "jp": "攻撃こそ最大の防御。{n}これを説明せねば宝はやれん{e}",
   "max": 127,
   "box": "riddle",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Offense is the best defense.{n}No treasure until you prove it.{e}"
  },
  {
   "id": "0E04C8",
@@ -283,9 +283,9 @@
   "jp": "宝のありかはスライムの腹{e}",
   "max": 127,
   "box": "riddle",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "The treasure is in the belly of a Slime.{e}"
  },
  {
   "id": "0E0574",
@@ -295,9 +295,9 @@
   "jp": "対決！オーク軍曹{e}",
   "max": 127,
   "box": "riddle",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Showdown! Orc Sergeant.{e}"
  },
  {
   "id": "0E0620",
@@ -307,9 +307,9 @@
   "jp": "血を求めるものに永遠の安らぎを！{e}",
   "max": 127,
   "box": "riddle",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Eternal rest to the one{n}who thirsts for blood!{e}"
  },
  {
   "id": "0E06CC",
@@ -319,9 +319,9 @@
   "jp": "悪しき魂を宿す鎧を破壊せよ{e}",
   "max": 127,
   "box": "riddle",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Destroy the armor in{n}which an evil soul dwells.{e}"
  },
  {
   "id": "0E0778",
@@ -331,9 +331,9 @@
   "jp": "宝は盗っ人に奪われてしまった{e}",
   "max": 127,
   "box": "riddle",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "The treasure has been stolen by a thief.{e}"
  },
  {
   "id": "0E0824",
@@ -343,9 +343,9 @@
   "jp": "いざ、ムクロ武者と尋常に勝負！！{e}",
   "max": 127,
   "box": "riddle",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Now, Bone Samurai, a fair and square duel!!{e}"
  },
  {
   "id": "0E08D0",
@@ -355,9 +355,9 @@
   "jp": "暗黒の騎士との対峙！！{e}",
   "max": 127,
   "box": "riddle",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Face to face with the knight of darkness!!{e}"
  },
  {
   "id": "0E097C",
@@ -367,9 +367,9 @@
   "jp": "水浴びをする弟子の邪魔をしよう{e}",
   "max": 127,
   "box": "riddle",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Let's bother the apprentice{n}while she bathes.{e}"
  },
  {
   "id": "0E0A28",
@@ -379,9 +379,9 @@
   "jp": "剥すべきは魔王の鎧{e}",
   "max": 127,
   "box": "riddle",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "What must be stripped away{n}is the Demon King's armor.{e}"
  },
  {
   "id": "0E0AD4",
@@ -391,9 +391,9 @@
   "jp": "金色に輝く女神は祈らず、倒せ{e}",
   "max": 127,
   "box": "riddle",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Do not pray to the goddess who{n}shines with gold. Defeat her.{e}"
  },
  {
   "id": "0E0B80",
@@ -403,9 +403,9 @@
   "jp": "盗賊の物は、オレの物{e}",
   "max": 127,
   "box": "riddle",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "What's the bandit's is mine.{e}"
  },
  {
   "id": "0E0C2C",
@@ -415,9 +415,9 @@
   "jp": "星を名乗る悪魔を倒せ{e}",
   "max": 127,
   "box": "riddle",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Defeat the demon who calls himself a star.{e}"
  },
  {
   "id": "0E0CD8",
@@ -427,9 +427,9 @@
   "jp": "悪魔の女にはご用心{e}",
   "max": 127,
   "box": "riddle",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Beware of the she-devil.{e}"
  },
  {
   "id": "0E0D84",
@@ -439,9 +439,9 @@
   "jp": "鋼鉄のゴーレムを叩き割れ{e}",
   "max": 127,
   "box": "riddle",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Smash the golem of steel.{e}"
  },
  {
   "id": "0E0E30",
@@ -451,9 +451,9 @@
   "jp": "魔性の瞳は、メデューサの瞳{e}",
   "max": 127,
   "box": "riddle",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Bewitching eyes are Medusa's eyes.{e}"
  },
  {
   "id": "0E0EDC",
@@ -463,9 +463,9 @@
   "jp": "倒すべくは、地獄の番犬{e}",
   "max": 127,
   "box": "riddle",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "The one to defeat is the watchdog of hell.{e}"
  },
  {
   "id": "0E0F88",
@@ -475,9 +475,9 @@
   "jp": "ファラオの遺産はマミーが持つ{e}",
   "max": 127,
   "box": "riddle",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "The Pharaoh's legacy is{n}in the mummy's hands.{e}"
  },
  {
   "id": "0E1034",
@@ -487,9 +487,9 @@
   "jp": "腹黒いスライムを倒してみよう{e}",
   "max": 127,
   "box": "riddle",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Try defeating the slime{n}with the black heart.{e}"
  },
  {
   "id": "0E10E0",
@@ -499,9 +499,9 @@
   "jp": "フーセンガエルを割ってみよう{e}",
   "max": 127,
   "box": "riddle",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Try popping a Balloon Frog.{e}"
  },
  {
   "id": "0E118C",
@@ -511,9 +511,9 @@
   "jp": "人と竜の血を受け継ぎし者を倒さん{e}",
   "max": 127,
   "box": "riddle",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Defeat the one who carries the{n}blood of both man and dragon.{e}"
  },
  {
   "id": "0E1238",
@@ -523,9 +523,9 @@
   "jp": "年老いたマジシャン。{n}争う事を止めず{e}",
   "max": 127,
   "box": "riddle",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "An aged Magician who will not stop fighting.{e}"
  },
  {
   "id": "0E12E4",
@@ -535,9 +535,9 @@
   "jp": "生命を欲する女。{n}吸われた生命を開放せよ{e}",
   "max": 127,
   "box": "riddle",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "A woman who craves life. Set{n}free the life she has drained.{e}"
  },
  {
   "id": "0E1390",
@@ -547,9 +547,9 @@
   "jp": "赤き竜を倒して伝説は生まれる{e}",
   "max": 127,
   "box": "riddle",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Defeat the red dragon, and a legend is born.{e}"
  },
  {
   "id": "0E143C",
@@ -559,9 +559,9 @@
   "jp": "大食漢はお金持ち{e}",
   "max": 127,
   "box": "riddle",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "A big eater is a rich man.{e}"
  },
  {
   "id": "0E14E8",
@@ -571,9 +571,9 @@
   "jp": "傷を負わない無敵はステキ{e}",
   "max": 127,
   "box": "riddle",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Unhurt, unbeaten, unbelievable.{e}"
  },
  {
   "id": "0E1594",
@@ -583,9 +583,9 @@
   "jp": "コーヒーブレイクなのよ{e}",
   "max": 127,
   "box": "riddle",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Time for a coffee break.{e}"
  },
  {
   "id": "0E1640",
@@ -595,9 +595,9 @@
   "jp": "居合いの達人にのみ見えるものもある{e}",
   "max": 127,
   "box": "riddle",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Some things only a master{n}of the quick draw can see.{e}"
  },
  {
   "id": "0E16EC",
@@ -607,9 +607,9 @@
   "jp": "死ぬ気で転がる岩にぶつかろう{e}",
   "max": 127,
   "box": "riddle",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Run into the rolling boulder{n}as if you want to die.{e}"
  },
  {
   "id": "0E1798",
@@ -619,9 +619,9 @@
   "jp": "悪魔に呪われた女王。{n}ダンジョンをさまよう{e}",
   "max": 127,
   "box": "riddle",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "A queen cursed by the{n}devil wanders the dungeon.{e}"
  },
  {
   "id": "0E1844",
@@ -631,9 +631,9 @@
   "jp": "三匹の龍を倒さん{e}",
   "max": 127,
   "box": "riddle",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Defeat the three dragons.{e}"
  },
  {
   "id": "0E18F0",
@@ -643,9 +643,9 @@
   "jp": "争いを好まぬ者に祝福を{e}",
   "max": 127,
   "box": "riddle",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Blessed are those who do not care to fight.{e}"
  },
  {
   "id": "0E199C",
@@ -655,9 +655,9 @@
   "jp": "ヒーローは逆転の一撃必殺を持つ{e}",
   "max": 127,
   "box": "riddle",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Every hero has a killer comeback blow.{e}"
  },
  {
   "id": "0E1A48",
@@ -667,9 +667,9 @@
   "jp": "タイムイズマネー{e}",
   "max": 127,
   "box": "riddle",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Time is money.{e}"
  },
  {
   "id": "0E1AF4",
@@ -679,9 +679,9 @@
   "jp": "奇怪に動く、モアイ像を停止せよ{e}",
   "max": 127,
   "box": "riddle",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Halt the strangely moving moai statues.{e}"
  },
  {
   "id": "0E1BA0",
@@ -691,9 +691,9 @@
   "jp": "血染めのスポーツを斬って行け{e}",
   "max": 127,
   "box": "riddle",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Go cut down that bloodstained sport.{e}"
  },
  {
   "id": "0E1C4C",
@@ -703,9 +703,9 @@
   "jp": "風の如き戦いには褒美がつきもの{e}",
   "max": 127,
   "box": "riddle",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Battles as swift as the{n}wind come with a reward.{e}"
  },
  {
   "id": "0E1CF8",
@@ -715,8 +715,8 @@
   "jp": "代償はあなたの持ち物全て！{e}",
   "max": 127,
   "box": "riddle",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "The price is everything you own!{e}"
  }
 ]

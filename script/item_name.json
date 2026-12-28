@@ -19,9 +19,9 @@
   "jp": "ちび回復まん",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Mini Healing Bun"
  },
  {
   "id": "0C1D54",
@@ -31,9 +31,9 @@
   "jp": "回復まん",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Healing Bun"
  },
  {
   "id": "0C1E18",
@@ -43,9 +43,9 @@
   "jp": "ビッグ回復まん",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Big Healing Bun"
  },
  {
   "id": "0C1EDC",
@@ -55,9 +55,9 @@
   "jp": "デラ回復まん",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Deluxe Healing Bun"
  },
  {
   "id": "0C1FA0",
@@ -67,9 +67,9 @@
   "jp": "ロシアンまん",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Russian Bun"
  },
  {
   "id": "0C2064",
@@ -79,9 +79,9 @@
   "jp": "ロシアンまん",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Russian Bun"
  },
  {
   "id": "0C2128",
@@ -91,9 +91,9 @@
   "jp": "デラ・ロシアンまん",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Deluxe Russian Bun"
  },
  {
   "id": "0C21EC",
@@ -103,9 +103,9 @@
   "jp": "デラ・ロシアンまん",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Deluxe Russian Bun"
  },
  {
   "id": "0C22B0",
@@ -115,9 +115,9 @@
   "jp": "解毒まん",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Antidote Bun"
  },
  {
   "id": "0C2374",
@@ -127,9 +127,9 @@
   "jp": "無毒まん",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Poison-Proof Bun"
  },
  {
   "id": "0C2438",
@@ -139,9 +139,9 @@
   "jp": "逆転一撃まん",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Comeback Bun"
  },
  {
   "id": "0C24FC",
@@ -151,9 +151,9 @@
   "jp": "ムテキンまん",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Invincibun"
  },
  {
   "id": "0C25C0",
@@ -163,9 +163,9 @@
   "jp": "タウリンまん",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Taurine Bun"
  },
  {
   "id": "0C2684",
@@ -175,9 +175,9 @@
   "jp": "岩石まん",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Rock Bun"
  },
  {
   "id": "0C2748",
@@ -187,9 +187,9 @@
   "jp": "ちびせっけん",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Mini Soap"
  },
  {
   "id": "0C280C",
@@ -199,9 +199,9 @@
   "jp": "せっけん",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Soap"
  },
  {
   "id": "0C28D0",
@@ -211,9 +211,9 @@
   "jp": "ビッグせっけん",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Big Soap"
  },
  {
   "id": "0C2994",
@@ -223,9 +223,9 @@
   "jp": "デラせっけん",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Deluxe Soap"
  },
  {
   "id": "0C2A58",
@@ -235,9 +235,9 @@
   "jp": "ロシアンせっけん",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Russian Soap"
  },
  {
   "id": "0C2B1C",
@@ -247,9 +247,9 @@
   "jp": "ロシアンせっけん",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Russian Soap"
  },
  {
   "id": "0C2BE0",
@@ -259,9 +259,9 @@
   "jp": "高級香水",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Luxury Perfume"
  },
  {
   "id": "0C2CA4",
@@ -271,9 +271,9 @@
   "jp": "デオドラント",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Deodorant"
  },
  {
   "id": "0C2D68",
@@ -283,9 +283,9 @@
   "jp": "罠ぬけの目玉",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Trap-Dodge Eyeball"
  },
  {
   "id": "0C2E2C",
@@ -295,9 +295,9 @@
   "jp": "死神の目玉",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Reaper's Eyeball"
  },
  {
   "id": "0C2EF0",
@@ -307,9 +307,9 @@
   "jp": "どろぼう目玉",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Thief's Eyeball"
  },
  {
   "id": "0C2FB4",
@@ -319,9 +319,9 @@
   "jp": "セーブ玉",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Save Orb"
  },
  {
   "id": "0C3078",
@@ -331,9 +331,9 @@
   "jp": "脱出バネ",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Escape Spring"
  },
  {
   "id": "0C313C",
@@ -343,9 +343,9 @@
   "jp": "ここでも扉",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Right-Here Door"
  },
  {
   "id": "0C3200",
@@ -355,9 +355,9 @@
   "jp": "どこかに扉",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Somewhere Door"
  },
  {
   "id": "0C32C4",
@@ -367,9 +367,9 @@
   "jp": "どこかに扉",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Somewhere Door"
  },
  {
   "id": "0C3388",
@@ -379,9 +379,9 @@
   "jp": "レベルアップの元",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Level-Up Tonic"
  },
  {
   "id": "0C344C",
@@ -391,9 +391,9 @@
   "jp": "ロシアンアップの元",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Russian Level Tonic"
  },
  {
   "id": "0C3510",
@@ -403,9 +403,9 @@
   "jp": "ロシアンアップの元",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Russian Level Tonic"
  },
  {
   "id": "0C35D4",
@@ -415,9 +415,9 @@
   "jp": "武器磨石",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Weapon Stone"
  },
  {
   "id": "0C3698",
@@ -427,9 +427,9 @@
   "jp": "防具磨石",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Armor Stone"
  },
  {
   "id": "0C375C",
@@ -439,9 +439,9 @@
   "jp": "デラ武器磨石",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Deluxe Weapon Stone"
  },
  {
   "id": "0C3820",
@@ -451,9 +451,9 @@
   "jp": "デラ防具磨石",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Deluxe Armor Stone"
  },
  {
   "id": "0C38E4",
@@ -463,9 +463,9 @@
   "jp": "ロシアン武器磨石",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Russian Weapon Stone"
  },
  {
   "id": "0C39A8",
@@ -475,9 +475,9 @@
   "jp": "ロシアン武器磨石",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Russian Weapon Stone"
  },
  {
   "id": "0C3A6C",
@@ -487,9 +487,9 @@
   "jp": "ロシアン防具磨石",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Russian Armor Stone"
  },
  {
   "id": "0C3B30",
@@ -499,9 +499,9 @@
   "jp": "ロシアン防具磨石",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Russian Armor Stone"
  },
  {
   "id": "0C3BF4",
@@ -511,9 +511,9 @@
   "jp": "ファイア玉",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Fire Orb"
  },
  {
   "id": "0C3CB8",
@@ -523,9 +523,9 @@
   "jp": "アイス玉",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Ice Orb"
  },
  {
   "id": "0C3D7C",
@@ -535,9 +535,9 @@
   "jp": "雷玉",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Thunder Orb"
  },
  {
   "id": "0C3E40",
@@ -547,9 +547,9 @@
   "jp": "毒玉",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Poison Orb"
  },
  {
   "id": "0C3F04",
@@ -559,9 +559,9 @@
   "jp": "鉄玉",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Iron Orb"
  },
  {
   "id": "0C3FC8",
@@ -571,9 +571,9 @@
   "jp": "トラップな瞳",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Eyes for Traps"
  },
  {
   "id": "0C408C",
@@ -583,9 +583,9 @@
   "jp": "マヨワズマップ",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Never-Lost Map"
  },
  {
   "id": "0C4150",
@@ -595,9 +595,9 @@
   "jp": "アンシンマジック",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Worry-Free Magic"
  },
  {
   "id": "0C4214",
@@ -607,9 +607,9 @@
   "jp": "ブービーマジック",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Booby Magic"
  },
  {
   "id": "0C42D8",
@@ -619,9 +619,9 @@
   "jp": "ラッキーらっきょう",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Lucky Leek"
  },
  {
   "id": "0C439C",
@@ -631,9 +631,9 @@
   "jp": "ダイナマイト",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Dynamite"
  },
  {
   "id": "0C4460",
@@ -643,9 +643,9 @@
   "jp": "デラマイト",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Deluxe Dynamite"
  },
  {
   "id": "0C4524",
@@ -655,9 +655,9 @@
   "jp": "ビックバン",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Big Bang"
  },
  {
   "id": "0C45E8",
@@ -667,9 +667,9 @@
   "jp": "必殺マイト",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Killer Dynamite"
  },
  {
   "id": "0C46AC",
@@ -679,9 +679,9 @@
   "jp": "必殺マイト",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Killer Dynamite"
  },
  {
   "id": "0C4770",
@@ -691,9 +691,9 @@
   "jp": "ピッタットセメント",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Freeze-Fast Cement"
  },
  {
   "id": "0C4834",
@@ -703,9 +703,9 @@
   "jp": "アタックボール",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Attack Ball"
  },
  {
   "id": "0C48F8",
@@ -715,9 +715,9 @@
   "jp": "ワープ扉",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Warp Door"
  },
  {
   "id": "0C49BC",
@@ -727,9 +727,9 @@
   "jp": "脱出看板",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Exit Sign"
  },
  {
   "id": "0C4A80",
@@ -739,9 +739,9 @@
   "jp": "エメラルドの指輪",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Emerald Ring"
  },
  {
   "id": "0C4B44",
@@ -751,9 +751,9 @@
   "jp": "サファイアの指輪",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Sapphire Ring"
  },
  {
   "id": "0C4C08",
@@ -763,9 +763,9 @@
   "jp": "ルビーの指輪",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Ruby Ring"
  },
  {
   "id": "0C4CCC",
@@ -775,9 +775,9 @@
   "jp": "黄金の指輪",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Gold Ring"
  },
  {
   "id": "0C4D90",
@@ -787,9 +787,9 @@
   "jp": "ダイヤの指輪",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Diamond Ring"
  },
  {
   "id": "0C4E54",
@@ -799,9 +799,9 @@
   "jp": "エメラルドの首飾り",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Emerald Necklace"
  },
  {
   "id": "0C4F18",
@@ -811,9 +811,9 @@
   "jp": "サファイアの首飾り",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Sapphire Necklace"
  },
  {
   "id": "0C4FDC",
@@ -823,9 +823,9 @@
   "jp": "ルビーの首飾り",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Ruby Necklace"
  },
  {
   "id": "0C50A0",
@@ -835,9 +835,9 @@
   "jp": "黄金の首飾り",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Gold Necklace"
  },
  {
   "id": "0C5164",
@@ -847,9 +847,9 @@
   "jp": "ダイヤの首飾り",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Diamond Necklace"
  },
  {
   "id": "0C5228",
@@ -859,9 +859,9 @@
   "jp": "エメラルドの王冠",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Emerald Crown"
  },
  {
   "id": "0C52EC",
@@ -871,9 +871,9 @@
   "jp": "サファイアの王冠",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Sapphire Crown"
  },
  {
   "id": "0C53B0",
@@ -883,9 +883,9 @@
   "jp": "ルビーの王冠",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Ruby Crown"
  },
  {
   "id": "0C5474",
@@ -895,9 +895,9 @@
   "jp": "黄金の王冠",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Gold Crown"
  },
  {
   "id": "0C5538",
@@ -907,9 +907,9 @@
   "jp": "ダイヤの王冠",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Diamond Crown"
  },
  {
   "id": "0C55FC",
@@ -919,9 +919,9 @@
   "jp": "ピンクダイヤモンド",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Pink Diamond"
  },
  {
   "id": "0C56C0",
@@ -931,9 +931,9 @@
   "jp": "黄金の魔人像",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Golden Genie Statue"
  },
  {
   "id": "0C5784",
@@ -943,9 +943,9 @@
   "jp": "黒真珠のイヤリング",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Black Pearl Earrings"
  },
  {
   "id": "0C5848",
@@ -955,9 +955,9 @@
   "jp": "究極のダイヤ",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Ultimate Diamond"
  },
  {
   "id": "0C590C",
@@ -967,9 +967,9 @@
   "jp": "究極のタイヤ",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Ultimate Diamend"
  },
  {
   "id": "0C59D0",
@@ -979,9 +979,9 @@
   "jp": "毒ガス床Ｍ",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Poison Gas Floor M"
  },
  {
   "id": "0C5A94",
@@ -991,9 +991,9 @@
   "jp": "ヤリの床Ｍ",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Spear Floor M"
  },
  {
   "id": "0C5B58",
@@ -1003,9 +1003,9 @@
   "jp": "落とし穴Ｍ",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Pitfall M"
  },
  {
   "id": "0C5C1C",
@@ -1015,9 +1015,9 @@
   "jp": "警報床Ｍ",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Alarm Floor M"
  },
  {
   "id": "0C5CE0",
@@ -1027,9 +1027,9 @@
   "jp": "丸型床スイッチＭ",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Round Switch M"
  },
  {
   "id": "0C5DA4",
@@ -1039,9 +1039,9 @@
   "jp": "角型床スイッチＭ",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Square Switch M"
  },
  {
   "id": "0C5E68",
@@ -1051,9 +1051,9 @@
   "jp": "串刺し床Ｍ",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Skewer Floor M"
  },
  {
   "id": "0C5F2C",
@@ -1063,9 +1063,9 @@
   "jp": "回復床Ｍ",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Healing Floor M"
  },
  {
   "id": "0C5FF0",
@@ -1075,9 +1075,9 @@
   "jp": "ワープ床Ｍ",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Warp Floor M"
  },
  {
   "id": "0C60B4",
@@ -1087,9 +1087,9 @@
   "jp": "トーチＭ",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Torch M"
  },
  {
   "id": "0C6178",
@@ -1099,9 +1099,9 @@
   "jp": "ドアＭ",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Door M"
  },
  {
   "id": "0C623C",
@@ -1111,9 +1111,9 @@
   "jp": "爆発ドアＭ",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Exploding Door M"
  },
  {
   "id": "0C6300",
@@ -1123,9 +1123,9 @@
   "jp": "通れる壁Ｍ",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Passable Wall M"
  },
  {
   "id": "0C63C4",
@@ -1135,9 +1135,9 @@
   "jp": "壊せる壁Ｍ",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Breakable Wall M"
  },
  {
   "id": "0C6488",
@@ -1147,9 +1147,9 @@
   "jp": "ダメージ扉Ｍ",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Damage Door M"
  },
  {
   "id": "0C654C",
@@ -1159,9 +1159,9 @@
   "jp": "ダン吉の石像Ｍ",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Dankichi Statue M"
  },
  {
   "id": "0C6610",
@@ -1171,9 +1171,9 @@
   "jp": "長老の石像Ｍ",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Elder Statue M"
  },
  {
   "id": "0C66D4",
@@ -1183,9 +1183,9 @@
   "jp": "コンダラＭ",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Kondara Roller M"
  },
  {
   "id": "0C6798",
@@ -1195,9 +1195,9 @@
   "jp": "インディ岩Ｍ",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Indy Boulder M"
  },
  {
   "id": "0C685C",
@@ -1207,9 +1207,9 @@
   "jp": "はさみ壁Ｍ",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Crushing Wall M"
  },
  {
   "id": "0C6920",
@@ -1219,9 +1219,9 @@
   "jp": "ヒント石碑Ｍ",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Hint Tablet M"
  },
  {
   "id": "0C69E4",
@@ -1231,9 +1231,9 @@
   "jp": "呪文石碑Ｍ",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Spell Tablet M"
  },
  {
   "id": "0C6AA8",
@@ -1243,9 +1243,9 @@
   "jp": "毒石碑Ｍ",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Poison Tablet M"
  },
  {
   "id": "0C6B6C",
@@ -1255,9 +1255,9 @@
   "jp": "スライムＭ",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Slime M"
  },
  {
   "id": "0C6C30",
@@ -1267,9 +1267,9 @@
   "jp": "レッドスライムＭ",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Red Slime M"
  },
  {
   "id": "0C6CF4",
@@ -1279,9 +1279,9 @@
   "jp": "ブラックスライムＭ",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Black Slime M"
  },
  {
   "id": "0C6DB8",
@@ -1291,9 +1291,9 @@
   "jp": "オークＭ",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Orc M"
  },
  {
   "id": "0C6E7C",
@@ -1303,9 +1303,9 @@
   "jp": "オーク軍曹Ｍ",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Orc Sergeant M"
  },
  {
   "id": "0C6F40",
@@ -1315,9 +1315,9 @@
   "jp": "オーク大将軍Ｍ",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Orc Warlord M"
  },
  {
   "id": "0C7004",
@@ -1327,9 +1327,9 @@
   "jp": "バンパイアＭ",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Vampire M"
  },
  {
   "id": "0C70C8",
@@ -1339,9 +1339,9 @@
   "jp": "ブラッドサッカーＭ",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Bloodsucker M"
  },
  {
   "id": "0C718C",
@@ -1351,9 +1351,9 @@
   "jp": "アンデッドＭ",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Undead M"
  },
  {
   "id": "0C7250",
@@ -1363,9 +1363,9 @@
   "jp": "石の女神像Ｍ",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Stone Goddess M"
  },
  {
   "id": "0C7314",
@@ -1375,9 +1375,9 @@
   "jp": "鋼の女神像Ｍ",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Steel Goddess M"
  },
  {
   "id": "0C73D8",
@@ -1387,9 +1387,9 @@
   "jp": "黄金の女神像Ｍ",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Golden Goddess M"
  },
  {
   "id": "0C749C",
@@ -1399,9 +1399,9 @@
   "jp": "べろんちょＭ",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Beroncho M"
  },
  {
   "id": "0C7560",
@@ -1411,9 +1411,9 @@
   "jp": "ぺろりんちょＭ",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Perorincho M"
  },
  {
   "id": "0C7624",
@@ -1423,9 +1423,9 @@
   "jp": "もろりんちょＭ",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Mororincho M"
  },
  {
   "id": "0C76E8",
@@ -1435,9 +1435,9 @@
   "jp": "鎧魂Ｍ",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Armor Soul M"
  },
  {
   "id": "0C77AC",
@@ -1447,9 +1447,9 @@
   "jp": "魔王の鎧魂Ｍ",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Demon King Armor M"
  },
  {
   "id": "0C7870",
@@ -1459,9 +1459,9 @@
   "jp": "竜神の鎧魂Ｍ",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Dragon God Armor M"
  },
  {
   "id": "0C7934",
@@ -1471,9 +1471,9 @@
   "jp": "ドラゴンロードＭ",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Dragon Lord M"
  },
  {
   "id": "0C79F8",
@@ -1483,9 +1483,9 @@
   "jp": "真ドラゴンロードＭ",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "True Dragon Lord M"
  },
  {
   "id": "0C7ABC",
@@ -1495,9 +1495,9 @@
   "jp": "神ドラゴンロードＭ",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "God Dragon Lord M"
  },
  {
   "id": "0C7B80",
@@ -1507,9 +1507,9 @@
   "jp": "ブルーナイトＭ",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Blue Knight M"
  },
  {
   "id": "0C7C44",
@@ -1519,9 +1519,9 @@
   "jp": "レッドナイトＭ",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Red Knight M"
  },
  {
   "id": "0C7D08",
@@ -1531,9 +1531,9 @@
   "jp": "ブラックナイトＭ",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Black Knight M"
  },
  {
   "id": "0C7DCC",
@@ -1543,9 +1543,9 @@
   "jp": "デーモンＭ",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Demon M"
  },
  {
   "id": "0C7E90",
@@ -1555,9 +1555,9 @@
   "jp": "デーモロンＭ",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Demoron M"
  },
  {
   "id": "0C7F54",
@@ -1567,9 +1567,9 @@
   "jp": "デーモスターＭ",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Demostar M"
  },
  {
   "id": "0C8018",
@@ -1579,9 +1579,9 @@
   "jp": "レディデビルＭ",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Lady Devil M"
  },
  {
   "id": "0C80DC",
@@ -1591,9 +1591,9 @@
   "jp": "プリンセスデビルＭ",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Princess Devil M"
  },
  {
   "id": "0C81A0",
@@ -1603,9 +1603,9 @@
   "jp": "クイーンデビルＭ",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Queen Devil M"
  },
  {
   "id": "0C8264",
@@ -1615,9 +1615,9 @@
   "jp": "ムクロ足軽Ｍ",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Bone Footman M"
  },
  {
   "id": "0C8328",
@@ -1627,9 +1627,9 @@
   "jp": "ムクロ武者Ｍ",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Bone Samurai M"
  },
  {
   "id": "0C83EC",
@@ -1639,9 +1639,9 @@
   "jp": "ムクロ将軍Ｍ",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Bone Shogun M"
  },
  {
   "id": "0C84B0",
@@ -1651,9 +1651,9 @@
   "jp": "マジシャンＭ",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Magician M"
  },
  {
   "id": "0C8574",
@@ -1663,9 +1663,9 @@
   "jp": "ソーサラーＭ",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Sorcerer M"
  },
  {
   "id": "0C8638",
@@ -1675,9 +1675,9 @@
   "jp": "ドルイドＭ",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Druid M"
  },
  {
   "id": "0C86FC",
@@ -1687,9 +1687,9 @@
   "jp": "ムクロ盗っ人Ｍ",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Bone Thief M"
  },
  {
   "id": "0C87C0",
@@ -1699,9 +1699,9 @@
   "jp": "ムクロ追い剥ぎＭ",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Bone Mugger M"
  },
  {
   "id": "0C8884",
@@ -1711,9 +1711,9 @@
   "jp": "ムクロ盗賊Ｍ",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Bone Bandit M"
  },
  {
   "id": "0C8948",
@@ -1723,9 +1723,9 @@
   "jp": "サッキュバスＭ",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Succubus M"
  },
  {
   "id": "0C8A0C",
@@ -1735,9 +1735,9 @@
   "jp": "ラミアＭ",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Lamia M"
  },
  {
   "id": "0C8AD0",
@@ -1747,9 +1747,9 @@
   "jp": "エンプーサＭ",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Empusa M"
  },
  {
   "id": "0C8B94",
@@ -1759,9 +1759,9 @@
   "jp": "メデューサＭ",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Medusa M"
  },
  {
   "id": "0C8C58",
@@ -1771,9 +1771,9 @@
   "jp": "ステノーＭ",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Stheno M"
  },
  {
   "id": "0C8D1C",
@@ -1783,9 +1783,9 @@
   "jp": "エウリュアレーＭ",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Euryale M"
  },
  {
   "id": "0C8DE0",
@@ -1795,9 +1795,9 @@
   "jp": "魔法使いの弟子Ｍ",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Magic Apprentice M"
  },
  {
   "id": "0C8EA4",
@@ -1807,9 +1807,9 @@
   "jp": "ウィッチＭ",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Witch M"
  },
  {
   "id": "0C8F68",
@@ -1819,9 +1819,9 @@
   "jp": "大魔女Ｍ",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Grand Witch M"
  },
  {
   "id": "0C902C",
@@ -1831,9 +1831,9 @@
   "jp": "スカラベマミーＭ",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Scarab Mummy M"
  },
  {
   "id": "0C90F0",
@@ -1843,9 +1843,9 @@
   "jp": "アヌビスマミーＭ",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Anubis Mummy M"
  },
  {
   "id": "0C91B4",
@@ -1855,9 +1855,9 @@
   "jp": "ファラオマミーＭ",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Pharaoh Mummy M"
  },
  {
   "id": "0C9278",
@@ -1867,9 +1867,9 @@
   "jp": "ヘルハウンドＭ",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Hellhound M"
  },
  {
   "id": "0C933C",
@@ -1879,9 +1879,9 @@
   "jp": "オルトロスＭ",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Orthrus M"
  },
  {
   "id": "0C9400",
@@ -1891,9 +1891,9 @@
   "jp": "ケルベロスＭ",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Cerberus M"
  },
  {
   "id": "0C94C4",
@@ -1903,9 +1903,9 @@
   "jp": "フーセンガエルＭ",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Balloon Frog M"
  },
  {
   "id": "0C9588",
@@ -1915,9 +1915,9 @@
   "jp": "マリガエルＭ",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Ball Frog M"
  },
  {
   "id": "0C964C",
@@ -1927,9 +1927,9 @@
   "jp": "オオダマガエルＭ",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Giant Ball Frog M"
  },
  {
   "id": "0C9710",
@@ -1939,9 +1939,9 @@
   "jp": "フェイクドアＭ",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Fake Door M"
  },
  {
   "id": "0C97D4",
@@ -1951,9 +1951,9 @@
   "jp": "イミテートＭ",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Imitator M"
  },
  {
   "id": "0C9898",
@@ -1963,9 +1963,9 @@
   "jp": "ヘルゲートＭ",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Hell Gate M"
  },
  {
   "id": "0C995C",
@@ -1975,9 +1975,9 @@
   "jp": "ストーンゴーレムＭ",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Stone Golem M"
  },
  {
   "id": "0C9A20",
@@ -1987,9 +1987,9 @@
   "jp": "アイアンゴーレムＭ",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Iron Golem M"
  },
  {
   "id": "0C9AE4",
@@ -1999,9 +1999,9 @@
   "jp": "オメガゴーレムＭ",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Omega Golem M"
  },
  {
   "id": "0C9BA8",
@@ -2011,9 +2011,9 @@
   "jp": "ブルードラゴンＭ",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Blue Dragon M"
  },
  {
   "id": "0C9C6C",
@@ -2023,9 +2023,9 @@
   "jp": "レッドドラゴンＭ",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Red Dragon M"
  },
  {
   "id": "0C9D30",
@@ -2035,9 +2035,9 @@
   "jp": "グリーンドラゴンＭ",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Green Dragon M"
  },
  {
   "id": "0C9DF4",
@@ -2047,9 +2047,9 @@
   "jp": "ファイアＭ",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Fire M"
  },
  {
   "id": "0C9EB8",
@@ -2059,9 +2059,9 @@
   "jp": "アイスＭ",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Ice M"
  },
  {
   "id": "0C9F7C",
@@ -2071,9 +2071,9 @@
   "jp": "ポイズンＭ",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Poison M"
  },
  {
   "id": "0CA040",
@@ -2083,9 +2083,9 @@
   "jp": "サンダーＭ",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Thunder M"
  },
  {
   "id": "0CA104",
@@ -2095,9 +2095,9 @@
   "jp": "アイアンＭ",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Iron M"
  },
  {
   "id": "0CA1C8",
@@ -2107,9 +2107,9 @@
   "jp": "影響Ｌｖ１Ｍ",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Influence Lv1 M"
  },
  {
   "id": "0CA28C",
@@ -2119,9 +2119,9 @@
   "jp": "影響Ｌｖ２Ｍ",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Influence Lv2 M"
  },
  {
   "id": "0CA350",
@@ -2131,9 +2131,9 @@
   "jp": "影響Ｌｖ３Ｍ",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Influence Lv3 M"
  },
  {
   "id": "0CA414",
@@ -2143,9 +2143,9 @@
   "jp": "影響Ｌｖ４Ｍ",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Influence Lv4 M"
  },
  {
   "id": "0CA4D8",
@@ -2155,9 +2155,9 @@
   "jp": "影響Ｌｖ５Ｍ",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Influence Lv5 M"
  },
  {
   "id": "0CA59C",
@@ -2167,9 +2167,9 @@
   "jp": "影響Ｌｖ６Ｍ",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Influence Lv6 M"
  },
  {
   "id": "0CA660",
@@ -2179,9 +2179,9 @@
   "jp": "影響Ｌｖ７Ｍ",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Influence Lv7 M"
  },
  {
   "id": "0CA724",
@@ -2191,9 +2191,9 @@
   "jp": "影響Ｌｖ８Ｍ",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Influence Lv8 M"
  },
  {
   "id": "0CA7E8",
@@ -2203,9 +2203,9 @@
   "jp": "影響Ｌｖ９Ｍ",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Influence Lv9 M"
  },
  {
   "id": "0CA8AC",
@@ -2215,9 +2215,9 @@
   "jp": "影響Ｌｖ１０Ｍ",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Influence Lv10 M"
  },
  {
   "id": "0CA970",
@@ -2227,9 +2227,9 @@
   "jp": "宝無しルーラＭ",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "No Treasure Rule M"
  },
  {
   "id": "0CAA34",
@@ -2239,9 +2239,9 @@
   "jp": "回復不可ルーラＭ",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "No Healing Rule M"
  },
  {
   "id": "0CAAF8",
@@ -2251,9 +2251,9 @@
   "jp": "魔力禁止ルーラＭ",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "No Magic Rule M"
  },
  {
   "id": "0CABBC",
@@ -2263,9 +2263,9 @@
   "jp": "おりこうルーラＭ",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Smart Foe Rule M"
  },
  {
   "id": "0CAC80",
@@ -2275,9 +2275,9 @@
   "jp": "会心の一撃ルーラＭ",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Critical Hit Rule M"
  },
  {
   "id": "0CAD44",
@@ -2287,9 +2287,9 @@
   "jp": "ブロンズソード",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Bronze Sword"
  },
  {
   "id": "0CAE08",
@@ -2299,9 +2299,9 @@
   "jp": "カトラス",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Cutlass"
  },
  {
   "id": "0CAECC",
@@ -2311,9 +2311,9 @@
   "jp": "レイピア",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Rapier"
  },
  {
   "id": "0CAF90",
@@ -2323,9 +2323,9 @@
   "jp": "バスターソード",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Buster Sword"
  },
  {
   "id": "0CB054",
@@ -2335,9 +2335,9 @@
   "jp": "ロングソード",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Long Sword"
  },
  {
   "id": "0CB118",
@@ -2347,9 +2347,9 @@
   "jp": "竹刀",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Shinai"
  },
  {
   "id": "0CB1DC",
@@ -2359,9 +2359,9 @@
   "jp": "スモールソード",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Small Sword"
  },
  {
   "id": "0CB2A0",
@@ -2371,9 +2371,9 @@
   "jp": "ミスリルダガー",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Mithril Dagger"
  },
  {
   "id": "0CB364",
@@ -2383,9 +2383,9 @@
   "jp": "ゴールドソード",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Gold Sword"
  },
  {
   "id": "0CB428",
@@ -2395,9 +2395,9 @@
   "jp": "クリスタルソード",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Crystal Sword"
  },
  {
   "id": "0CB4EC",
@@ -2407,9 +2407,9 @@
   "jp": "オリハルコンソード",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Orichalcum Sword"
  },
  {
   "id": "0CB5B0",
@@ -2419,9 +2419,9 @@
   "jp": "クレイモア",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Claymore"
  },
  {
   "id": "0CB674",
@@ -2431,9 +2431,9 @@
   "jp": "ファルシオン",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Falchion"
  },
  {
   "id": "0CB738",
@@ -2443,9 +2443,9 @@
   "jp": "ダウンソード",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Down Sword"
  },
  {
   "id": "0CB7FC",
@@ -2455,9 +2455,9 @@
   "jp": "ラグナロク",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Ragnarok"
  },
  {
   "id": "0CB8C0",
@@ -2467,9 +2467,9 @@
   "jp": "出刃包丁",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Deba Knife"
  },
  {
   "id": "0CB984",
@@ -2479,9 +2479,9 @@
   "jp": "バーバリアンソード",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Barbarian Sword"
  },
  {
   "id": "0CBA48",
@@ -2491,9 +2491,9 @@
   "jp": "小烏丸",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Kogarasumaru"
  },
  {
   "id": "0CBB0C",
@@ -2503,9 +2503,9 @@
   "jp": "ポイズンナイフ",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Poison Knife"
  },
  {
   "id": "0CBBD0",
@@ -2515,9 +2515,9 @@
   "jp": "蛇剣",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Serpent Sword"
  },
  {
   "id": "0CBC94",
@@ -2527,9 +2527,9 @@
   "jp": "鬼切",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Onikiri"
  },
  {
   "id": "0CBD58",
@@ -2539,9 +2539,9 @@
   "jp": "フランベルジュ",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Flamberge"
  },
  {
   "id": "0CBE1C",
@@ -2551,9 +2551,9 @@
   "jp": "時雨",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Shigure"
  },
  {
   "id": "0CBEE0",
@@ -2563,9 +2563,9 @@
   "jp": "デュランダル",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Durandal"
  },
  {
   "id": "0CBFA4",
@@ -2575,9 +2575,9 @@
   "jp": "青龍刀",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Seiryu Blade"
  },
  {
   "id": "0CC068",
@@ -2587,9 +2587,9 @@
   "jp": "ドラゴンキラー",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Dragon Killer"
  },
  {
   "id": "0CC12C",
@@ -2599,9 +2599,9 @@
   "jp": "ソウルイーター",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Soul Eater"
  },
  {
   "id": "0CC1F0",
@@ -2611,9 +2611,9 @@
   "jp": "アイスブランド",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Ice Brand"
  },
  {
   "id": "0CC2B4",
@@ -2623,9 +2623,9 @@
   "jp": "マジックソード",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Magic Sword"
  },
  {
   "id": "0CC378",
@@ -2635,9 +2635,9 @@
   "jp": "ガイアセイバー",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Gaia Saber"
  },
  {
   "id": "0CC43C",
@@ -2647,9 +2647,9 @@
   "jp": "ソードブレイカー",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Sword Breaker"
  },
  {
   "id": "0CC500",
@@ -2659,9 +2659,9 @@
   "jp": "エクスカリバー",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Excalibur"
  },
  {
   "id": "0CC5C4",
@@ -2671,9 +2671,9 @@
   "jp": "妖刀政宗",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Cursed Masamune"
  },
  {
   "id": "0CC688",
@@ -2683,9 +2683,9 @@
   "jp": "カオスブレイド",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Chaos Blade"
  },
  {
   "id": "0CC74C",
@@ -2695,9 +2695,9 @@
   "jp": "クライマックス",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Climax"
  },
  {
   "id": "0CC810",
@@ -2707,9 +2707,9 @@
   "jp": "アポカリプスソード",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Apocalypse Sword"
  },
  {
   "id": "0CC8D4",
@@ -2719,9 +2719,9 @@
   "jp": "ハルペー・ハルパー",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Harpe-Harpa"
  },
  {
   "id": "0CC998",
@@ -2731,9 +2731,9 @@
   "jp": "魔剣テュルフング",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Demon Sword Tyrfing"
  },
  {
   "id": "0CCA5C",
@@ -2743,9 +2743,9 @@
   "jp": "ブレイブハート",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Braveheart"
  },
  {
   "id": "0CCB20",
@@ -2755,9 +2755,9 @@
   "jp": "己の剣",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "My Sword"
  },
  {
   "id": "0CCBE4",
@@ -2767,9 +2767,9 @@
   "jp": "棍棒",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Cudgel"
  },
  {
   "id": "0CCCA8",
@@ -2779,9 +2779,9 @@
   "jp": "フランシスカ",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Francisca"
  },
  {
   "id": "0CCD6C",
@@ -2791,9 +2791,9 @@
   "jp": "ウォーハンマー",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "War Hammer"
  },
  {
   "id": "0CCE30",
@@ -2803,9 +2803,9 @@
   "jp": "ハルベルト",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Halberd"
  },
  {
   "id": "0CCEF4",
@@ -2815,9 +2815,9 @@
   "jp": "モーニングスター",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Morning Star"
  },
  {
   "id": "0CCFB8",
@@ -2827,9 +2827,9 @@
   "jp": "メイス",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Mace"
  },
  {
   "id": "0CD07C",
@@ -2839,9 +2839,9 @@
   "jp": "フレイル",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Flail"
  },
  {
   "id": "0CD140",
@@ -2851,9 +2851,9 @@
   "jp": "サイクロプス",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Cyclops"
  },
  {
   "id": "0CD204",
@@ -2863,9 +2863,9 @@
   "jp": "フライパン",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Frying Pan"
  },
  {
   "id": "0CD2C8",
@@ -2875,9 +2875,9 @@
   "jp": "ヘヴィハンマー",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Heavy Hammer"
  },
  {
   "id": "0CD38C",
@@ -2887,9 +2887,9 @@
   "jp": "ヴァイキングアクス",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Viking Axe"
  },
  {
   "id": "0CD450",
@@ -2899,9 +2899,9 @@
   "jp": "バルディッシュ",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Bardiche"
  },
  {
   "id": "0CD514",
@@ -2911,9 +2911,9 @@
   "jp": "トマホーク",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Tomahawk"
  },
  {
   "id": "0CD5D8",
@@ -2923,9 +2923,9 @@
   "jp": "オーガアクス",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Ogre Axe"
  },
  {
   "id": "0CD69C",
@@ -2935,9 +2935,9 @@
   "jp": "コカトリス",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Cockatrice"
  },
  {
   "id": "0CD760",
@@ -2947,9 +2947,9 @@
   "jp": "バトルアクス",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Battle Axe"
  },
  {
   "id": "0CD824",
@@ -2959,9 +2959,9 @@
   "jp": "ザグナル",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Zaghnal"
  },
  {
   "id": "0CD8E8",
@@ -2971,9 +2971,9 @@
   "jp": "クラブ",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Club"
  },
  {
   "id": "0CD9AC",
@@ -2983,9 +2983,9 @@
   "jp": "蟷螂の斧",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Mantis Axe"
  },
  {
   "id": "0CDA70",
@@ -2995,9 +2995,9 @@
   "jp": "スパイククラブ",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Spiked Club"
  },
  {
   "id": "0CDB34",
@@ -3007,9 +3007,9 @@
   "jp": "ピコピコハンマー",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Squeaky Hammer"
  },
  {
   "id": "0CDBF8",
@@ -3019,9 +3019,9 @@
   "jp": "オークハンマー",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Orc Hammer"
  },
  {
   "id": "0CDCBC",
@@ -3031,9 +3031,9 @@
   "jp": "白虎斧",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Byakko Axe"
  },
  {
   "id": "0CDD80",
@@ -3043,9 +3043,9 @@
   "jp": "ゴーレムアクス",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Golem Axe"
  },
  {
   "id": "0CDE44",
@@ -3055,9 +3055,9 @@
   "jp": "デーモンアクス",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Demon Axe"
  },
  {
   "id": "0CDF08",
@@ -3067,9 +3067,9 @@
   "jp": "戦斧ベヘモス",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "War Axe Behemoth"
  },
  {
   "id": "0CDFCC",
@@ -3079,9 +3079,9 @@
   "jp": "ハリセン",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Paper Fan"
  },
  {
   "id": "0CE090",
@@ -3091,9 +3091,9 @@
   "jp": "獅子奮迅",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Lion's Fury"
  },
  {
   "id": "0CE154",
@@ -3103,9 +3103,9 @@
   "jp": "アースシェイカー",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Earth Shaker"
  },
  {
   "id": "0CE218",
@@ -3115,9 +3115,9 @@
   "jp": "ゾンビの塊",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Zombie Lump"
  },
  {
   "id": "0CE2DC",
@@ -3127,9 +3127,9 @@
   "jp": "サンダーアクス",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Thunder Axe"
  },
  {
   "id": "0CE3A0",
@@ -3139,9 +3139,9 @@
   "jp": "原始の斧",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Primitive Axe"
  },
  {
   "id": "0CE464",
@@ -3151,9 +3151,9 @@
   "jp": "バーサークアクス",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Berserk Axe"
  },
  {
   "id": "0CE528",
@@ -3163,9 +3163,9 @@
   "jp": "タイタンハンマー",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Titan Hammer"
  },
  {
   "id": "0CE5EC",
@@ -3175,9 +3175,9 @@
   "jp": "トールハンマー",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Thor's Hammer"
  },
  {
   "id": "0CE6B0",
@@ -3187,9 +3187,9 @@
   "jp": "金時の斧",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Kintoki's Axe"
  },
  {
   "id": "0CE774",
@@ -3199,9 +3199,9 @@
   "jp": "デスサイズ",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Death Scythe"
  },
  {
   "id": "0CE838",
@@ -3211,9 +3211,9 @@
   "jp": "アイアンクラッシャー",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Iron Crusher"
  },
  {
   "id": "0CE8FC",
@@ -3223,9 +3223,9 @@
   "jp": "粉骨砕身",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Bone Grinder"
  },
  {
   "id": "0CE9C0",
@@ -3235,9 +3235,9 @@
   "jp": "己の斧",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "My Axe"
  },
  {
   "id": "0CEA84",
@@ -3247,9 +3247,9 @@
   "jp": "グラディウス",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Gladius"
  },
  {
   "id": "0CEB48",
@@ -3259,9 +3259,9 @@
   "jp": "クリス",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Kris"
  },
  {
   "id": "0CEC0C",
@@ -3271,9 +3271,9 @@
   "jp": "鉄の槍",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Iron Spear"
  },
  {
   "id": "0CECD0",
@@ -3283,9 +3283,9 @@
   "jp": "薙刀",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Naginata"
  },
  {
   "id": "0CED94",
@@ -3295,9 +3295,9 @@
   "jp": "パルチンザン",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Partisan"
  },
  {
   "id": "0CEE58",
@@ -3307,9 +3307,9 @@
   "jp": "竹槍",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Bamboo Spear"
  },
  {
   "id": "0CEF1C",
@@ -3319,9 +3319,9 @@
   "jp": "菊池槍",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Kikuchi Spear"
  },
  {
   "id": "0CEFE0",
@@ -3331,9 +3331,9 @@
   "jp": "トライデント",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Trident"
  },
  {
   "id": "0CF0A4",
@@ -3343,9 +3343,9 @@
   "jp": "蜻蛉切",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Tonbokiri"
  },
  {
   "id": "0CF168",
@@ -3355,9 +3355,9 @@
   "jp": "ゲイ・ボルグ",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Gae Bolg"
  },
  {
   "id": "0CF22C",
@@ -3367,9 +3367,9 @@
   "jp": "ヴァルハラ",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Valhalla"
  },
  {
   "id": "0CF2F0",
@@ -3379,9 +3379,9 @@
   "jp": "スパイクスピア",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Spiked Spear"
  },
  {
   "id": "0CF3B4",
@@ -3391,9 +3391,9 @@
   "jp": "一角獣の角",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Unicorn Horn"
  },
  {
   "id": "0CF478",
@@ -3403,9 +3403,9 @@
   "jp": "ミリタリーフォーク",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Military Fork"
  },
  {
   "id": "0CF53C",
@@ -3415,9 +3415,9 @@
   "jp": "グレイヴ",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Glaive"
  },
  {
   "id": "0CF600",
@@ -3427,9 +3427,9 @@
   "jp": "三又の槍",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Three-Pronged Spear"
  },
  {
   "id": "0CF6C4",
@@ -3439,9 +3439,9 @@
   "jp": "方天戟",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Fangtian Ji"
  },
  {
   "id": "0CF788",
@@ -3451,9 +3451,9 @@
   "jp": "如意棒",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Ruyi Staff"
  },
  {
   "id": "0CF84C",
@@ -3463,9 +3463,9 @@
   "jp": "雨傘",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Umbrella"
  },
  {
   "id": "0CF910",
@@ -3475,9 +3475,9 @@
   "jp": "デッキブラシ",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Deck Brush"
  },
  {
   "id": "0CF9D4",
@@ -3487,9 +3487,9 @@
   "jp": "浦島の銛",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Urashima's Harpoon"
  },
  {
   "id": "0CFA98",
@@ -3499,9 +3499,9 @@
   "jp": "ブリューナク",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Brionac"
  },
  {
   "id": "0CFB5C",
@@ -3511,9 +3511,9 @@
   "jp": "インフェルノ",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Inferno"
  },
  {
   "id": "0CFC20",
@@ -3523,9 +3523,9 @@
   "jp": "ナイトランス",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Knight Lance"
  },
  {
   "id": "0CFCE4",
@@ -3535,9 +3535,9 @@
   "jp": "バンパイアの牙",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Vampire Fang"
  },
  {
   "id": "0CFDA8",
@@ -3547,9 +3547,9 @@
   "jp": "ヴァルキリースピア",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Valkyrie Spear"
  },
  {
   "id": "0CFE6C",
@@ -3559,9 +3559,9 @@
   "jp": "ホーリーランス",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Holy Lance"
  },
  {
   "id": "0CFF30",
@@ -3571,9 +3571,9 @@
   "jp": "ボーンスピア",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Bone Spear"
  },
  {
   "id": "0CFFF4",
@@ -3583,9 +3583,9 @@
   "jp": "ピナカ",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Pinaka"
  },
  {
   "id": "0D00B8",
@@ -3595,9 +3595,9 @@
   "jp": "マインドランス",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Mind Lance"
  },
  {
   "id": "0D017C",
@@ -3607,9 +3607,9 @@
   "jp": "ヴェノムスピア",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Venom Spear"
  },
  {
   "id": "0D0240",
@@ -3619,9 +3619,9 @@
   "jp": "魔槍ゲイ・ボルグ",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Demon Spear Gae Bolg"
  },
  {
   "id": "0D0304",
@@ -3631,9 +3631,9 @@
   "jp": "クロスランサー",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Cross Lancer"
  },
  {
   "id": "0D03C8",
@@ -3643,9 +3643,9 @@
   "jp": "リヴァイアサン",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Leviathan"
  },
  {
   "id": "0D048C",
@@ -3655,9 +3655,9 @@
   "jp": "時の槍・クロノス",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Time Spear Chronos"
  },
  {
   "id": "0D0550",
@@ -3667,9 +3667,9 @@
   "jp": "グングニル",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Gungnir"
  },
  {
   "id": "0D0614",
@@ -3679,9 +3679,9 @@
   "jp": "ロンギヌスの槍",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Spear of Longinus"
  },
  {
   "id": "0D06D8",
@@ -3691,9 +3691,9 @@
   "jp": "朱雀・方天戟",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Suzaku Fangtian Ji"
  },
  {
   "id": "0D079C",
@@ -3703,9 +3703,9 @@
   "jp": "神槍・フェンリル",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Divine Spear Fenrir"
  },
  {
   "id": "0D0860",
@@ -3715,9 +3715,9 @@
   "jp": "己の槍",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "My Spear"
  },
  {
   "id": "0D0924",
@@ -3727,9 +3727,9 @@
   "jp": "ウッドシールド",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Wood Shield"
  },
  {
   "id": "0D09E8",
@@ -3739,9 +3739,9 @@
   "jp": "鍋のふた",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Pot Lid"
  },
  {
   "id": "0D0AAC",
@@ -3751,9 +3751,9 @@
   "jp": "アイアンシールド",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Iron Shield"
  },
  {
   "id": "0D0B70",
@@ -3763,9 +3763,9 @@
   "jp": "ミスリルシールド",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Mithril Shield"
  },
  {
   "id": "0D0C34",
@@ -3775,9 +3775,9 @@
   "jp": "ゴールドシールド",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Gold Shield"
  },
  {
   "id": "0D0CF8",
@@ -3787,9 +3787,9 @@
   "jp": "ラウンドシールド",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Round Shield"
  },
  {
   "id": "0D0DBC",
@@ -3799,9 +3799,9 @@
   "jp": "スカルシールド",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Skull Shield"
  },
  {
   "id": "0D0E80",
@@ -3811,9 +3811,9 @@
   "jp": "龍鱗の盾",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Dragonscale Shield"
  },
  {
   "id": "0D0F44",
@@ -3823,9 +3823,9 @@
   "jp": "レザーシールド",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Leather Shield"
  },
  {
   "id": "0D1008",
@@ -3835,9 +3835,9 @@
   "jp": "獅子の盾",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Lion Shield"
  },
  {
   "id": "0D10CC",
@@ -3847,9 +3847,9 @@
   "jp": "タワーシールド",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Tower Shield"
  },
  {
   "id": "0D1190",
@@ -3859,9 +3859,9 @@
   "jp": "デルタシールド",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Delta Shield"
  },
  {
   "id": "0D1254",
@@ -3871,9 +3871,9 @@
   "jp": "チェーンシールド",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Chain Shield"
  },
  {
   "id": "0D1318",
@@ -3883,9 +3883,9 @@
   "jp": "ラージシールド",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Large Shield"
  },
  {
   "id": "0D13DC",
@@ -3895,9 +3895,9 @@
   "jp": "魚鱗の盾",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Fishscale Shield"
  },
  {
   "id": "0D14A0",
@@ -3907,9 +3907,9 @@
   "jp": "ミラーシールド",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Mirror Shield"
  },
  {
   "id": "0D1564",
@@ -3919,9 +3919,9 @@
   "jp": "ナイトシールド",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Knight Shield"
  },
  {
   "id": "0D1628",
@@ -3931,9 +3931,9 @@
   "jp": "バックラー",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Buckler"
  },
  {
   "id": "0D16EC",
@@ -3943,9 +3943,9 @@
   "jp": "スモールシールド",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Small Shield"
  },
  {
   "id": "0D17B0",
@@ -3955,9 +3955,9 @@
   "jp": "盗人の盾",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Thief's Shield"
  },
  {
   "id": "0D1874",
@@ -3967,9 +3967,9 @@
   "jp": "イージスの盾",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Aegis Shield"
  },
  {
   "id": "0D1938",
@@ -3979,9 +3979,9 @@
   "jp": "守銭奴・銭形の盾",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Miser's Coin Shield"
  },
  {
   "id": "0D19FC",
@@ -3991,9 +3991,9 @@
   "jp": "百眼の盾",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Hundred-Eye Shield"
  },
  {
   "id": "0D1AC0",
@@ -4003,9 +4003,9 @@
   "jp": "オリオンの盾",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Orion's Shield"
  },
  {
   "id": "0D1B84",
@@ -4015,9 +4015,9 @@
   "jp": "ブリザードシールド",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Blizzard Shield"
  },
  {
   "id": "0D1C48",
@@ -4027,9 +4027,9 @@
   "jp": "サンダーシールド",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Thunder Shield"
  },
  {
   "id": "0D1D0C",
@@ -4039,9 +4039,9 @@
   "jp": "ポイズンシールド",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Poison Shield"
  },
  {
   "id": "0D1DD0",
@@ -4051,9 +4051,9 @@
   "jp": "フレイムシールド",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Flame Shield"
  },
  {
   "id": "0D1E94",
@@ -4063,9 +4063,9 @@
   "jp": "風鈴の盾",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Wind Chime Shield"
  },
  {
   "id": "0D1F58",
@@ -4075,9 +4075,9 @@
   "jp": "邪眼の盾",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Evil Eye Shield"
  },
  {
   "id": "0D201C",
@@ -4087,9 +4087,9 @@
   "jp": "眼神・アテナの盾",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Athena's Eye Shield"
  },
  {
   "id": "0D20E0",
@@ -4099,9 +4099,9 @@
   "jp": "オハンの盾",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Ochain Shield"
  },
  {
   "id": "0D21A4",
@@ -4111,9 +4111,9 @@
   "jp": "大吉の盾",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Great Luck Shield"
  },
  {
   "id": "0D2268",
@@ -4123,9 +4123,9 @@
   "jp": "天変地異の盾",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Cataclysm Shield"
  },
  {
   "id": "0D232C",
@@ -4135,9 +4135,9 @@
   "jp": "クリスタルシールド",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Crystal Shield"
  },
  {
   "id": "0D23F0",
@@ -4147,9 +4147,9 @@
   "jp": "戦神・アレスの盾",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "War God Ares Shield"
  },
  {
   "id": "0D24B4",
@@ -4159,9 +4159,9 @@
   "jp": "矛盾",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Contradiction"
  },
  {
   "id": "0D2578",
@@ -4171,9 +4171,9 @@
   "jp": "堕落神・ロキの盾",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Fallen Loki Shield"
  },
  {
   "id": "0D263C",
@@ -4183,9 +4183,9 @@
   "jp": "己の盾",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "My Shield"
  },
  {
   "id": "0D2700",
@@ -4195,9 +4195,9 @@
   "jp": "玄武の盾",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Genbu Shield"
  },
  {
   "id": "0D27C4",
@@ -4207,9 +4207,9 @@
   "jp": "ベガＭＰ",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Vega MP"
  },
  {
   "id": "0D2888",
@@ -4219,9 +4219,9 @@
   "jp": "アンタレスＭＰ",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Antares MP"
  },
  {
   "id": "0D294C",
@@ -4231,9 +4231,9 @@
   "jp": "シリウスＭＰ",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Sirius MP"
  },
  {
   "id": "0D2A10",
@@ -4243,9 +4243,9 @@
   "jp": "アケルナルＭＰ",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Achernar MP"
  },
  {
   "id": "0D2AD4",
@@ -4255,9 +4255,9 @@
   "jp": "アルキオーネＭＰ",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Alcyone MP"
  },
  {
   "id": "0D2B98",
@@ -4267,9 +4267,9 @@
   "jp": "カストルＭＰ",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Castor MP"
  },
  {
   "id": "0D2C5C",
@@ -4279,9 +4279,9 @@
   "jp": "ゲンマＭＰ",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Gemma MP"
  },
  {
   "id": "0D2D20",
@@ -4291,9 +4291,9 @@
   "jp": "コル・カロリＭＰ",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Cor Caroli MP"
  },
  {
   "id": "0D2DE4",
@@ -4303,9 +4303,9 @@
   "jp": "スピカＭＰ",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Spica MP"
  },
  {
   "id": "0D2EA8",
@@ -4315,9 +4315,9 @@
   "jp": "アルタイルＭＰ",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Altair MP"
  },
  {
   "id": "0D2F6C",
@@ -4327,9 +4327,9 @@
   "jp": "ツバーンＭＰ",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Thuban MP"
  },
  {
   "id": "0D3030",
@@ -4339,9 +4339,9 @@
   "jp": "ミラＭＰ",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Mira MP"
  },
  {
   "id": "0D30F4",
@@ -4351,9 +4351,9 @@
   "jp": "デネブＭＰ",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Deneb MP"
  },
  {
   "id": "0D31B8",
@@ -4363,9 +4363,9 @@
   "jp": "カノープスＭＰ",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Canopus MP"
  },
  {
   "id": "0D327C",
@@ -4375,9 +4375,9 @@
   "jp": "デネボラＭＰ",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Denebola MP"
  },
  {
   "id": "0D3340",
@@ -4387,9 +4387,9 @@
   "jp": "トラペジウムＭＰ",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Trapezium MP"
  },
  {
   "id": "0D3404",
@@ -4399,9 +4399,9 @@
   "jp": "ミモーサＭＰ",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Mimosa MP"
  },
  {
   "id": "0D34C8",
@@ -4411,9 +4411,9 @@
   "jp": "ハダルＭＰ",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Hadar MP"
  },
  {
   "id": "0D358C",
@@ -4423,9 +4423,9 @@
   "jp": "プロキオンＭＰ",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Procyon MP"
  },
  {
   "id": "0D3650",
@@ -4435,9 +4435,9 @@
   "jp": "ベテルギウスＭＰ",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Betelgeuse MP"
  },
  {
   "id": "0D3714",
@@ -4447,9 +4447,9 @@
   "jp": "ポラリスＭＰ",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Polaris MP"
  },
  {
   "id": "0D37D8",
@@ -4459,9 +4459,9 @@
   "jp": "アダラＭＰ",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Adhara MP"
  },
  {
   "id": "0D389C",
@@ -4471,9 +4471,9 @@
   "jp": "カペラＭＰ",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Capella MP"
  },
  {
   "id": "0D3960",
@@ -4483,9 +4483,9 @@
   "jp": "ポルックス ＭＰ",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Pollux MP"
  },
  {
   "id": "0D3A24",
@@ -4495,9 +4495,9 @@
   "jp": "ミザールＭＰ",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Mizar MP"
  },
  {
   "id": "0D3AE8",
@@ -4507,9 +4507,9 @@
   "jp": "ラスアルハゲＭＰ",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Rasalhague MP"
  },
  {
   "id": "0D3BAC",
@@ -4519,9 +4519,9 @@
   "jp": "アクルクスＭＰ",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Acrux MP"
  },
  {
   "id": "0D3C70",
@@ -4531,9 +4531,9 @@
   "jp": "フォマルハウトＭＰ",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Fomalhaut MP"
  },
  {
   "id": "0D3D34",
@@ -4543,9 +4543,9 @@
   "jp": "リゲルＭＰ",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Rigel MP"
  },
  {
   "id": "0D3DF8",
@@ -4555,9 +4555,9 @@
   "jp": "レグルスＭＰ",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Regulus MP"
  },
  {
   "id": "0D3EBC",
@@ -4567,9 +4567,9 @@
   "jp": "おひつじ座ＭＰ",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Aries MP"
  },
  {
   "id": "0D3F80",
@@ -4579,9 +4579,9 @@
   "jp": "おうし座ＭＰ",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Taurus MP"
  },
  {
   "id": "0D4044",
@@ -4591,9 +4591,9 @@
   "jp": "ふたご座ＭＰ",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Gemini MP"
  },
  {
   "id": "0D4108",
@@ -4603,9 +4603,9 @@
   "jp": "かに座ＭＰ",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Cancer MP"
  },
  {
   "id": "0D41CC",
@@ -4615,9 +4615,9 @@
   "jp": "しし座ＭＰ",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Leo MP"
  },
  {
   "id": "0D4290",
@@ -4627,9 +4627,9 @@
   "jp": "おとめ座ＭＰ",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Virgo MP"
  },
  {
   "id": "0D4354",
@@ -4639,9 +4639,9 @@
   "jp": "てんびん座ＭＰ",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Libra MP"
  },
  {
   "id": "0D4418",
@@ -4651,9 +4651,9 @@
   "jp": "さそり座ＭＰ",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Scorpio MP"
  },
  {
   "id": "0D44DC",
@@ -4663,9 +4663,9 @@
   "jp": "いて座ＭＰ",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Sagittarius MP"
  },
  {
   "id": "0D45A0",
@@ -4675,9 +4675,9 @@
   "jp": "やぎ座ＭＰ",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Capricorn MP"
  },
  {
   "id": "0D4664",
@@ -4687,9 +4687,9 @@
   "jp": "みずがめ座ＭＰ",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Aquarius MP"
  },
  {
   "id": "0D4728",
@@ -4699,9 +4699,9 @@
   "jp": "うお座ＭＰ",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Pisces MP"
  },
  {
   "id": "0D47EC",
@@ -4711,9 +4711,9 @@
   "jp": "ペガサス座ＭＰ",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Pegasus MP"
  },
  {
   "id": "0D48B0",
@@ -4723,9 +4723,9 @@
   "jp": "カシオペア座ＭＰ",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Cassiopeia MP"
  },
  {
   "id": "0D4974",
@@ -4735,9 +4735,9 @@
   "jp": "キリン座ＭＰ",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Camelopardalis MP"
  },
  {
   "id": "0D4A38",
@@ -4747,9 +4747,9 @@
   "jp": "北斗七星ＭＰ",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Big Dipper MP"
  },
  {
   "id": "0D4AFC",
@@ -4759,9 +4759,9 @@
   "jp": "北極星ＭＰ",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "North Star MP"
  },
  {
   "id": "0D4BC0",
@@ -4771,9 +4771,9 @@
   "jp": "オリオン座ＭＰ",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Orion MP"
  },
  {
   "id": "0D4C84",
@@ -4783,9 +4783,9 @@
   "jp": "ケフェウス座ＭＰ",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Cepheus MP"
  },
  {
   "id": "0D4D48",
@@ -4795,9 +4795,9 @@
   "jp": "かみのけ座ＭＰ",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Coma Berenices MP"
  },
  {
   "id": "0D4E0C",
@@ -4807,9 +4807,9 @@
   "jp": "猟犬座ＭＰ",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Canes Venatici MP"
  },
  {
   "id": "0D4ED0",
@@ -4819,9 +4819,9 @@
   "jp": "カラス座ＭＰ",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Corvus MP"
  },
  {
   "id": "0D4F94",
@@ -4831,9 +4831,9 @@
   "jp": "一角獣座ＭＰ",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Monoceros MP"
  },
  {
   "id": "0D5058",
@@ -4843,9 +4843,9 @@
   "jp": "うさぎ座ＭＰ",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Lepus MP"
  },
  {
   "id": "0D511C",
@@ -4855,9 +4855,9 @@
   "jp": "コップ座ＭＰ",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Crater MP"
  },
  {
   "id": "0D51E0",
@@ -4867,9 +4867,9 @@
   "jp": "とかげ座ＭＰ",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Lacerta MP"
  },
  {
   "id": "0D52A4",
@@ -4879,9 +4879,9 @@
   "jp": "白鳥座ＭＰ",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Cygnus MP"
  },
  {
   "id": "0D5368",
@@ -4891,9 +4891,9 @@
   "jp": "こじし座ＭＰ",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Leo Minor MP"
  },
  {
   "id": "0D542C",
@@ -4903,9 +4903,9 @@
   "jp": "ケンタウルス座ＭＰ",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Centaurus MP"
  },
  {
   "id": "0D54F0",
@@ -4915,9 +4915,9 @@
   "jp": "子馬座ＭＰ",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Equuleus MP"
  },
  {
   "id": "0D55B4",
@@ -4927,9 +4927,9 @@
   "jp": "じょうぎ座ＭＰ",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Norma MP"
  },
  {
   "id": "0D5678",
@@ -4939,9 +4939,9 @@
   "jp": "リュウ座ＭＰ",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Draco MP"
  },
  {
   "id": "0D573C",
@@ -4951,9 +4951,9 @@
   "jp": "毒ガス床",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Poison Gas Floor"
  },
  {
   "id": "0D5800",
@@ -4963,9 +4963,9 @@
   "jp": "ヤリの床",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Spear Floor"
  },
  {
   "id": "0D58C4",
@@ -4975,9 +4975,9 @@
   "jp": "落とし穴",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Pitfall"
  },
  {
   "id": "0D5988",
@@ -4987,9 +4987,9 @@
   "jp": "警報床",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Alarm Floor"
  },
  {
   "id": "0D5A4C",
@@ -4999,9 +4999,9 @@
   "jp": "丸型床スイッチ",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Round Switch"
  },
  {
   "id": "0D5B10",
@@ -5011,9 +5011,9 @@
   "jp": "角型床スイッチ",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Square Switch"
  },
  {
   "id": "0D5BD4",
@@ -5023,9 +5023,9 @@
   "jp": "串刺し床",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Skewer Floor"
  },
  {
   "id": "0D5C98",
@@ -5035,9 +5035,9 @@
   "jp": "回復床",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Healing Floor"
  },
  {
   "id": "0D5D5C",
@@ -5047,9 +5047,9 @@
   "jp": "ワープ床",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Warp Floor"
  },
  {
   "id": "0D5E20",
@@ -5059,9 +5059,9 @@
   "jp": "トーチ",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Torch"
  },
  {
   "id": "0D5EE4",
@@ -5071,9 +5071,9 @@
   "jp": "ドア",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Door"
  },
  {
   "id": "0D5FA8",
@@ -5083,9 +5083,9 @@
   "jp": "爆発ドア",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Exploding Door"
  },
  {
   "id": "0D606C",
@@ -5095,9 +5095,9 @@
   "jp": "通れる壁",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Passable Wall"
  },
  {
   "id": "0D6130",
@@ -5107,9 +5107,9 @@
   "jp": "壊せる壁",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Breakable Wall"
  },
  {
   "id": "0D61F4",
@@ -5119,9 +5119,9 @@
   "jp": "ダメージ扉",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Damage Door"
  },
  {
   "id": "0D62B8",
@@ -5131,9 +5131,9 @@
   "jp": "ダン吉の石像",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Dankichi Statue"
  },
  {
   "id": "0D637C",
@@ -5143,9 +5143,9 @@
   "jp": "長老の石像",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Elder Statue"
  },
  {
   "id": "0D6440",
@@ -5155,9 +5155,9 @@
   "jp": "コンダラ",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Kondara Roller"
  },
  {
   "id": "0D6504",
@@ -5167,9 +5167,9 @@
   "jp": "インディ岩",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Indy Boulder"
  },
  {
   "id": "0D65C8",
@@ -5179,9 +5179,9 @@
   "jp": "はさみ壁",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Crushing Wall"
  },
  {
   "id": "0D668C",
@@ -5191,9 +5191,9 @@
   "jp": "ヒント石碑",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Hint Tablet"
  },
  {
   "id": "0D6750",
@@ -5203,9 +5203,9 @@
   "jp": "呪文石碑",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Spell Tablet"
  },
  {
   "id": "0D6814",
@@ -5215,9 +5215,9 @@
   "jp": "毒石碑",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Poison Tablet"
  },
  {
   "id": "0D68D8",
@@ -5227,9 +5227,9 @@
   "jp": "スライム",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Slime"
  },
  {
   "id": "0D699C",
@@ -5239,9 +5239,9 @@
   "jp": "レッドスライム",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Red Slime"
  },
  {
   "id": "0D6A60",
@@ -5251,9 +5251,9 @@
   "jp": "ブラックスライム",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Black Slime"
  },
  {
   "id": "0D6B24",
@@ -5263,9 +5263,9 @@
   "jp": "オーク",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Orc"
  },
  {
   "id": "0D6BE8",
@@ -5275,9 +5275,9 @@
   "jp": "オーク軍曹",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Orc Sergeant"
  },
  {
   "id": "0D6CAC",
@@ -5287,9 +5287,9 @@
   "jp": "オーク大将軍",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Orc Warlord"
  },
  {
   "id": "0D6D70",
@@ -5299,9 +5299,9 @@
   "jp": "バンパイア",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Vampire"
  },
  {
   "id": "0D6E34",
@@ -5311,9 +5311,9 @@
   "jp": "ブラッドサッカー",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Bloodsucker"
  },
  {
   "id": "0D6EF8",
@@ -5323,9 +5323,9 @@
   "jp": "アンデッド",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Undead"
  },
  {
   "id": "0D6FBC",
@@ -5335,9 +5335,9 @@
   "jp": "石の女神像",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Stone Goddess"
  },
  {
   "id": "0D7080",
@@ -5347,9 +5347,9 @@
   "jp": "鋼の女神像",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Steel Goddess"
  },
  {
   "id": "0D7144",
@@ -5359,9 +5359,9 @@
   "jp": "黄金の女神像",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Golden Goddess"
  },
  {
   "id": "0D7208",
@@ -5371,9 +5371,9 @@
   "jp": "べろんちょ",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Beroncho"
  },
  {
   "id": "0D72CC",
@@ -5383,9 +5383,9 @@
   "jp": "ぺろりんちょ",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Perorincho"
  },
  {
   "id": "0D7390",
@@ -5395,9 +5395,9 @@
   "jp": "もろりんちょ",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Mororincho"
  },
  {
   "id": "0D7454",
@@ -5407,9 +5407,9 @@
   "jp": "鎧魂",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Armor Soul"
  },
  {
   "id": "0D7518",
@@ -5419,9 +5419,9 @@
   "jp": "魔王の鎧魂",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Demon King Armor"
  },
  {
   "id": "0D75DC",
@@ -5431,9 +5431,9 @@
   "jp": "竜神の鎧魂",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Dragon God Armor"
  },
  {
   "id": "0D76A0",
@@ -5443,9 +5443,9 @@
   "jp": "ドラゴンロード",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Dragon Lord"
  },
  {
   "id": "0D7764",
@@ -5455,9 +5455,9 @@
   "jp": "真ドラゴンロード",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "True Dragon Lord"
  },
  {
   "id": "0D7828",
@@ -5467,9 +5467,9 @@
   "jp": "神ドラゴンロード",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "God Dragon Lord"
  },
  {
   "id": "0D78EC",
@@ -5479,9 +5479,9 @@
   "jp": "ブルーナイト",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Blue Knight"
  },
  {
   "id": "0D79B0",
@@ -5491,9 +5491,9 @@
   "jp": "レッドナイト",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Red Knight"
  },
  {
   "id": "0D7A74",
@@ -5503,9 +5503,9 @@
   "jp": "ブラックナイト",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Black Knight"
  },
  {
   "id": "0D7B38",
@@ -5515,9 +5515,9 @@
   "jp": "デーモン",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Demon"
  },
  {
   "id": "0D7BFC",
@@ -5527,9 +5527,9 @@
   "jp": "デーモロン",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Demoron"
  },
  {
   "id": "0D7CC0",
@@ -5539,9 +5539,9 @@
   "jp": "デーモスター",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Demostar"
  },
  {
   "id": "0D7D84",
@@ -5551,9 +5551,9 @@
   "jp": "レディデビル",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Lady Devil"
  },
  {
   "id": "0D7E48",
@@ -5563,9 +5563,9 @@
   "jp": "プリンセスデビル",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Princess Devil"
  },
  {
   "id": "0D7F0C",
@@ -5575,9 +5575,9 @@
   "jp": "クイーンデビル",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Queen Devil"
  },
  {
   "id": "0D7FD0",
@@ -5587,9 +5587,9 @@
   "jp": "ムクロ足軽",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Bone Footman"
  },
  {
   "id": "0D8094",
@@ -5599,9 +5599,9 @@
   "jp": "ムクロ武者",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Bone Samurai"
  },
  {
   "id": "0D8158",
@@ -5611,9 +5611,9 @@
   "jp": "ムクロ将軍",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Bone Shogun"
  },
  {
   "id": "0D821C",
@@ -5623,9 +5623,9 @@
   "jp": "マジシャン",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Magician"
  },
  {
   "id": "0D82E0",
@@ -5635,9 +5635,9 @@
   "jp": "ソーサラー",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Sorcerer"
  },
  {
   "id": "0D83A4",
@@ -5647,9 +5647,9 @@
   "jp": "ドルイド",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Druid"
  },
  {
   "id": "0D8468",
@@ -5659,9 +5659,9 @@
   "jp": "ムクロ盗っ人",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Bone Thief"
  },
  {
   "id": "0D852C",
@@ -5671,9 +5671,9 @@
   "jp": "ムクロ追い剥ぎ",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Bone Mugger"
  },
  {
   "id": "0D85F0",
@@ -5683,9 +5683,9 @@
   "jp": "ムクロ盗賊",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Bone Bandit"
  },
  {
   "id": "0D86B4",
@@ -5695,9 +5695,9 @@
   "jp": "サッキュバス",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Succubus"
  },
  {
   "id": "0D8778",
@@ -5707,9 +5707,9 @@
   "jp": "ラミア",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Lamia"
  },
  {
   "id": "0D883C",
@@ -5719,9 +5719,9 @@
   "jp": "エンプーサ",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Empusa"
  },
  {
   "id": "0D8900",
@@ -5731,9 +5731,9 @@
   "jp": "メデューサ",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Medusa"
  },
  {
   "id": "0D89C4",
@@ -5743,9 +5743,9 @@
   "jp": "ステノー",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Stheno"
  },
  {
   "id": "0D8A88",
@@ -5755,9 +5755,9 @@
   "jp": "エウリュアレー",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Euryale"
  },
  {
   "id": "0D8B4C",
@@ -5767,9 +5767,9 @@
   "jp": "魔法使いの弟子",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Magic Apprentice"
  },
  {
   "id": "0D8C10",
@@ -5779,9 +5779,9 @@
   "jp": "ウィッチ",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Witch"
  },
  {
   "id": "0D8CD4",
@@ -5791,9 +5791,9 @@
   "jp": "大魔女",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Grand Witch"
  },
  {
   "id": "0D8D98",
@@ -5803,9 +5803,9 @@
   "jp": "スカラベマミー",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Scarab Mummy"
  },
  {
   "id": "0D8E5C",
@@ -5815,9 +5815,9 @@
   "jp": "アヌビスマミー",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Anubis Mummy"
  },
  {
   "id": "0D8F20",
@@ -5827,9 +5827,9 @@
   "jp": "ファラオマミー",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Pharaoh Mummy"
  },
  {
   "id": "0D8FE4",
@@ -5839,9 +5839,9 @@
   "jp": "ヘルハウンド",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Hellhound"
  },
  {
   "id": "0D90A8",
@@ -5851,9 +5851,9 @@
   "jp": "オルトロス",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Orthrus"
  },
  {
   "id": "0D916C",
@@ -5863,9 +5863,9 @@
   "jp": "ケルベロス",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Cerberus"
  },
  {
   "id": "0D9230",
@@ -5875,9 +5875,9 @@
   "jp": "フーセンガエル",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Balloon Frog"
  },
  {
   "id": "0D92F4",
@@ -5887,9 +5887,9 @@
   "jp": "マリガエル",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Ball Frog"
  },
  {
   "id": "0D93B8",
@@ -5899,9 +5899,9 @@
   "jp": "オオダマガエル",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Giant Ball Frog"
  },
  {
   "id": "0D947C",
@@ -5911,9 +5911,9 @@
   "jp": "フェイクドア",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Fake Door"
  },
  {
   "id": "0D9540",
@@ -5923,9 +5923,9 @@
   "jp": "イミテート",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Imitator"
  },
  {
   "id": "0D9604",
@@ -5935,9 +5935,9 @@
   "jp": "ヘルゲート",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Hell Gate"
  },
  {
   "id": "0D96C8",
@@ -5947,9 +5947,9 @@
   "jp": "ストーンゴーレム",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Stone Golem"
  },
  {
   "id": "0D978C",
@@ -5959,9 +5959,9 @@
   "jp": "アイアンゴーレム",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Iron Golem"
  },
  {
   "id": "0D9850",
@@ -5971,9 +5971,9 @@
   "jp": "オメガゴーレム",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Omega Golem"
  },
  {
   "id": "0D9914",
@@ -5983,9 +5983,9 @@
   "jp": "ブルードラゴン",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Blue Dragon"
  },
  {
   "id": "0D99D8",
@@ -5995,9 +5995,9 @@
   "jp": "レッドドラゴン",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Red Dragon"
  },
  {
   "id": "0D9A9C",
@@ -6007,9 +6007,9 @@
   "jp": "グリーンドラゴン",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Green Dragon"
  },
  {
   "id": "0D9B60",
@@ -6019,9 +6019,9 @@
   "jp": "魔法ファイア",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Fire Magic"
  },
  {
   "id": "0D9C24",
@@ -6031,9 +6031,9 @@
   "jp": "魔法アイス",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Ice Magic"
  },
  {
   "id": "0D9CE8",
@@ -6043,9 +6043,9 @@
   "jp": "魔法ポイズン",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Poison Magic"
  },
  {
   "id": "0D9DAC",
@@ -6055,9 +6055,9 @@
   "jp": "魔法サンダー",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Thunder Magic"
  },
  {
   "id": "0D9E70",
@@ -6067,8 +6067,8 @@
   "jp": "魔法アイアン",
   "max": 31,
   "box": "item_name",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Iron Magic"
  }
 ]

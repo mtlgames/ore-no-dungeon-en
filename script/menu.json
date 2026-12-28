@@ -8,9 +8,9 @@
   "jp": "ＳＨＯＰ",
   "max": 11,
   "box": "menu",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "SHOP"
  },
  {
   "id": "0B0D44",
@@ -21,9 +21,9 @@
   "jp": "長老の家",
   "max": 11,
   "box": "menu",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Elder's Home"
  },
  {
   "id": "0B0D50",
@@ -35,9 +35,9 @@
   "jp": "ダンジョン",
   "max": 11,
   "box": "menu",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Dungeon"
  },
  {
   "id": "0B0D5C",
@@ -48,9 +48,9 @@
   "jp": "選択",
   "max": 7,
   "box": "menu",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Select"
  },
  {
   "id": "0B0D64",
@@ -62,9 +62,9 @@
   "jp": "アイテム",
   "max": 11,
   "box": "menu",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Items"
  },
  {
   "id": "0B0D70",
@@ -75,9 +75,9 @@
   "jp": "倉庫",
   "max": 7,
   "box": "menu",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Storage"
  },
  {
   "id": "0B0D78",
@@ -88,9 +88,9 @@
   "jp": "己の",
   "max": 7,
   "box": "menu",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "My"
  },
  {
   "id": "0B0D80",
@@ -102,9 +102,9 @@
   "jp": "セーブ",
   "max": 7,
   "box": "menu",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Save"
  },
  {
   "id": "0B0D88",
@@ -115,9 +115,9 @@
   "jp": "ロード",
   "max": 7,
   "box": "menu",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Load"
  },
  {
   "id": "0B0D90",
@@ -128,9 +128,9 @@
   "jp": "街",
   "max": 3,
   "box": "menu",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Town"
  },
  {
   "id": "0B0D94",
@@ -141,9 +141,9 @@
   "jp": "入り口",
   "max": 7,
   "box": "menu",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Entrance"
  },
  {
   "id": "0B0D9C",
@@ -154,9 +154,9 @@
   "jp": "０",
   "max": 3,
   "box": "menu",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "0"
  },
  {
   "id": "0B0DA0",
@@ -167,9 +167,9 @@
   "jp": "１",
   "max": 3,
   "box": "menu",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "1"
  },
  {
   "id": "0B0DA4",
@@ -180,9 +180,9 @@
   "jp": "２",
   "max": 3,
   "box": "menu",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "2"
  },
  {
   "id": "0B0DA8",
@@ -193,9 +193,9 @@
   "jp": "３",
   "max": 3,
   "box": "menu",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "3"
  },
  {
   "id": "0B0DAC",
@@ -206,9 +206,9 @@
   "jp": "４",
   "max": 3,
   "box": "menu",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "4"
  },
  {
   "id": "0B0DB0",
@@ -219,9 +219,9 @@
   "jp": "５",
   "max": 3,
   "box": "menu",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "5"
  },
  {
   "id": "0B0DB4",
@@ -232,9 +232,9 @@
   "jp": "６",
   "max": 3,
   "box": "menu",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "6"
  },
  {
   "id": "0B0DB8",
@@ -245,9 +245,9 @@
   "jp": "７",
   "max": 3,
   "box": "menu",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "7"
  },
  {
   "id": "0B0DBC",
@@ -258,9 +258,9 @@
   "jp": "８",
   "max": 3,
   "box": "menu",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "8"
  },
  {
   "id": "0B0DC0",
@@ -271,9 +271,9 @@
   "jp": "９",
   "max": 3,
   "box": "menu",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "9"
  },
  {
   "id": "0B0DC4",
@@ -284,9 +284,9 @@
   "jp": "－",
   "max": 3,
   "box": "menu",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "-"
  },
  {
   "id": "0B0DC8",
@@ -297,9 +297,9 @@
   "jp": "天空",
   "max": 7,
   "box": "menu",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Sky"
  },
  {
   "id": "0B0DD0",
@@ -310,9 +310,9 @@
   "jp": "魔宮",
   "max": 7,
   "box": "menu",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Demon Palace"
  },
  {
   "id": "0B0DD8",
@@ -323,9 +323,9 @@
   "jp": "漆黒",
   "max": 7,
   "box": "menu",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Jet-Black"
  },
  {
   "id": "0B0DE0",
@@ -336,9 +336,9 @@
   "jp": "剛炎",
   "max": 7,
   "box": "menu",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Blazing"
  },
  {
   "id": "0B0DE8",
@@ -349,9 +349,9 @@
   "jp": "まどろみ",
   "max": 11,
   "box": "menu",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Slumber"
  },
  {
   "id": "0B0DF4",
@@ -362,9 +362,9 @@
   "jp": "最後",
   "max": 7,
   "box": "menu",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Final"
  },
  {
   "id": "0B0DFC",
@@ -375,9 +375,9 @@
   "jp": "－設　定－",
   "max": 11,
   "box": "menu",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "- Settings -"
  },
  {
   "id": "0B0E08",
@@ -388,9 +388,9 @@
   "jp": "階層",
   "max": 7,
   "box": "menu",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Floors"
  },
  {
   "id": "0B0E10",
@@ -419,9 +419,9 @@
   "jp": "－－－－－－－－－",
   "max": 19,
   "box": "menu",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "---------"
  },
  {
   "id": "0B0E94",
@@ -432,9 +432,9 @@
   "jp": "素手",
   "max": 7,
   "box": "menu",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Bare Hands"
  },
  {
   "id": "0B0E9C",
@@ -445,9 +445,9 @@
   "jp": "ステータス",
   "max": 11,
   "box": "menu",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Status"
  },
  {
   "id": "0B0EA8",
@@ -458,9 +458,9 @@
   "jp": "クエストの状態",
   "max": 15,
   "box": "menu",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Quest Status"
  },
  {
   "id": "0B0EB8",
@@ -471,9 +471,9 @@
   "jp": "オプション",
   "max": 11,
   "box": "menu",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Options"
  },
  {
   "id": "0B0EC4",
@@ -484,9 +484,9 @@
   "jp": "マテリアルを配置する",
   "max": 23,
   "box": "menu",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Place Materials"
  },
  {
   "id": "0B0EDC",
@@ -497,9 +497,9 @@
   "jp": "プレートを削除する",
   "max": 19,
   "box": "menu",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Remove Plates"
  },
  {
   "id": "0B0EF0",
@@ -510,9 +510,9 @@
   "jp": "　　－　ステータス　－",
   "max": 23,
   "box": "menu",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "    - Status -"
  },
  {
   "id": "0B0F08",
@@ -523,9 +523,9 @@
   "jp": "ＬＶ　　：",
   "max": 11,
   "box": "menu",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "LV:"
  },
  {
   "id": "0B0F14",
@@ -536,9 +536,9 @@
   "jp": "攻撃力　：",
   "max": 11,
   "box": "menu",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Attack:"
  },
  {
   "id": "0B0F20",
@@ -549,9 +549,9 @@
   "jp": "防御力　：",
   "max": 11,
   "box": "menu",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Defense:"
  },
  {
   "id": "0B0F2C",
@@ -562,9 +562,9 @@
   "jp": "ＥＸＰ　：",
   "max": 11,
   "box": "menu",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "EXP:"
  },
  {
   "id": "0B0F38",
@@ -575,9 +575,9 @@
   "jp": "ＮＥＸＴ：",
   "max": 11,
   "box": "menu",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "NEXT:"
  },
  {
   "id": "0B0F44",
@@ -588,9 +588,9 @@
   "jp": "状態　　：",
   "max": 11,
   "box": "menu",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "State:"
  },
  {
   "id": "0B0F50",
@@ -601,9 +601,9 @@
   "jp": "　　　－オプション－",
   "max": 23,
   "box": "menu",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "    - Options -"
  },
  {
   "id": "0B0F68",
@@ -614,9 +614,9 @@
   "jp": "ダン吉",
   "max": 7,
   "box": "menu",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Dankichi"
  },
  {
   "id": "0B0F70",
@@ -627,9 +627,9 @@
   "jp": "ＢＧＭ",
   "max": 7,
   "box": "menu",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "BGM"
  },
  {
   "id": "0B0F78",
@@ -640,9 +640,9 @@
   "jp": "画面拡大",
   "max": 11,
   "box": "menu",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Zoom"
  },
  {
   "id": "0B0F84",
@@ -653,9 +653,9 @@
   "jp": "　",
   "max": 3,
   "box": "menu",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": " "
  },
  {
   "id": "0B0F88",
@@ -666,9 +666,9 @@
   "jp": "目的",
   "max": 7,
   "box": "menu",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Goal"
  },
  {
   "id": "0B0F90",
@@ -679,9 +679,9 @@
   "jp": "懸賞",
   "max": 7,
   "box": "menu",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Prize"
  },
  {
   "id": "0B0F98",
@@ -692,9 +692,9 @@
   "jp": "ダンジョン生成",
   "max": 15,
   "box": "menu",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Build Dungeon"
  },
  {
   "id": "0B0FA8",
@@ -705,9 +705,9 @@
   "jp": "ダンジョン攻略",
   "max": 15,
   "box": "menu",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Challenge Dungeon"
  },
  {
   "id": "0B0FB8",
@@ -718,9 +718,9 @@
   "jp": "アドホック通信",
   "max": 15,
   "box": "menu",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Ad Hoc Mode"
  },
  {
   "id": "0B0FC8",
@@ -731,9 +731,9 @@
   "jp": "プレート配置",
   "max": 15,
   "box": "menu",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Place Plates"
  },
  {
   "id": "0B0FD8",
@@ -744,9 +744,9 @@
   "jp": "詳細設定",
   "max": 11,
   "box": "menu",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Detailed Settings"
  },
  {
   "id": "0B0FE4",
@@ -757,9 +757,9 @@
   "jp": "賞金設定",
   "max": 11,
   "box": "menu",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Set Prize Money"
  },
  {
   "id": "0B0FF0",
@@ -770,9 +770,9 @@
   "jp": "期限設定",
   "max": 11,
   "box": "menu",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Set Time Limit"
  },
  {
   "id": "0B0FFC",
@@ -783,9 +783,9 @@
   "jp": "日",
   "max": 3,
   "box": "menu",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": " days"
  },
  {
   "id": "0B1000",
@@ -796,9 +796,9 @@
   "jp": "ダンジョンをもらう",
   "max": 19,
   "box": "menu",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Receive a Dungeon"
  },
  {
   "id": "0B1014",
@@ -809,9 +809,9 @@
   "jp": "ダンジョンをあげる",
   "max": 19,
   "box": "menu",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Send a Dungeon"
  },
  {
   "id": "0B1028",
@@ -822,9 +822,9 @@
   "jp": "結果をもらう",
   "max": 15,
   "box": "menu",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Receive Results"
  },
  {
   "id": "0B1038",
@@ -835,9 +835,9 @@
   "jp": "結果をあげる",
   "max": 15,
   "box": "menu",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Send Results"
  },
  {
   "id": "0B1048",
@@ -848,9 +848,9 @@
   "jp": "０１－０５階",
   "max": 15,
   "box": "menu",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "01-05F"
  },
  {
   "id": "0B1058",
@@ -861,9 +861,9 @@
   "jp": "０６－１０階",
   "max": 15,
   "box": "menu",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "06-10F"
  },
  {
   "id": "0B1068",
@@ -874,9 +874,9 @@
   "jp": "１１－１５階",
   "max": 15,
   "box": "menu",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "11-15F"
  },
  {
   "id": "0B1078",
@@ -887,9 +887,9 @@
   "jp": "１６－２０階",
   "max": 15,
   "box": "menu",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "16-20F"
  },
  {
   "id": "0B1088",
@@ -900,9 +900,9 @@
   "jp": "２１－２５階",
   "max": 15,
   "box": "menu",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "21-25F"
  },
  {
   "id": "0B1098",
@@ -913,9 +913,9 @@
   "jp": "２６－３０階",
   "max": 15,
   "box": "menu",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "26-30F"
  },
  {
   "id": "0B10A8",
@@ -926,9 +926,9 @@
   "jp": "３１－３５階",
   "max": 15,
   "box": "menu",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "31-35F"
  },
  {
   "id": "0B10B8",
@@ -939,9 +939,9 @@
   "jp": "３６－４０階",
   "max": 15,
   "box": "menu",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "36-40F"
  },
  {
   "id": "0B10C8",
@@ -952,9 +952,9 @@
   "jp": "４１－４５階",
   "max": 15,
   "box": "menu",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "41-45F"
  },
  {
   "id": "0B10D8",
@@ -965,9 +965,9 @@
   "jp": "４６－５０階",
   "max": 15,
   "box": "menu",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "46-50F"
  },
  {
   "id": "0B10E8",
@@ -978,9 +978,9 @@
   "jp": "５１－５５階",
   "max": 15,
   "box": "menu",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "51-55F"
  },
  {
   "id": "0B10F8",
@@ -991,9 +991,9 @@
   "jp": "５６－６０階",
   "max": 15,
   "box": "menu",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "56-60F"
  },
  {
   "id": "0B1108",
@@ -1004,9 +1004,9 @@
   "jp": "６１－６５階",
   "max": 15,
   "box": "menu",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "61-65F"
  },
  {
   "id": "0B1118",
@@ -1017,9 +1017,9 @@
   "jp": "６６－７０階",
   "max": 15,
   "box": "menu",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "66-70F"
  },
  {
   "id": "0B1128",
@@ -1030,9 +1030,9 @@
   "jp": "７１－７５階",
   "max": 15,
   "box": "menu",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "71-75F"
  },
  {
   "id": "0B1138",
@@ -1043,9 +1043,9 @@
   "jp": "７６－８０階",
   "max": 15,
   "box": "menu",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "76-80F"
  },
  {
   "id": "0B1148",
@@ -1056,9 +1056,9 @@
   "jp": "８１－８５階",
   "max": 15,
   "box": "menu",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "81-85F"
  },
  {
   "id": "0B1158",
@@ -1069,9 +1069,9 @@
   "jp": "８６－９０階",
   "max": 15,
   "box": "menu",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "86-90F"
  },
  {
   "id": "0B1168",
@@ -1082,9 +1082,9 @@
   "jp": "９１－９５階",
   "max": 15,
   "box": "menu",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "91-95F"
  },
  {
   "id": "0B1178",
@@ -1095,9 +1095,9 @@
   "jp": "９６－最終階",
   "max": 15,
   "box": "menu",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "96-Final"
  },
  {
   "id": "0B1188",
@@ -1108,9 +1108,9 @@
   "jp": "これまでの戦績",
   "max": 15,
   "box": "menu",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Record So Far"
  },
  {
   "id": "0B1198",
@@ -1121,9 +1121,9 @@
   "jp": "勝利",
   "max": 7,
   "box": "menu",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Wins"
  },
  {
   "id": "0B11A0",
@@ -1134,9 +1134,9 @@
   "jp": "敗北",
   "max": 7,
   "box": "menu",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Losses"
  },
  {
   "id": "0B11A8",
@@ -1147,9 +1147,9 @@
   "jp": "{p}{n}のダンジョン",
   "max": 15,
   "box": "menu",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Dungeon of{n}{p}"
  },
  {
   "id": "0B11B8",
@@ -1160,9 +1160,9 @@
   "jp": "階層：",
   "max": 7,
   "box": "menu",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Floors:"
  },
  {
   "id": "0B11C0",
@@ -1173,9 +1173,9 @@
   "jp": "階",
   "max": 3,
   "box": "menu",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "F"
  },
  {
   "id": "0B11C4",
@@ -1186,9 +1186,9 @@
   "jp": "懸賞：",
   "max": 7,
   "box": "menu",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Prize:"
  },
  {
   "id": "0B11CC",
@@ -1199,9 +1199,9 @@
   "jp": "Ｇ",
   "max": 3,
   "box": "menu",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "G"
  },
  {
   "id": "0B11D0",
@@ -1212,9 +1212,9 @@
   "jp": "＞",
   "max": 3,
   "box": "menu",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": ">"
  },
  {
   "id": "0B11D4",
@@ -1225,9 +1225,9 @@
   "jp": "モンスター",
   "max": 11,
   "box": "menu",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Monsters"
  },
  {
   "id": "0B11E0",
@@ -1238,9 +1238,9 @@
   "jp": "ルーラ",
   "max": 7,
   "box": "menu",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Rules"
  },
  {
   "id": "0B11E8",
@@ -1251,9 +1251,9 @@
   "jp": "トラップ",
   "max": 11,
   "box": "menu",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Traps"
  },
  {
   "id": "0B11F4",
@@ -1264,9 +1264,9 @@
   "jp": "影響",
   "max": 7,
   "box": "menu",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Influence"
  },
  {
   "id": "0B11FC",
@@ -1277,9 +1277,9 @@
   "jp": "属性",
   "max": 7,
   "box": "menu",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Element"
  },
  {
   "id": "0B1204",
@@ -1290,9 +1290,9 @@
   "jp": "ボス",
   "max": 7,
   "box": "menu",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Boss"
  },
  {
   "id": "0B120C",
@@ -1303,9 +1303,9 @@
   "jp": "{a}{n}マテリアル",
   "max": 15,
   "box": "menu",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{a}{n}Materials"
  },
  {
   "id": "0B121C",
@@ -1316,9 +1316,9 @@
   "jp": "{a}系の{n}マテリアルを配置{n}する場所です。",
   "max": 39,
   "box": "menu",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Place {a}{n}Materials in{n}this space."
  },
  {
   "id": "0B169C",
@@ -1332,9 +1332,9 @@
   "jp": "ヤツ",
   "max": 11,
   "box": "menu",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Rival"
  },
  {
   "id": "0B16A8",

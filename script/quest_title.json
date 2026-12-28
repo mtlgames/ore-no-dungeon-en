@@ -7,9 +7,9 @@
   "jp": "受けていません{e}",
   "max": 31,
   "box": "quest_title",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "No Quest Taken{e}"
  },
  {
   "id": "0BC858",
@@ -19,9 +19,9 @@
   "jp": "せっけんがない{e}",
   "max": 31,
   "box": "quest_title",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Out of Soap{e}"
  },
  {
   "id": "0BC9BC",
@@ -31,9 +31,9 @@
   "jp": "おやつが食べたい{e}",
   "max": 31,
   "box": "quest_title",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "I Want a Snack{e}"
  },
  {
   "id": "0BCB20",
@@ -43,9 +43,9 @@
   "jp": "毒だが何か？{e}",
   "max": 31,
   "box": "quest_title",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "It's Poison, So What?{e}"
  },
  {
   "id": "0BCC84",
@@ -55,9 +55,9 @@
   "jp": "キノコ・リベンジ{e}",
   "max": 31,
   "box": "quest_title",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Mushroom Revenge{e}"
  },
  {
   "id": "0BCDE8",
@@ -67,9 +67,9 @@
   "jp": "怒り爆発{e}",
   "max": 31,
   "box": "quest_title",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Explosive Anger{e}"
  },
  {
   "id": "0BCF4C",
@@ -79,9 +79,9 @@
   "jp": "財布をなくしてしまった{e}",
   "max": 31,
   "box": "quest_title",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "I Lost My Wallet{e}"
  },
  {
   "id": "0BD0B0",
@@ -91,9 +91,9 @@
   "jp": "夏はやっぱりカキ氷{e}",
   "max": 31,
   "box": "quest_title",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Shaved Ice for the Summer{e}"
  },
  {
   "id": "0BD214",
@@ -103,9 +103,9 @@
   "jp": "冬には温もりを{e}",
   "max": 31,
   "box": "quest_title",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Warmth for the Winter{e}"
  },
  {
   "id": "0BD378",
@@ -115,9 +115,9 @@
   "jp": "壊れた扉{e}",
   "max": 31,
   "box": "quest_title",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "The Broken Door{e}"
  },
  {
   "id": "0BD4DC",
@@ -127,9 +127,9 @@
   "jp": "幸せを運ぶらっきょう{e}",
   "max": 31,
   "box": "quest_title",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "The Leek of Happiness{e}"
  },
  {
   "id": "0BD640",
@@ -139,9 +139,9 @@
   "jp": "マジック・マジック{e}",
   "max": 31,
   "box": "quest_title",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Magic Magic{e}"
  },
  {
   "id": "0BD7A4",
@@ -151,9 +151,9 @@
   "jp": "方向音痴な長老{e}",
   "max": 31,
   "box": "quest_title",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "The Elder Is Always Lost{e}"
  },
  {
   "id": "0BD908",
@@ -163,9 +163,9 @@
   "jp": "昔のスタイルを！{e}",
   "max": 31,
   "box": "quest_title",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Get My Figure Back!{e}"
  },
  {
   "id": "0BDA6C",
@@ -175,9 +175,9 @@
   "jp": "私に誕生日プレゼントを{e}",
   "max": 31,
   "box": "quest_title",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "A Birthday Present for Me{e}"
  },
  {
   "id": "0BDBD0",
@@ -187,9 +187,9 @@
   "jp": "部屋に散らばる罠{e}",
   "max": 31,
   "box": "quest_title",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Traps All Over My Room{e}"
  },
  {
   "id": "0BDD34",
@@ -199,9 +199,9 @@
   "jp": "美食家（グルメ）{e}",
   "max": 31,
   "box": "quest_title",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "The Gourmet{e}"
  },
  {
   "id": "0BDE98",
@@ -211,9 +211,9 @@
   "jp": "ドーピングでレベルアップ{e}",
   "max": 31,
   "box": "quest_title",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Leveling Up by Doping{e}"
  },
  {
   "id": "0BDFFC",
@@ -223,9 +223,9 @@
   "jp": "究極の宝石を！{e}",
   "max": 31,
   "box": "quest_title",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "The Ultimate Jewel!{e}"
  },
  {
   "id": "0BE160",
@@ -235,9 +235,9 @@
   "jp": "香水を使いたい{e}",
   "max": 31,
   "box": "quest_title",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "I Want to Wear Perfume{e}"
  },
  {
   "id": "0BE2C4",
@@ -247,9 +247,9 @@
   "jp": "部屋中に良い香りを{e}",
   "max": 31,
   "box": "quest_title",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "A Room Full of Fragrance{e}"
  },
  {
   "id": "0BE428",
@@ -259,9 +259,9 @@
   "jp": "アイテムマスター{e}",
   "max": 31,
   "box": "quest_title",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Item Master{e}"
  },
  {
   "id": "0BE58C",
@@ -271,9 +271,9 @@
   "jp": "ダンジョン探索{e}",
   "max": 31,
   "box": "quest_title",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Dungeon Search{e}"
  },
  {
   "id": "0BE6F0",
@@ -283,9 +283,9 @@
   "jp": "続ダンジョン探索{e}",
   "max": 31,
   "box": "quest_title",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Dungeon Search 2{e}"
  },
  {
   "id": "0BE854",
@@ -295,9 +295,9 @@
   "jp": "続々ダンジョン探索{e}",
   "max": 31,
   "box": "quest_title",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Dungeon Search 3{e}"
  },
  {
   "id": "0BE9B8",
@@ -307,9 +307,9 @@
   "jp": "新・ダンジョン探索{e}",
   "max": 31,
   "box": "quest_title",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "New Dungeon Search{e}"
  },
  {
   "id": "0BEB1C",
@@ -319,9 +319,9 @@
   "jp": "ダンジョン探索ＮＥＯ{e}",
   "max": 31,
   "box": "quest_title",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Dungeon Search NEO{e}"
  },
  {
   "id": "0BEC80",
@@ -331,9 +331,9 @@
   "jp": "ダンジョン探索完結{e}",
   "max": 31,
   "box": "quest_title",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Dungeon Search: The End{e}"
  },
  {
   "id": "0BEDE4",
@@ -343,9 +343,9 @@
   "jp": "スライム大量発生！！{e}",
   "max": 31,
   "box": "quest_title",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Slime Outbreak!!{e}"
  },
  {
   "id": "0BEF48",
@@ -355,9 +355,9 @@
   "jp": "オークの群れ{e}",
   "max": 31,
   "box": "quest_title",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "A Pack of Orcs{e}"
  },
  {
   "id": "0BF0AC",
@@ -367,9 +367,9 @@
   "jp": "マリガエルの鳴き声{e}",
   "max": 31,
   "box": "quest_title",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "The Croak of the Ball Frog{e}"
  },
  {
   "id": "0BF210",
@@ -379,9 +379,9 @@
   "jp": "赤きぷにょぷにょ{e}",
   "max": 31,
   "box": "quest_title",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Red and Squishy{e}"
  },
  {
   "id": "0BF374",
@@ -391,9 +391,9 @@
   "jp": "血を吸われた長老{e}",
   "max": 31,
   "box": "quest_title",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "The Elder's Blood Is Sucked{e}"
  },
  {
   "id": "0BF4D8",
@@ -403,9 +403,9 @@
   "jp": "悪の信仰を薙ぎ払え！{e}",
   "max": 31,
   "box": "quest_title",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Mow Down the Evil Faith!{e}"
  },
  {
   "id": "0BF63C",
@@ -415,9 +415,9 @@
   "jp": "魔女の嫉妬{e}",
   "max": 31,
   "box": "quest_title",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "The Witch's Envy{e}"
  },
  {
   "id": "0BF7A0",
@@ -427,9 +427,9 @@
   "jp": "サッキュバス退治{e}",
   "max": 31,
   "box": "quest_title",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Succubus Extermination{e}"
  },
  {
   "id": "0BF904",
@@ -439,9 +439,9 @@
   "jp": "スカラベマミーの臭い消し{e}",
   "max": 31,
   "box": "quest_title",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Scarab Mummy Odor Control{e}"
  },
  {
   "id": "0BFA68",
@@ -451,9 +451,9 @@
   "jp": "ドラゴンキラー{e}",
   "max": 31,
   "box": "quest_title",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Dragon Killer{e}"
  },
  {
   "id": "0BFBCC",
@@ -463,9 +463,9 @@
   "jp": "オークの大軍団{e}",
   "max": 31,
   "box": "quest_title",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "The Great Orc Army{e}"
  },
  {
   "id": "0BFD30",
@@ -475,9 +475,9 @@
   "jp": "さまよう竜神の鎧魂{e}",
   "max": 31,
   "box": "quest_title",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Dragon God Armor at Large{e}"
  },
  {
   "id": "0BFE94",
@@ -487,9 +487,9 @@
   "jp": "べろんちょ討伐{e}",
   "max": 31,
   "box": "quest_title",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Beroncho Hunt{e}"
  },
  {
   "id": "0BFFF8",
@@ -499,9 +499,9 @@
   "jp": "続・モンスターハント{e}",
   "max": 31,
   "box": "quest_title",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Monster Hunt 2{e}"
  },
  {
   "id": "0C015C",
@@ -511,9 +511,9 @@
   "jp": "お金集め{e}",
   "max": 31,
   "box": "quest_title",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Money Raising{e}"
  },
  {
   "id": "0C02C0",
@@ -523,9 +523,9 @@
   "jp": "トラップに行ってみよう{e}",
   "max": 31,
   "box": "quest_title",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Walk into Some Traps{e}"
  },
  {
   "id": "0C0424",
@@ -535,9 +535,9 @@
   "jp": "モンスターハント{e}",
   "max": 31,
   "box": "quest_title",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Monster Hunt{e}"
  },
  {
   "id": "0C0588",
@@ -547,9 +547,9 @@
   "jp": "謎を解こう{e}",
   "max": 31,
   "box": "quest_title",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Solve a Riddle{e}"
  },
  {
   "id": "0C06EC",
@@ -559,9 +559,9 @@
   "jp": "アイテムを吐き出そう{e}",
   "max": 31,
   "box": "quest_title",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Spit Out Some Items{e}"
  },
  {
   "id": "0C0850",
@@ -571,9 +571,9 @@
   "jp": "七転び八起き{e}",
   "max": 31,
   "box": "quest_title",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Seven Falls, Eight Rises{e}"
  },
  {
   "id": "0C09B4",
@@ -583,9 +583,9 @@
   "jp": "謎を解きし者{e}",
   "max": 31,
   "box": "quest_title",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "The Riddle Solver{e}"
  },
  {
   "id": "0C0B18",
@@ -595,9 +595,9 @@
   "jp": "己の金！{e}",
   "max": 31,
   "box": "quest_title",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "My Money!{e}"
  },
  {
   "id": "0C0C7C",
@@ -607,9 +607,9 @@
   "jp": "ナゾナゾ博士{e}",
   "max": 31,
   "box": "quest_title",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Doctor Riddle{e}"
  },
  {
   "id": "0C0DE0",
@@ -619,9 +619,9 @@
   "jp": "奴を超えし者{e}",
   "max": 31,
   "box": "quest_title",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "The One Who Beat the Rival{e}"
  },
  {
   "id": "0C0F44",
@@ -631,9 +631,9 @@
   "jp": "己の謎解き！{e}",
   "max": 31,
   "box": "quest_title",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "My Riddle Solving!{e}"
  },
  {
   "id": "0C10A8",
@@ -643,9 +643,9 @@
   "jp": "罠・罠・罠！{e}",
   "max": 31,
   "box": "quest_title",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Trap, Trap, Trap!{e}"
  },
  {
   "id": "0C120C",
@@ -655,9 +655,9 @@
   "jp": "己のトラップ！{e}",
   "max": 31,
   "box": "quest_title",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "My Traps!{e}"
  },
  {
   "id": "0C1370",
@@ -667,9 +667,9 @@
   "jp": "３０転び３１起き{e}",
   "max": 31,
   "box": "quest_title",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "30 Falls, 31 Rises{e}"
  },
  {
   "id": "0C14D4",
@@ -679,9 +679,9 @@
   "jp": "マジックマスター{e}",
   "max": 31,
   "box": "quest_title",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Magic Master{e}"
  },
  {
   "id": "0C1638",
@@ -691,9 +691,9 @@
   "jp": "お金への執着心{e}",
   "max": 31,
   "box": "quest_title",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "An Obsession with Money{e}"
  },
  {
   "id": "0C179C",
@@ -703,9 +703,9 @@
   "jp": "モンスターマスター{e}",
   "max": 31,
   "box": "quest_title",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Monster Master{e}"
  },
  {
   "id": "0C1900",
@@ -715,9 +715,9 @@
   "jp": "続々・モンスターハント{e}",
   "max": 31,
   "box": "quest_title",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Monster Hunt 3{e}"
  },
  {
   "id": "0C1A64",
@@ -727,8 +727,8 @@
   "jp": "お金への愛{e}",
   "max": 31,
   "box": "quest_title",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "The Love of Money{e}"
  }
 ]

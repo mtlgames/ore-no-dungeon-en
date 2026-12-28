@@ -8,9 +8,9 @@
   "jp": "リ{n}ュ{n}ッ{n}ク{e}",
   "max": 15,
   "box": "vertical_tab",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "B{n}A{n}G{e}"
  },
  {
   "id": "0B0E38",
@@ -21,9 +21,9 @@
   "jp": "ス{n}ト{n}ッ{n}ク{n}ア{n}イ{n}テ{n}ム{e}",
   "max": 27,
   "box": "vertical_tab",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "S{n}T{n}O{n}C{n}K{e}"
  },
  {
   "id": "0B0E54",
@@ -34,9 +34,9 @@
   "jp": "ア{n}イ{n}テ{n}ム{n}倉{n}庫{e}",
   "max": 19,
   "box": "vertical_tab",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "S{n}T{n}O{n}R{n}A{n}G{n}E{e}"
  },
  {
   "id": "0B0E68",
@@ -48,9 +48,9 @@
   "jp": "マ{n}テ{n}リ{n}ア{n}ル{n}プ{n}レ{n}｜{n}ト{e}",
   "max": 27,
   "box": "vertical_tab",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "P{n}L{n}A{n}T{n}E{n}S{e}"
  },
  {
   "id": "0B0E84",
@@ -61,8 +61,8 @@
   "jp": "ド{n}ロ{n}ッ{n}プ{e}",
   "max": 15,
   "box": "vertical_tab",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "D{n}R{n}O{n}P{e}"
  }
 ]

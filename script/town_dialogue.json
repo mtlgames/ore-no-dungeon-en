@@ -21,9 +21,9 @@
   "jp": "「いらっしゃいませ・・・。{n}あら初めて見るお客様ですね」{e}",
   "max": 59,
   "box": "town_dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "\"Welcome... Oh, I don't believe I have seen you here before.\"{e}"
  },
  {
   "id": "0AB898",
@@ -34,9 +34,9 @@
   "jp": "「はじめまして。{n}わたしメイディアといいます」{e}",
   "max": 47,
   "box": "town_dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "\"It's a pleasure to meet you. My name is Maydia.\"{e}"
  },
  {
   "id": "0AB8C8",
@@ -47,9 +47,9 @@
   "jp": "「ここはアイテムの{n}売買を行ってるアイテムショップになります」{e}",
   "max": 63,
   "box": "town_dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "\"This is the item shop, where we buy and sell items.\"{e}"
  },
  {
   "id": "0AB908",
@@ -60,9 +60,9 @@
   "jp": "「必要なアイテムを買いたい場合やいらない{n}アイテムを売りたい場合ここに来てくださいね」{e}",
   "max": 87,
   "box": "town_dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "\"Please come by whenever you want to buy{n}items you need or sell items you don't.\"{e}"
  },
  {
   "id": "0AB960",
@@ -73,9 +73,9 @@
   "jp": "「いらっしゃいませ。{p}さん」{e}",
   "max": 31,
   "box": "town_dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "\"Welcome, {p}-san.\"{e}"
  },
  {
   "id": "0AB980",
@@ -86,9 +86,9 @@
   "jp": "「今日はどのようなご用件ですか？」{e}",
   "max": 35,
   "box": "town_dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "\"How may I help you today?\"{e}"
  },
  {
   "id": "0AB9A4",
@@ -99,9 +99,9 @@
   "jp": "「ありがとうございました」{e}",
   "max": 27,
   "box": "town_dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "\"Thank you very much.\"{e}"
  },
  {
   "id": "0AB9C0",
@@ -112,9 +112,9 @@
   "jp": "「荷物が一杯ですね。{n}荷物を減らしてからまた来てくださいね」{e}",
   "max": 63,
   "box": "town_dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "\"Your Bag is full, isn't it? Please{n}come back when you have made some room.\"{e}"
  },
  {
   "id": "0ABA00",
@@ -125,9 +125,9 @@
   "jp": "「所持金がたりていませんね。{n}お金をたくさん集めてからまた来てくださいね」{e}",
   "max": 75,
   "box": "town_dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "\"I'm afraid you don't have enough money. Please{n}come back when you have saved up plenty.\"{e}"
  },
  {
   "id": "0ABA4C",
@@ -138,9 +138,9 @@
   "jp": "「冷やかしなら帰ってください」{e}",
   "max": 31,
   "box": "town_dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "\"If you are only here to browse, please leave.\"{e}"
  },
  {
   "id": "0ABA6C",
@@ -151,9 +151,9 @@
   "jp": "「アンタみたいな化け物はお呼びじゃありません。{n}消えてください」{e}",
   "max": 67,
   "box": "town_dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "\"Nobody asked for a monster like you. Please disappear.\"{e}"
  },
  {
   "id": "0ABAB0",
@@ -164,9 +164,9 @@
   "jp": "「最低・・・」{e}",
   "max": 15,
   "box": "town_dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "\"You're the worst...\"{e}"
  },
  {
   "id": "0ABAC0",
@@ -177,9 +177,9 @@
   "jp": "「ありがとうございました。また、来てくださいね」{e}",
   "max": 51,
   "box": "town_dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "\"Thank you very much. Please come again.\"{e}"
  },
  {
   "id": "0ABAF4",
@@ -190,9 +190,9 @@
   "jp": "「メイディアよ。オレと一緒にお茶でもしないかい？」{e}",
   "max": 51,
   "box": "town_dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "\"Hey, Maydia. How about a cup of tea with me?\"{e}"
  },
  {
   "id": "0ABB28",
@@ -203,9 +203,9 @@
   "jp": "「見～て～る～だ～け～」{e}",
   "max": 27,
   "box": "town_dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "\"Ju-u-u-ust looking!\"{e}"
  },
  {
   "id": "0ABB44",
@@ -216,9 +216,9 @@
   "jp": "「オレの愛のハートを口から吐き出してやるぞ～」{e}",
   "max": 47,
   "box": "town_dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "\"I'll cough up my heart full of love for you!\"{e}"
  },
  {
   "id": "0ABB74",
@@ -229,9 +229,9 @@
   "jp": "「あら、よく来たねアンタたち」{e}",
   "max": 31,
   "box": "town_dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "\"Oh, good of you to come, you two.\"{e}"
  },
  {
   "id": "0ABB94",
@@ -242,9 +242,9 @@
   "jp": "「来たついでだから、この家について{n}詳しく説明する」{e}",
   "max": 55,
   "box": "town_dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "\"Since you're here, let me tell you all about this house.\"{e}"
  },
  {
   "id": "0ABBCC",
@@ -255,9 +255,9 @@
   "jp": "「ここは私の私情で頼む依頼、いわば《クエスト》を{n}請け負ってもらう場所だ」{e}",
   "max": 75,
   "box": "town_dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "\"This is where you take on the jobs I need done{n}for my own personal reasons. In short, [quests].\"{e}"
  },
  {
   "id": "0ABC18",
@@ -268,9 +268,9 @@
   "jp": "「もちろん、クエストはタダとは言わないよ」{e}",
   "max": 43,
   "box": "town_dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "\"Of course, I'm not asking you to do quests for free.\"{e}"
  },
  {
   "id": "0ABC44",
@@ -281,9 +281,9 @@
   "jp": "「クエストを達成した報酬だって用意しているし、{n}冒険に役立つアイテムもあるからね」{e}",
   "max": 83,
   "box": "town_dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "\"There's a reward for every quest you finish, and{n}some of them will help you on your adventure.\"{e}"
  },
  {
   "id": "0ABC98",
@@ -294,9 +294,9 @@
   "jp": "「あと、クエストには難易度というものがある」{e}",
   "max": 47,
   "box": "town_dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "\"Also, every quest has a difficulty.\"{e}"
  },
  {
   "id": "0ABCC8",
@@ -307,9 +307,9 @@
   "jp": "「１～５段階まであって、《難易度１》が一番簡単な{n}クエストで数字が高いほど難易度が高くなっている」{e}",
   "max": 99,
   "box": "town_dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "\"It runs from 1 to 5. [Level 1] quests are the easiest,{n}and the higher the number, the harder they get.\"{e}"
  },
  {
   "id": "0ABD2C",
@@ -320,9 +320,9 @@
   "jp": "「あと、気をつけておいて欲しいのが、{n}クエストは一つしか受けられない」{e}",
   "max": 71,
   "box": "town_dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "\"One thing to watch out for: you can only take one quest at a time.\"{e}"
  },
  {
   "id": "0ABD74",
@@ -333,9 +333,9 @@
   "jp": "「クエストのクリアが無理だと思ったら、{n}《クエストをキャンセル》する事もできるからな」{e}　",
   "max": 91,
   "box": "town_dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "\"If you decide a quest is too much for{n}you, you can always [Cancel a Quest].\"{e}"
  },
  {
   "id": "0ABDD0",
@@ -346,9 +346,9 @@
   "jp": "「…とまぁ、クエストについてはこんなものか」{e}",
   "max": 47,
   "box": "town_dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "\"...Well, that's about all there is to quests.\"{e}"
  },
  {
   "id": "0ABE00",
@@ -359,9 +359,9 @@
   "jp": "「分かんなかったら、習うより慣れろ。{n}試しにでもクエストを受けてみることだね」{e}",
   "max": 79,
   "box": "town_dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "\"If it's still not clear, you'll learn{n}by doing. Go on, give a quest a try.\"{e}"
  },
  {
   "id": "0ABE50",
@@ -372,9 +372,9 @@
   "jp": "「あら、アンタたち。今日は何しに来たんだ？」{e}",
   "max": 47,
   "box": "town_dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "\"Oh, it's you two. What brings you here today?\"{e}"
  },
  {
   "id": "0ABE80",
@@ -385,9 +385,9 @@
   "jp": "「それじゃあ、頼むよ」{e}",
   "max": 23,
   "box": "town_dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "\"All right, I'm counting on you.\"{e}"
  },
  {
   "id": "0ABE98",
@@ -398,9 +398,9 @@
   "jp": "「さっそく、クエストをこなしてきてくれたか。{n}助かったよ、アンタたち」{e}",
   "max": 71,
   "box": "town_dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "\"Finished the quest already, have you? You two are a real help.\"{e}"
  },
  {
   "id": "0ABEE0",
@@ -411,9 +411,9 @@
   "jp": "「はい。今回のクエストの報酬だ。受け取りな」{e}",
   "max": 47,
   "box": "town_dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "\"Here. This is your reward for the quest. Take it.\"{e}"
  },
  {
   "id": "0ABF10",
@@ -424,9 +424,9 @@
   "jp": "「荷物が一杯だな・・・。{n}リュックに空きを用意してからまた来なさい」{e}",
   "max": 71,
   "box": "town_dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "\"Your Bag is full... Come back once you've made some room in it.\"{e}"
  },
  {
   "id": "0ABF58",
@@ -437,9 +437,9 @@
   "jp": "「それじゃあ、アンタたち。よろしく頼むよ」{e}",
   "max": 43,
   "box": "town_dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "\"All right, you two. I'm counting on you.\"{e}"
  },
  {
   "id": "0ABF84",
@@ -450,9 +450,9 @@
   "jp": "「どうしたアンタたち、このクエストはやめるかい？」{e}",
   "max": 51,
   "box": "town_dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "\"What's wrong, you two? Giving up on this quest?\"{e}"
  },
  {
   "id": "0ABFB8",
@@ -463,9 +463,9 @@
   "jp": "「それじゃあ、このクエストは破棄しておくよ」{e}",
   "max": 47,
   "box": "town_dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "\"All right, I'll scrap this quest, then.\"{e}"
  },
  {
   "id": "0ABFE8",
@@ -476,9 +476,9 @@
   "jp": "「何を言ってんだ。{n}もう、クエストを受けているじゃないか」{e}",
   "max": 59,
   "box": "town_dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "\"What are you talking about? You've already taken a quest.\"{e}"
  },
  {
   "id": "0AC024",
@@ -489,9 +489,9 @@
   "jp": "「クエストを変更したいなら、まずはクエストを{n}キャンセルして」{e}",
   "max": 63,
   "box": "town_dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "\"If you want a different quest, cancel the one you have first.\"{e}"
  },
  {
   "id": "0AC064",
@@ -502,9 +502,9 @@
   "jp": "「何を言ってるんだ。{n}まだ、クエストは受けていないでしょう？」{e}",
   "max": 63,
   "box": "town_dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "\"What are you talking about? You{n}haven't taken a quest yet, have you?\"{e}"
  },
  {
   "id": "0AC0A4",
@@ -515,9 +515,9 @@
   "jp": "「やるんだったら、クエストを受けた時に話しかけてよ」{e}",
   "max": 55,
   "box": "town_dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "\"If you're up for it, take a quest and then talk to me.\"{e}"
  },
  {
   "id": "0AC0DC",
@@ -528,9 +528,9 @@
   "jp": "「アンタたちがいま受けているクエストはこれよ」{e}",
   "max": 47,
   "box": "town_dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "\"This is the quest you two are on right now.\"{e}"
  },
  {
   "id": "0AC10C",
@@ -541,9 +541,9 @@
   "jp": "「クエストを受けたいときは、いつでも来てくれ」{e}",
   "max": 47,
   "box": "town_dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "\"Come by any time you want to take a quest.\"{e}"
  },
  {
   "id": "0AC13C",
@@ -554,9 +554,9 @@
   "jp": "「おい、どこのダンジョンに移動するんだ？」{e}",
   "max": 43,
   "box": "town_dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "\"Hey, which dungeon are we going to?\"{e}"
  },
  {
   "id": "0AC168",
@@ -567,9 +567,9 @@
   "jp": "「なんだ、やめるのか？」{e}",
   "max": 27,
   "box": "town_dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "\"What, you're backing out?\"{e}"
  },
  {
   "id": "0AC184",
@@ -580,9 +580,9 @@
   "jp": "「それじゃあ、いくぞ～」{e}",
   "max": 27,
   "box": "town_dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "\"All right, here we go!\"{e}"
  },
  {
   "id": "0AC1A0",
@@ -593,8 +593,8 @@
   "jp": "「街に戻るんならＸボタン押してくれ」{e}",
   "max": 39,
   "box": "town_dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "\"Hit Cross if you want to head back to town.\"{e}"
  }
 ]

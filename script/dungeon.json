@@ -7,9 +7,9 @@
   "jp": "天空のダンジョン",
   "max": 31,
   "box": "dungeon",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Sky Dungeon"
  },
  {
   "id": "0E28DC",
@@ -19,9 +19,9 @@
   "jp": "魔宮のダンジョン",
   "max": 31,
   "box": "dungeon",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Demon Palace Dungeon"
  },
  {
   "id": "0E290C",
@@ -31,9 +31,9 @@
   "jp": "漆黒のダンジョン",
   "max": 31,
   "box": "dungeon",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Jet-Black Dungeon"
  },
  {
   "id": "0E293C",
@@ -43,9 +43,9 @@
   "jp": "剛炎のダンジョン",
   "max": 31,
   "box": "dungeon",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Blazing Dungeon"
  },
  {
   "id": "0E296C",
@@ -55,9 +55,9 @@
   "jp": "まどろみのダンジョン",
   "max": 31,
   "box": "dungeon",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Slumber Dungeon"
  },
  {
   "id": "0E299C",
@@ -67,9 +67,9 @@
   "jp": "最後のダンジョン",
   "max": 31,
   "box": "dungeon",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Final Dungeon"
  },
  {
   "id": "0E29CC",
@@ -79,9 +79,9 @@
   "jp": "{y}のダンジョン",
   "max": 31,
   "box": "dungeon",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{y}'s Dungeon"
  },
  {
   "id": "0E29FC",
@@ -91,8 +91,8 @@
   "jp": "{p}のダンジョン",
   "max": 31,
   "box": "dungeon",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{p}'s Dungeon"
  }
 ]

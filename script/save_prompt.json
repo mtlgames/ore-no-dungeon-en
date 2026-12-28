@@ -19,9 +19,9 @@
   "jp": "残りセーブ回数：",
   "max": 19,
   "box": "save_prompt",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Saves left: "
  },
  {
   "id": "08FE48",
@@ -35,9 +35,9 @@
   "jp": "回",
   "max": 3,
   "box": "save_prompt",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "."
  },
  {
   "id": "08FE4C",
@@ -67,9 +67,9 @@
   "jp": "はい　　いいえ",
   "max": 15,
   "box": "save_prompt",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Yes     No"
  },
  {
   "id": "08FE60",
@@ -83,8 +83,8 @@
   "jp": "　",
   "max": 3,
   "box": "save_prompt",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": " "
  }
 ]

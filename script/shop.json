@@ -11,9 +11,9 @@
   "jp": "倉庫の増加",
   "max": 11,
   "box": "shop",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Expand Storage"
  },
  {
   "id": "090140",
@@ -27,9 +27,9 @@
   "jp": "ＳＯＬＤＯＵＴ",
   "max": 15,
   "box": "shop",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "SOLD OUT"
  },
  {
   "id": "090150",
@@ -51,9 +51,9 @@
   "jp": "Ｇ",
   "max": 3,
   "box": "shop",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "G"
  },
  {
   "id": "090154",

@@ -122,9 +122,9 @@
   "jp": "トラップルーレットが発動しました。{n}○ボタンでルーレットを止めてください。{e}",
   "max": 75,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "The Trap Roulette is spinning.{n}Press Circle to stop it.{e}"
  },
  {
   "id": "0AC21C",
@@ -135,9 +135,9 @@
   "jp": "回避成功！{n}トラップを解除しました。{e}",
   "max": 39,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Dodged it!{n}The trap has been disarmed.{e}"
  },
  {
   "id": "0AC244",
@@ -148,9 +148,9 @@
   "jp": "回避失敗！{n}トラップが発動します。{e}",
   "max": 35,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Failed to dodge!{n}The trap goes off.{e}"
  },
  {
   "id": "0AC268",
@@ -161,9 +161,9 @@
   "jp": "{p}はレベル{d}上がった。{e}",
   "max": 23,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{p} leveled up by {d}.{e}"
  },
  {
   "id": "0AC280",
@@ -174,9 +174,9 @@
   "jp": "{m}に{d}のダメージ！{e}",
   "max": 19,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{d} damage to {m}!{e}"
  },
  {
   "id": "0AC294",
@@ -187,9 +187,9 @@
   "jp": "{m}を倒した！{e}",
   "max": 15,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Defeated {m}!{e}"
  },
  {
   "id": "0AC2A4",
@@ -200,9 +200,9 @@
   "jp": "経験値{d}を手に入れました。{e}",
   "max": 27,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Gained {d} experience points.{e}"
  },
  {
   "id": "0AC2C0",
@@ -213,9 +213,9 @@
   "jp": "{d}ＧＯＬＤ手に入れました。{e}",
   "max": 27,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Got {d} GOLD.{e}"
  },
  {
   "id": "0AC2DC",
@@ -226,9 +226,9 @@
   "jp": "{s}を吸い込みました。{n}ストックに追加します。{e}",
   "max": 43,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Inhaled {s}.{n}Added to Stock.{e}"
  },
  {
   "id": "0AC308",
@@ -239,9 +239,9 @@
   "jp": "ストックアイテムが一杯で吸い込めません。{e}",
   "max": 43,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "The Stock Items are full. Nothing more can be inhaled.{e}"
  },
  {
   "id": "0AC334",
@@ -252,9 +252,9 @@
   "jp": "この場所では吐き出す事ができません。{e}",
   "max": 39,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "You can't spit anything out here.{e}"
  },
  {
   "id": "0AC35C",
@@ -265,9 +265,9 @@
   "jp": "{m}が宝箱を落とした。{e}",
   "max": 23,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{m} dropped a chest.{e}"
  },
  {
   "id": "0AC374",
@@ -278,9 +278,9 @@
   "jp": "{i}が壊れた。{e}",
   "max": 15,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{i} broke.{e}"
  },
  {
   "id": "0AC384",
@@ -291,9 +291,9 @@
   "jp": "{i}を使いました。{e}",
   "max": 19,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Used {i}.{e}"
  },
  {
   "id": "0AC398",
@@ -304,9 +304,9 @@
   "jp": "{s}を受けました。{e}",
   "max": 19,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Received {s}.{e}"
  },
  {
   "id": "0AC3AC",
@@ -317,9 +317,9 @@
   "jp": "ＨＰが{d}回復した。{e}",
   "max": 19,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Restored {d} HP.{e}"
  },
  {
   "id": "0AC3C0",
@@ -330,9 +330,9 @@
   "jp": "ニオイを{d}消した。{e}",
   "max": 19,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Removed {d} Smell.{e}"
  },
  {
   "id": "0AC3D4",
@@ -343,9 +343,9 @@
   "jp": "{i}を盗まれた。{e}",
   "max": 15,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{i} was stolen.{e}"
  },
  {
   "id": "0AC3E4",
@@ -356,9 +356,9 @@
   "jp": "石碑の謎を解く事に成功しました！{e}",
   "max": 35,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "You solved the riddle of the tablet!{e}"
  },
  {
   "id": "0AC408",
@@ -369,9 +369,9 @@
   "jp": "クエストをクリアしました！{e}",
   "max": 27,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Quest cleared!{e}"
  },
  {
   "id": "0AC424",
@@ -382,9 +382,9 @@
   "jp": "{i}をクリアしました！{e}",
   "max": 23,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{i} cleared!{e}"
  },
  {
   "id": "0AC43C",
@@ -395,9 +395,9 @@
   "jp": "ダンジョン選択{n}　　―冒険するダンジョンを選択します。―{e}",
   "max": 59,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Dungeon Select{n}  -- Choose a dungeon to explore. --{e}"
  },
  {
   "id": "0AC478",
@@ -408,9 +408,9 @@
   "jp": "アイテム倉庫{n}　　―持ち物の入れ替えができます。―{e}",
   "max": 51,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Item Storage{n}  -- Swap the items you carry. --{e}"
  },
  {
   "id": "0AC4AC",
@@ -421,9 +421,9 @@
   "jp": "己のダンジョン{n}　　―ダンジョン作成や通信ができます。―{e}",
   "max": 59,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "My Dungeon{n}  -- Build dungeons and connect with others. --{e}"
  },
  {
   "id": "0AC4E8",
@@ -434,9 +434,9 @@
   "jp": "長老の家{n}　　―クエストを受けられます。―{e}",
   "max": 43,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Elder's Home{n}  -- Take on quests. --{e}"
  },
  {
   "id": "0AC514",
@@ -447,9 +447,9 @@
   "jp": "ＳＨＯＰ{n}　　―アイテムが売買できます。―{e}",
   "max": 43,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "SHOP{n}  -- Buy and sell items. --{e}"
  },
  {
   "id": "0AC540",
@@ -460,9 +460,9 @@
   "jp": "セーブ／ロード（”メモリースティック　デュオ”）{n}　　―セーブ、ロード、削除ができます。―{e}",
   "max": 91,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Save / Load (Memory Stick Duo){n}  -- Save, load and delete. --{e}"
  },
  {
   "id": "0AC59C",
@@ -473,9 +473,9 @@
   "jp": "どのアイテムを飾るか選択してください。{e}",
   "max": 39,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Choose an item to display.{e}"
  },
  {
   "id": "0AC5C4",
@@ -486,9 +486,9 @@
   "jp": "相手からダンジョンをもらいます。{e}",
   "max": 35,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Receive a dungeon from the other player.{e}"
  },
  {
   "id": "0AC5E8",
@@ -499,9 +499,9 @@
   "jp": "相手にダンジョンをあげます。{e}",
   "max": 31,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Send a dungeon to the other player.{e}"
  },
  {
   "id": "0AC608",
@@ -512,9 +512,9 @@
   "jp": "ダンジョン探索の結果をもらいます。{e}",
   "max": 35,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Receive the results of a dungeon run.{e}"
  },
  {
   "id": "0AC62C",
@@ -525,9 +525,9 @@
   "jp": "ダンジョン探索の結果をあげます。{e}",
   "max": 35,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Send the results of a dungeon run.{e}"
  },
  {
   "id": "0AC650",
@@ -538,9 +538,9 @@
   "jp": "通信の各種設定が行えます。{e}",
   "max": 27,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Change the connection settings.{e}"
  },
  {
   "id": "0AC66C",
@@ -551,9 +551,9 @@
   "jp": "通信を終了します。{e}",
   "max": 19,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "End the connection.{e}"
  },
  {
   "id": "0AC680",
@@ -564,9 +564,9 @@
   "jp": "通信中です。しばらくお待ちください。{e}",
   "max": 39,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Connecting. Please wait.{e}"
  },
  {
   "id": "0AC6A8",
@@ -577,9 +577,9 @@
   "jp": "{s}さんと繋がりました。{e}",
   "max": 23,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Connected to {s}-san.{e}"
  },
  {
   "id": "0AC6C0",
@@ -590,9 +590,9 @@
   "jp": "通信に失敗しました。{n}もう一度、通信を行ってください。{e}",
   "max": 55,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "The connection failed.{n}Please try again.{e}"
  },
  {
   "id": "0AC6F8",
@@ -603,9 +603,9 @@
   "jp": "ダンジョンをもらいました。{e}",
   "max": 27,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Received the dungeon.{e}"
  },
  {
   "id": "0AC714",
@@ -616,9 +616,9 @@
   "jp": "ダンジョンをもらうことができませんでした。{n}もう一度、通信を行ってください。{e}",
   "max": 79,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "The dungeon could not be received.{n}Please try again.{e}"
  },
  {
   "id": "0AC764",
@@ -629,9 +629,9 @@
   "jp": "ダンジョンをあげました。{e}",
   "max": 27,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Sent the dungeon.{e}"
  },
  {
   "id": "0AC780",
@@ -642,9 +642,9 @@
   "jp": "ダンジョンをあげることができませんでした。{n}もう一度、通信を行ってください。{e}",
   "max": 79,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "The dungeon could not be sent.{n}Please try again.{e}"
  },
  {
   "id": "0AC7D0",
@@ -655,9 +655,9 @@
   "jp": "パスワードを認証しました。{e}",
   "max": 27,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Password accepted.{e}"
  },
  {
   "id": "0AC7EC",
@@ -668,9 +668,9 @@
   "jp": "パスワードを失敗しました。{e}",
   "max": 27,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Wrong password.{e}"
  },
  {
   "id": "0AC808",
@@ -681,9 +681,9 @@
   "jp": "設定する場所を選択してください。{e}",
   "max": 35,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Choose what to set.{e}"
  },
  {
   "id": "0AC82C",
@@ -694,9 +694,9 @@
   "jp": "編集するプレートを選択してください。{e}",
   "max": 39,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Choose a Plate to edit.{e}"
  },
  {
   "id": "0AC854",
@@ -707,9 +707,9 @@
   "jp": "これでよろしいですか？{n}{ask}{e}",
   "max": 27,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Is this all right?{n}{ask}{e}"
  },
  {
   "id": "0AC870",
@@ -720,9 +720,9 @@
   "jp": "{q}セーブ{sep}ロード{sep}削除{sep}戻る{q}{e}",
   "max": 27,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{q}Save{sep}Load{sep}Delete{sep}Back{q}{e}"
  },
  {
   "id": "0AC88C",
@@ -733,9 +733,9 @@
   "jp": "あなたの名前を入力してください。{e}",
   "max": 35,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Please enter your name.{e}"
  },
  {
   "id": "0AC8B0",
@@ -746,9 +746,9 @@
   "jp": "{p}という名前でよろしいですか？{n}{ask}{e}",
   "max": 35,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Is the name {p} all right?{n}{ask}{e}"
  },
  {
   "id": "0AC8D4",
@@ -759,9 +759,9 @@
   "jp": "その名前は使用できません。{n}もう一度、名前を入力してください。{e}",
   "max": 63,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "That name can't be used.{n}Please enter another one.{e}"
  },
  {
   "id": "0AC914",
@@ -785,9 +785,9 @@
   "jp": "{q}アイテムを入れ替える{sep}アイテムを飾る{sep}アイテムを見る{sep}倉庫から出る{q}{e}",
   "max": 67,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{q}Swap Items{sep}Display an Item{sep}Look at Items{sep}Leave Storage{q}{e}"
  },
  {
   "id": "0AD850",
@@ -798,9 +798,9 @@
   "jp": "{s}を吐出した。{e}",
   "max": 15,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Spat out {s}.{e}"
  },
  {
   "id": "0AD860",
@@ -811,9 +811,9 @@
   "jp": "体内から毒が消えた。{e}",
   "max": 23,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "The poison has left your body.{e}"
  },
  {
   "id": "0AD878",
@@ -824,9 +824,9 @@
   "jp": "このフロア内では、毒を受けなくなった。{e}",
   "max": 39,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "You can't be poisoned on this floor anymore.{e}"
  },
  {
   "id": "0AD8A0",
@@ -837,9 +837,9 @@
   "jp": "このフロア内では、ダメージを受けなくなった。{e}",
   "max": 47,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "You take no damage on this floor anymore.{e}"
  },
  {
   "id": "0AD8D0",
@@ -850,9 +850,9 @@
   "jp": "攻撃力が２倍になった。{e}",
   "max": 23,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Your attack doubled.{e}"
  },
  {
   "id": "0AD8E8",
@@ -863,9 +863,9 @@
   "jp": "防御力が１．５倍になった。{e}",
   "max": 27,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Your defense rose to 1.5 times.{e}"
  },
  {
   "id": "0AD904",
@@ -876,9 +876,9 @@
   "jp": "ニオイが０になった。{e}",
   "max": 23,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Your Smell dropped to 0.{e}"
  },
  {
   "id": "0AD91C",
@@ -889,9 +889,9 @@
   "jp": "ここでは、ニオイが増えなくなった。{e}",
   "max": 35,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Your Smell no longer rises here.{e}"
  },
  {
   "id": "0AD940",
@@ -902,9 +902,9 @@
   "jp": "トラップがすべて見えるようになった。{e}",
   "max": 39,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "All traps are now visible.{e}"
  },
  {
   "id": "0AD968",
@@ -915,9 +915,9 @@
   "jp": "モンスターのレベルが見えるようになった。{e}",
   "max": 43,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Monster levels are now visible.{e}"
  },
  {
   "id": "0AD994",
@@ -928,9 +928,9 @@
   "jp": "宝箱のある場所が見えるようになった。{e}",
   "max": 39,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Chest locations are now visible.{e}"
  },
  {
   "id": "0AD9BC",
@@ -941,9 +941,9 @@
   "jp": "階層扉の方向を向くとスズがなります。{e}",
   "max": 39,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "A bell rings when you face the door to the next floor.{e}"
  },
  {
   "id": "0AD9E4",
@@ -954,9 +954,9 @@
   "jp": "ダンジョンを脱出します。{e}",
   "max": 27,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Escaping from the dungeon.{e}"
  },
  {
   "id": "0ADA00",
@@ -967,9 +967,9 @@
   "jp": "{d}階、進みました。{e}",
   "max": 19,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Floors advanced: {d}{e}"
  },
  {
   "id": "0ADA14",
@@ -980,9 +980,9 @@
   "jp": "{d}階、戻りました。{e}",
   "max": 19,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Floors gone back: {d}{e}"
  },
  {
   "id": "0ADA28",
@@ -993,9 +993,9 @@
   "jp": "耐久度が{d}、上がった。{e}",
   "max": 23,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "The durability went up by {d}.{e}"
  },
  {
   "id": "0ADA40",
@@ -1006,9 +1006,9 @@
   "jp": "耐久度が{d}、下がった。{e}",
   "max": 23,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "The durability went down by {d}.{e}"
  },
  {
   "id": "0ADA58",
@@ -1019,9 +1019,9 @@
   "jp": "スロットに補充されました。{e}",
   "max": 27,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "The slot has been restocked.{e}"
  },
  {
   "id": "0ADA74",
@@ -1032,9 +1032,9 @@
   "jp": "このフロア内では、罠に掛からなくなりました。{e}",
   "max": 47,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Traps no longer catch you on this floor.{e}"
  },
  {
   "id": "0ADAA4",
@@ -1045,9 +1045,9 @@
   "jp": "弱いモンスターが近づかなくなりました。{e}",
   "max": 39,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Weak monsters no longer come near you.{e}"
  },
  {
   "id": "0ADACC",
@@ -1058,9 +1058,9 @@
   "jp": "このフロアのモンスターを全て消し去りました。{e}",
   "max": 47,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Wiped out all the monsters on this floor.{e}"
  },
  {
   "id": "0ADAFC",
@@ -1071,9 +1071,9 @@
   "jp": "このフロアのトラップを全て消しました。{e}",
   "max": 39,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Wiped out all the traps on this floor.{e}"
  },
  {
   "id": "0ADB24",
@@ -1084,9 +1084,9 @@
   "jp": "トラップルーレットが回避しやすくなりました。{e}",
   "max": 47,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "The Trap Roulette is now easier to dodge.{e}"
  },
  {
   "id": "0ADB54",
@@ -1097,9 +1097,9 @@
   "jp": "{m}は動けなくなった。{e}",
   "max": 23,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{m} can't move anymore.{e}"
  },
  {
   "id": "0ADB6C",
@@ -1110,9 +1110,9 @@
   "jp": "{m}は目が潰されました。{e}",
   "max": 23,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{m} has been blinded.{e}"
  },
  {
   "id": "0ADB84",
@@ -1123,9 +1123,9 @@
   "jp": "別の場所に移動します。{e}",
   "max": 23,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Moving to another spot.{e}"
  },
  {
   "id": "0ADB9C",
@@ -1136,9 +1136,9 @@
   "jp": "敵が近づくようになりました。{e}",
   "max": 31,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Enemies are now drawn to you.{e}"
  },
  {
   "id": "0ADBBC",
@@ -1149,9 +1149,9 @@
   "jp": "{p}はレベルが{d}下がった。{e}",
   "max": 23,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{p} leveled down by {d}.{e}"
  },
  {
   "id": "0ADBD4",
@@ -1162,9 +1162,9 @@
   "jp": "瀕死状態での攻撃力が１０倍になった。{e}",
   "max": 39,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Your attack is now 10 times higher when near death.{e}"
  },
  {
   "id": "0ADBFC",
@@ -1175,9 +1175,9 @@
   "jp": "{m}のレベルが{d}下がった。{e}",
   "max": 23,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{m} leveled down by {d}.{e}"
  },
  {
   "id": "0ADC14",
@@ -1188,9 +1188,9 @@
   "jp": "{m}のレベルが{d}上がった。{e}",
   "max": 23,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{m} leveled up by {d}.{e}"
  },
  {
   "id": "0ADC2C",
@@ -1201,9 +1201,9 @@
   "jp": "複数の通信相手を発見しました。{n}通信する相手を選んでください。{e}",
   "max": 63,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Found more than one player.{n}Choose who to connect with.{e}"
  },
  {
   "id": "0ADC6C",
@@ -1214,9 +1214,9 @@
   "jp": "アドホック通信をしますか？{n}{ask}{e}",
   "max": 31,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Connect in Ad Hoc Mode?{n}{ask}{e}"
  },
  {
   "id": "0ADC8C",
@@ -1227,9 +1227,9 @@
   "jp": "ダンジョンをもらいますか？{n}{ask}{e}",
   "max": 31,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Receive a dungeon?{n}{ask}{e}"
  },
  {
   "id": "0ADCAC",
@@ -1240,9 +1240,9 @@
   "jp": "ダンジョンをあげますか？{n}{ask}{e}",
   "max": 27,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Send a dungeon?{n}{ask}{e}"
  },
  {
   "id": "0ADCC8",
@@ -1253,9 +1253,9 @@
   "jp": "上書きを行うと、{n}現在の「奴のダンジョン」を放棄し{n}「負け」になりますがよろしいですか？{n}{ask}{e}",
   "max": 91,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "If you overwrite it, you abandon the{n}current \"Rival's Dungeon\" and it counts as a \"loss\".{n}Is that all right?{n}{ask}{e}"
  },
  {
   "id": "0ADD24",
@@ -1266,9 +1266,9 @@
   "jp": "自分の作りたいダンジョンを作ることができます。{e}",
   "max": 47,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Build a dungeon just the way you want it.{e}"
  },
  {
   "id": "0ADD54",
@@ -1279,9 +1279,9 @@
   "jp": "自分が作ったダンジョンを遊んだり、{n}ボスマテリアルを成長させることができます。{e}",
   "max": 79,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Play the dungeons you built, or raise your Boss Material.{e}"
  },
  {
   "id": "0ADDA4",
@@ -1292,9 +1292,9 @@
   "jp": "自分が作ったダンジョンを友達に貸したり、{n}借りたりすることができます。{e}",
   "max": 71,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Lend the dungeons you built to friends, or borrow theirs.{e}"
  },
  {
   "id": "0ADDEC",
@@ -1305,9 +1305,9 @@
   "jp": "「イタタタタ・・・{n}なんで俺がこんな目に合わなきゃいけないんだ？」{e}",
   "max": 67,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "\"Ow, ow, ow, ow... Why do I have to go through this?\"{e}"
  },
  {
   "id": "0ADE30",
@@ -1318,9 +1318,9 @@
   "jp": "「・・・ってオイ。ここはどこだよ！？{n}どこかの街の入り口みたいだが・・・」{e}",
   "max": 75,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "\"...Hey, wait. Where are we!? Looks like the gate of some town...\"{e}"
  },
  {
   "id": "0ADE7C",
@@ -1331,9 +1331,9 @@
   "jp": "「よく来たね。アンタたち」{e}",
   "max": 27,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "\"Good of you to come, you two.\"{e}"
  },
  {
   "id": "0ADE98",
@@ -1344,9 +1344,9 @@
   "jp": "「先ほど裁判官から話は聞かせてもらったよ。{n}また、とんでもない試練を受けに来たもんだな」{e}",
   "max": 91,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "\"The Judge has just told me all about it. That's{n}one outrageous trial you've signed up for.\"{e}"
  },
  {
   "id": "0ADEF4",
@@ -1357,9 +1357,9 @@
   "jp": "「おっと、自己紹介が遅れたが、私はこの街を{n}取り仕切っているサブリナだ。よろしくな」{e}",
   "max": 87,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "\"Oh, I should introduce myself. I'm Sabrina,{n}and I run this town. Nice to meet you.\"{e}"
  },
  {
   "id": "0ADF4C",
@@ -1370,9 +1370,9 @@
   "jp": "「で、さっそくだが、アンタたちが試練として受ける{n}ダンジョンについて説明させてもらうよ」{e}",
   "max": 91,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "\"Now, let me get straight to it and explain the{n}dungeons you two will be facing in your trial.\"{e}"
  },
  {
   "id": "0ADFA8",
@@ -1383,9 +1383,9 @@
   "jp": "～ダンジョンについて～{e}",
   "max": 23,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "~ About Dungeons ~{e}"
  },
  {
   "id": "0ADFC0",
@@ -1396,9 +1396,9 @@
   "jp": "「この世界でダンジョンは《生き物》の一種とされていてな。{n}入るたびに内部の形を変える力を持っている」{e}",
   "max": 103,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "\"In this world, a dungeon is considered a kind of [living{n}thing]. It can reshape itself every time you go in.\"{e}"
  },
  {
   "id": "0AE028",
@@ -1409,9 +1409,9 @@
   "jp": "「そのなかには、ときには不利なモンスターや罠が、{n}ときには便利なアイテムや装備品が落ちていたりする」{e}",
   "max": 103,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "\"Sometimes that means nasty monsters and traps.{n}Sometimes it means handy items and gear on the floor.\"{e}"
  },
  {
   "id": "0AE090",
@@ -1422,9 +1422,9 @@
   "jp": "「もしもダンジョンで倒れてしまった場合は持っている{n}アイテムはすべて無くなるから、気をつけるんだな」{e}",
   "max": 103,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "\"If you fall in a dungeon, you lose every{n}item you're carrying, so be careful.\"{e}"
  },
  {
   "id": "0AE0F8",
@@ -1435,9 +1435,9 @@
   "jp": "「これをアンタたちは試練として{n} 受けなければならない」{e}",
   "max": 55,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "\"That is the trial you two must face.\"{e}"
  },
  {
   "id": "0AE130",
@@ -1448,9 +1448,9 @@
   "jp": "「まぁ、とても大変かと思う。{n}だから、街の施設でサポートできるようにしているぞ」{e}",
   "max": 83,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "\"Well, I expect it'll be rough. That's{n}why the town has places to back you up.\"{e}"
  },
  {
   "id": "0AE184",
@@ -1461,9 +1461,9 @@
   "jp": "～街の施設について～{e}",
   "max": 23,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "~ About the Town ~{e}"
  },
  {
   "id": "0AE19C",
@@ -1474,9 +1474,9 @@
   "jp": "「街には６つの施設がある。簡単に説明すると・・・」{e}",
   "max": 51,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "\"There are six places in town. In short...\"{e}"
  },
  {
   "id": "0AE1D0",
@@ -1487,9 +1487,9 @@
   "jp": "「アイテムの売買ができる《ＳＨＯＰ》」{e}",
   "max": 39,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "\"The [SHOP], where you can buy and sell items.\"{e}"
  },
  {
   "id": "0AE1F8",
@@ -1500,9 +1500,9 @@
   "jp": "「私の家で、クエストを受ける事ができる《長老の家》」{e}",
   "max": 55,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "\"The [Elder's Home], my house, where you can take on quests.\"{e}"
  },
  {
   "id": "0AE230",
@@ -1513,9 +1513,9 @@
   "jp": "「試練の入り口である《ダンジョン選択》」{e}",
   "max": 43,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "\"[Dungeon Select], the entrance to your trial.\"{e}"
  },
  {
   "id": "0AE25C",
@@ -1526,9 +1526,9 @@
   "jp": "「手に入れたアイテムを預ける《アイテム倉庫》」{e}",
   "max": 47,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "\"[Item Storage], where you can leave the items you've found.\"{e}"
  },
  {
   "id": "0AE28C",
@@ -1539,9 +1539,9 @@
   "jp": "「自分が作りたいダンジョンを作ったり{n}交換することができる《己のダンジョン》」{e}",
   "max": 79,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "\"[My Dungeon], where you can build a{n}dungeon of your own or trade them.\"{e}"
  },
  {
   "id": "0AE2DC",
@@ -1552,9 +1552,9 @@
   "jp": "「今まで遊んだ内容を記憶する《セーブ／ロード》」{e}",
   "max": 51,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "\"[Save / Load], which remembers how far you've played.\"{e}"
  },
  {
   "id": "0AE310",
@@ -1565,9 +1565,9 @@
   "jp": "「・・・とまぁこの施設を上手に利用して{n}６つのダンジョンを攻略するんだな」{e}",
   "max": 75,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "\"...So there you have it. Make good use{n}of them and clear all six dungeons.\"{e}"
  },
  {
   "id": "0AE35C",
@@ -1578,9 +1578,9 @@
   "jp": "「まずは、《天空のダンジョン》の試練を{n}受けてみるといい」{e}",
   "max": 59,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "\"Start by trying the trial of the [Sky Dungeon].\"{e}"
  },
  {
   "id": "0AE398",
@@ -1591,9 +1591,9 @@
   "jp": "「今はそのダンジョンしか入れないが、{n}攻略すれば次のダンジョンの入口が開くはずだ」{e}",
   "max": 83,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "\"It's the only one you can enter for now, but{n}clear it and the way to the next should open.\"{e}"
  },
  {
   "id": "0AE3EC",
@@ -1604,9 +1604,9 @@
   "jp": "「それじゃあ、私はいつも《長老の家》にいるからな。{n}分からないことがあったら私の所に来るといいさ」{e}",
   "max": 99,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "\"Right, I'm always at the [Elder's Home]. If there's{n}anything you don't understand, come and see me.\"{e}"
  },
  {
   "id": "0AE450",
@@ -1617,9 +1617,9 @@
   "jp": "「では、幸運を祈る」{e}",
   "max": 23,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "\"Well then, good luck.\"{e}"
  },
  {
   "id": "0AE468",
@@ -1630,9 +1630,9 @@
   "jp": "{m}に防御され、攻撃をはじかれました。{e}",
   "max": 39,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{m} guarded and knocked your attack away.{e}"
  },
  {
   "id": "0AE490",
@@ -1643,9 +1643,9 @@
   "jp": "{q}なにか買う{sep}なにか売る{sep}冷やかし{sep}店を出る{q}{e}",
   "max": 43,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{q}Buy Something{sep}Sell Something{sep}Just Browse{sep}Leave the Shop{q}{e}"
  },
  {
   "id": "0AE4BC",
@@ -1656,9 +1656,9 @@
   "jp": "{q}クエストを受ける{sep}クエストをキャンセル{sep}クエストを確認する{sep}戻る{q}{e}",
   "max": 67,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{q}Take a Quest{sep}Cancel a Quest{sep}Check the Quest{sep}Back{q}{e}"
  },
  {
   "id": "0AE500",
@@ -1669,9 +1669,9 @@
   "jp": "リュックとストックアイテムを表示して、{n}アイテムを使ったり、整理することができます。{e}",
   "max": 87,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Shows your Bag and Stock Items, where you can use and sort items.{e}"
  },
  {
   "id": "0AE558",
@@ -1682,9 +1682,9 @@
   "jp": "プレイヤーのレベルやステータス異常を表示します。{e}",
   "max": 51,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Shows your level and any status problems.{e}"
  },
  {
   "id": "0AE58C",
@@ -1695,9 +1695,9 @@
   "jp": "受けているクエストの内容を表示します。{e}",
   "max": 39,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Shows the quest you are on.{e}"
  },
  {
   "id": "0AE5B4",
@@ -1708,9 +1708,9 @@
   "jp": "音楽やダン吉の声の設定を表示します。{e}",
   "max": 39,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Shows the settings for the music and Dankichi's voice.{e}"
  },
  {
   "id": "0AE5DC",
@@ -1721,9 +1721,9 @@
   "jp": "ダン吉がうるさいくらいに、喋りかけてきます。{e}",
   "max": 47,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Dankichi talks to you so much that it gets annoying.{e}"
  },
  {
   "id": "0AE60C",
@@ -1734,9 +1734,9 @@
   "jp": "ダン吉がおとなしくなり、喋らなくなります。{e}",
   "max": 43,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Dankichi quiets down and stops talking.{e}"
  },
  {
   "id": "0AE638",
@@ -1747,9 +1747,9 @@
   "jp": "音楽を流します。{e}",
   "max": 19,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Plays the music.{e}"
  },
  {
   "id": "0AE64C",
@@ -1760,9 +1760,9 @@
   "jp": "音楽を止めます。{e}",
   "max": 19,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Stops the music.{e}"
  },
  {
   "id": "0AE660",
@@ -1773,9 +1773,9 @@
   "jp": "ダンジョン探索中の画面が拡大されます。{e}",
   "max": 39,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Zooms in the screen while exploring a dungeon.{e}"
  },
  {
   "id": "0AE688",
@@ -1786,9 +1786,9 @@
   "jp": "ダンジョン探索中の画面がそのままになります。{e}",
   "max": 47,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Leaves the screen as it is while exploring a dungeon.{e}"
  },
  {
   "id": "0AE6B8",
@@ -1799,9 +1799,9 @@
   "jp": "オプションの設定を反映して終了します。{e}",
   "max": 39,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Applies the settings and closes the options.{e}"
  },
  {
   "id": "0AE6E0",
@@ -1812,9 +1812,9 @@
   "jp": "{p}は{d}のダメージを受けた！{e}",
   "max": 27,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{p} took {d} damage!{e}"
  },
  {
   "id": "0AE6FC",
@@ -1825,9 +1825,9 @@
   "jp": "己のダンジョンの設定に必要な{n}プレートを配置します。{e}",
   "max": 55,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Place the Plates you need to set up My Dungeon.{e}"
  },
  {
   "id": "0AE734",
@@ -1838,9 +1838,9 @@
   "jp": "通信相手に貸すときのレンタル期間や{n}賞金額の設定ができます。{e}",
   "max": 63,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Set the rental period and prize money for when you lend it out.{e}"
  },
  {
   "id": "0AE774",
@@ -1851,9 +1851,9 @@
   "jp": "相手に貸すときの懸賞金額を設定します。{e}",
   "max": 39,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Set the prize money for when you lend it out.{e}"
  },
  {
   "id": "0AE79C",
@@ -1864,9 +1864,9 @@
   "jp": "相手に貸すときのレンタル期間を設定します。{e}",
   "max": 43,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Set the rental period for when you lend it out.{e}"
  },
  {
   "id": "0AE7C8",
@@ -1877,9 +1877,9 @@
   "jp": "{s}トラップが発動しました。{e}",
   "max": 27,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "The {s} trap went off.{e}"
  },
  {
   "id": "0AE7E4",
@@ -1890,9 +1890,9 @@
   "jp": "床から毒ガスが吹き出てきた！{n}{p}は毒におかされた！{e}",
   "max": 51,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Poison gas burst from the floor!{n}{p} was poisoned!{e}"
  },
  {
   "id": "0AE818",
@@ -1903,9 +1903,9 @@
   "jp": "床からヤリが飛び出した！{e}",
   "max": 27,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Spears shot out of the floor!{e}"
  },
  {
   "id": "0AE834",
@@ -1916,9 +1916,9 @@
   "jp": "落とし穴に落ちた。次の階に移動します。{e}",
   "max": 39,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "You fell into a Pitfall. Moving to the next floor.{e}"
  },
  {
   "id": "0AE85C",
@@ -1929,9 +1929,9 @@
   "jp": "警報床を踏んだ！{n}周りにいる敵に気づかれた！{e}",
   "max": 47,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "You stepped on an Alarm Floor!{n}The enemies around you noticed!{e}"
  },
  {
   "id": "0AE88C",
@@ -1942,9 +1942,9 @@
   "jp": "目の前にモンスターが呼び出された！{e}",
   "max": 35,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "A monster was summoned right in front of you!{e}"
  },
  {
   "id": "0AE8B0",
@@ -1955,9 +1955,9 @@
   "jp": "回復床を踏んだ！ＨＰが全回復した。{e}",
   "max": 35,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "You stepped on a Healing Floor! HP fully restored.{e}"
  },
  {
   "id": "0AE8D4",
@@ -1968,9 +1968,9 @@
   "jp": "ワープ床を踏んだ。{n}違う場所へ飛ばされてしまいました。{e}",
   "max": 55,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "You stepped on a Warp Floor.{n}It sent you somewhere else.{e}"
  },
  {
   "id": "0AE90C",
@@ -1981,9 +1981,9 @@
   "jp": "ドアが爆発した！{n}{p}は{d}のダメージを受けた！{e}",
   "max": 43,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "The door exploded!{n}{p} took {d} damage!{e}"
  },
  {
   "id": "0AE938",
@@ -1994,9 +1994,9 @@
   "jp": "壁を壊した！{n}あたらしい道が切り開かれた。{e}",
   "max": 43,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "You broke the wall!{n}It opened up a new path.{e}"
  },
  {
   "id": "0AE964",
@@ -2007,9 +2007,9 @@
   "jp": "扉からモンスターが飛び出してきた！{e}",
   "max": 35,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "A monster jumped out of the door!{e}"
  },
  {
   "id": "0AE988",
@@ -2020,9 +2020,9 @@
   "jp": "インディ岩にぶつかった！{n}{p}は{d}のダメージを受けた！{e}",
   "max": 51,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "You ran into an Indy Boulder!{n}{p} took {d} damage!{e}"
  },
  {
   "id": "0AE9BC",
@@ -2033,9 +2033,9 @@
   "jp": "ぶつかったインディ岩はこなごなに砕けた。{e}",
   "max": 43,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "The Indy Boulder you hit crumbled to pieces.{e}"
  },
  {
   "id": "0AE9E8",
@@ -2046,9 +2046,9 @@
   "jp": "呪文石碑だ。{n}{i}をストックアイテムに補充した。{e}",
   "max": 47,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "It's a Spell Tablet.{n}Restocked {i} in your Stock Items.{e}"
  },
  {
   "id": "0AEA18",
@@ -2059,9 +2059,9 @@
   "jp": "毒石碑だ。{n}{p}は毒におかされた！{e}",
   "max": 31,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "It's a Poison Tablet.{n}{p} was poisoned!{e}"
  },
  {
   "id": "0AEA38",
@@ -2072,9 +2072,9 @@
   "jp": "{m}は毒ガス床トラップを踏んだ。{n}{m}は毒におかされた。{e}",
   "max": 51,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{m} stepped on a Poison Gas Floor trap.{n}{m} was poisoned.{e}"
  },
  {
   "id": "0AEA6C",
@@ -2085,9 +2085,9 @@
   "jp": "{m}はヤリ床を踏んだ。{n}{m}は{d}のダメージを受けた。{e}",
   "max": 47,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{m} stepped on a Spear Floor.{n}{m} took {d} damage.{e}"
  },
  {
   "id": "0AEA9C",
@@ -2098,9 +2098,9 @@
   "jp": "{m}はワープ床を踏んだ。{n}{m}は別の場所にワープした。{e}",
   "max": 51,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{m} stepped on a Warp Floor.{n}{m} warped somewhere else.{e}"
  },
  {
   "id": "0AEAD0",
@@ -2111,9 +2111,9 @@
   "jp": "{m}はインディ岩にぶつかった！{n}{m}は倒されてしまった。{e}",
   "max": 51,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{m} ran into an Indy Boulder!{n}{m} was defeated.{e}"
  },
  {
   "id": "0AEB04",
@@ -2124,9 +2124,9 @@
   "jp": "倉庫に入るアイテムの限度数を１０個ふやします。{e}",
   "max": 47,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Expands the storage limit by 10 items.{e}"
  },
  {
   "id": "0AEB34",
@@ -2137,9 +2137,9 @@
   "jp": "{m}の攻撃をはじきかえした！{n}{m}はしびれて動けなくなった。{e}",
   "max": 55,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "You knocked back the attack of {m}!{n}{m} is stunned and can't move.{e}"
  },
  {
   "id": "0AEB6C",
@@ -2150,9 +2150,9 @@
   "jp": "{m}にクリティカルヒット！{n}{m}は気絶した。{e}",
   "max": 39,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "A critical hit on {m}!{n}{m} passed out.{e}"
  },
  {
   "id": "0AEB94",
@@ -2163,9 +2163,9 @@
   "jp": "{p}は魔法攻撃をはじき返した！{e}",
   "max": 31,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{p} knocked back the magic attack!{e}"
  },
  {
   "id": "0AEBB4",
@@ -2176,9 +2176,9 @@
   "jp": "{m}は吐き出したアイテムをはじき返した！{e}",
   "max": 39,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{m} knocked back the item you spat out!{e}"
  },
  {
   "id": "0AEBDC",
@@ -2202,9 +2202,9 @@
   "jp": "{p}は毒におかされた！{e}",
   "max": 23,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{p} was poisoned!{e}"
  },
  {
   "id": "0AEBF8",
@@ -2215,9 +2215,9 @@
   "jp": "{p}は目が見えなくなった！{e}",
   "max": 27,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{p} was blinded!{e}"
  },
  {
   "id": "0AEC14",
@@ -2228,9 +2228,9 @@
   "jp": "{p}は反転効果でちゃんとした行動がとれなくなった！{e}",
   "max": 51,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{p} is reversed and can't move properly!{e}"
  },
  {
   "id": "0AEC48",
@@ -2241,9 +2241,9 @@
   "jp": "盾の効果で目潰しを防いだ。{e}",
   "max": 27,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "The shield's power blocked the blinding.{e}"
  },
  {
   "id": "0AEC64",
@@ -2254,9 +2254,9 @@
   "jp": "盾の効果で毒を防いだ。{e}",
   "max": 23,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "The shield's power blocked the poison.{e}"
  },
  {
   "id": "0AEC7C",
@@ -2267,9 +2267,9 @@
   "jp": "盾の効果で反転を防いだ。{e}",
   "max": 27,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "The shield's power blocked the reversal.{e}"
  },
  {
   "id": "0AEC98",
@@ -2280,9 +2280,9 @@
   "jp": "盾の効果でアイテムが盗まれなかった。{e}",
   "max": 39,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "The shield's power kept your item from being stolen.{e}"
  },
  {
   "id": "0AECC0",
@@ -2306,9 +2306,9 @@
   "jp": "{q}クエスト{sep}操作説明を聞く{sep}家を出る{q}{e}",
   "max": 35,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{q}Quests{sep}Hear How to Play{sep}Leave the House{q}{e}"
  },
  {
   "id": "0AECE8",
@@ -2319,9 +2319,9 @@
   "jp": "ダンジョン内にモンスターを出現させるマテリアル。{e}",
   "max": 51,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "A Material that makes a monster appear in the dungeon.{e}"
  },
  {
   "id": "0AED1C",
@@ -2332,9 +2332,9 @@
   "jp": "ダンジョン内にトラップを出現させるマテリアル。{e}",
   "max": 47,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "A Material that makes a trap appear in the dungeon.{e}"
  },
  {
   "id": "0AED4C",
@@ -2345,9 +2345,9 @@
   "jp": "ダンジョン内の見た目を変化させるマテリアル。{e}",
   "max": 47,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "A Material that changes how the dungeon looks.{e}"
  },
  {
   "id": "0AED7C",
@@ -2358,9 +2358,9 @@
   "jp": "ダンジョンを探索するときに新しいルールを{n}加えるマテリアル。{e}",
   "max": 63,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "A Material that adds a new rule to{n}follow when exploring the dungeon.{e}"
  },
  {
   "id": "0AEDBC",
@@ -2371,9 +2371,9 @@
   "jp": "モンスターや罠を強化することができる{n}マテリアル。{e}",
   "max": 51,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "A Material that can strengthen monsters and traps.{e}"
  },
  {
   "id": "0AEDF0",
@@ -2384,9 +2384,9 @@
   "jp": "ダンジョン内にモンスターよりも強い{n}ボスモンスターを出現させるマテリアル。{e}",
   "max": 75,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "A Material that makes a Boss, stronger{n}than any monster, appear in the dungeon.{e}"
  },
  {
   "id": "0B049C",
@@ -2397,9 +2397,9 @@
   "jp": "{p}は目潰し攻撃を受けて{n}画面がフラッシュになった！{e}",
   "max": 51,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{p} was hit by a blinding attack{n}and the screen flashed white!{e}"
  },
  {
   "id": "0B04D0",
@@ -2410,9 +2410,9 @@
   "jp": "{p}のＨＰが吸収された！{n}{m}はＨＰが{d}回復した。{e}",
   "max": 43,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Life was drained from {p}!{n}{m} restored {d} HP.{e}"
  },
  {
   "id": "0B04FC",
@@ -2423,9 +2423,9 @@
   "jp": "{p}のニオイが{d}増えた！{e}",
   "max": 23,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "The Smell of {p} rose by {d}!{e}"
  },
  {
   "id": "0B0514",
@@ -2436,9 +2436,9 @@
   "jp": "セーブ回数が{d}回分増えた。{e}",
   "max": 27,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Your number of saves went up by {d}.{e}"
  },
  {
   "id": "0B0530",
@@ -2449,9 +2449,9 @@
   "jp": "{m}はＨＰが回復した。{e}",
   "max": 23,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{m} restored some HP.{e}"
  },
  {
   "id": "0B0548",
@@ -2462,9 +2462,9 @@
   "jp": "反転効果が解け、普通に歩けるようになった。{e}",
   "max": 43,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "The reversal wore off. You can walk normally again.{e}"
  },
  {
   "id": "0B0574",
@@ -2475,9 +2475,9 @@
   "jp": "目潰しの効果が解け、目がみえるようになった。{e}",
   "max": 47,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "The blinding wore off. You can see again.{e}"
  },
  {
   "id": "0B05A4",
@@ -2488,9 +2488,9 @@
   "jp": "警報が鳴り止み、モンスターは追いかけなくなった。{e}",
   "max": 51,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "The alarm stopped. The monsters no longer chase you.{e}"
  },
  {
   "id": "0B05D8",
@@ -2501,9 +2501,9 @@
   "jp": "通信の申し込み中です。{e}",
   "max": 23,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Requesting a connection.{e}"
  },
  {
   "id": "0B05F0",
@@ -2514,9 +2514,9 @@
   "jp": "{s}さんから通信の申し込みがありました。受けますか？{n}{ask}{e}",
   "max": 55,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{s}-san wants to connect. Accept?{n}{ask}{e}"
  },
  {
   "id": "0B0628",
@@ -2527,9 +2527,9 @@
   "jp": "ＨＰが{d}減った。{e}",
   "max": 19,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Lost {d} HP.{e}"
  },
  {
   "id": "0B063C",
@@ -2540,9 +2540,9 @@
   "jp": "ニオイが{d}増えた。{e}",
   "max": 19,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Your Smell rose by {d}.{e}"
  },
  {
   "id": "0B0650",
@@ -2553,9 +2553,9 @@
   "jp": "フロア全体が見えるようになった。{e}",
   "max": 35,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "The whole floor is now visible.{e}"
  },
  {
   "id": "0B0674",
@@ -2566,9 +2566,9 @@
   "jp": "出口が見えるようになった。{e}",
   "max": 27,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "The exit is now visible.{e}"
  },
  {
   "id": "0B0690",
@@ -2579,9 +2579,9 @@
   "jp": "違う場所へと飛ばされてしまいました。{e}",
   "max": 39,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "You were sent somewhere else.{e}"
  },
  {
   "id": "0B06B8",
@@ -2592,9 +2592,9 @@
   "jp": "結果をもらいました。{e}",
   "max": 23,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Received the results.{e}"
  },
  {
   "id": "0B06D0",
@@ -2605,9 +2605,9 @@
   "jp": "結果をもらうことができませんでした。{n}もう一度、通信を行ってください。{e}",
   "max": 71,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "The results could not be received.{n}Please try again.{e}"
  },
  {
   "id": "0B0718",
@@ -2618,9 +2618,9 @@
   "jp": "結果をあげました。{e}",
   "max": 19,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Sent the results.{e}"
  },
  {
   "id": "0B072C",
@@ -2631,9 +2631,9 @@
   "jp": "結果をあげることができませんでした。{n}もう一度、通信を行ってください。{e}",
   "max": 71,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "The results could not be sent.{n}Please try again.{e}"
  },
  {
   "id": "0B0774",
@@ -2644,9 +2644,9 @@
   "jp": "申し込みを断られました。{e}",
   "max": 27,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Your request was turned down.{e}"
  },
  {
   "id": "0B0790",
@@ -2657,9 +2657,9 @@
   "jp": "切断中です。{e}",
   "max": 15,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Disconnecting.{e}"
  },
  {
   "id": "0B07A0",
@@ -2670,9 +2670,9 @@
   "jp": "接続エラーが発生しました。{e}",
   "max": 27,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "A connection error occurred.{e}"
  },
  {
   "id": "0B07BC",
@@ -2683,9 +2683,9 @@
   "jp": "ワイヤレスＬＡＮスイッチがオフになっています。{e}",
   "max": 47,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "The WLAN switch is off.{e}"
  },
  {
   "id": "0B07EC",
@@ -2696,9 +2696,9 @@
   "jp": "通信に失敗しました。{n}ワイヤレスＬＡＮスイッチをオンにして{n}もう一度、通信を行ってください。{e}{lf}",
   "max": 95,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "The connection failed.{n}Turn on the WLAN switch{n}and please try again.{e}{lf}"
  },
  {
   "id": "0B084C",
@@ -2709,9 +2709,9 @@
   "jp": "選択されたグループとはチャンネル設定が{n}異なるため接続できません。{e}",
   "max": 67,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Can't connect. The group you chose uses a different channel setting.{e}"
  },
  {
   "id": "0B0890",
@@ -2722,9 +2722,9 @@
   "jp": "通信エラーが発生したため{n}中断してメニューへ戻ります。{e}",
   "max": 55,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "A connection error occurred. Returning to the menu.{e}"
  },
  {
   "id": "0B08C8",
@@ -2735,9 +2735,9 @@
   "jp": "ｓさんと通信をしますか？{n}{ask}{e}",
   "max": 27,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Connect with s-san?{n}{ask}{e}"
  },
  {
   "id": "0B08E4",
@@ -2748,9 +2748,9 @@
   "jp": "これ以上ダンジョンを貸すことはできません。{e}",
   "max": 43,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "You can't lend out any more dungeons.{e}"
  },
  {
   "id": "0B0910",
@@ -2761,9 +2761,9 @@
   "jp": "ダンジョンをもらいました。{n}上書したため以前のダンジョンは敗北したことになります。{e}",
   "max": 83,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Received the dungeon.{n}You overwrote the old one, so it counts as a loss.{e}"
  },
  {
   "id": "0B0964",
@@ -2774,9 +2774,9 @@
   "jp": "貸し出し中の相手しか見つかりませんでした。{e}",
   "max": 43,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Only found players who are already renting.{e}"
  },
  {
   "id": "0B0990",
@@ -2787,9 +2787,9 @@
   "jp": "何も起こりませんでした。",
   "max": 27,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Nothing happened."
  },
  {
   "id": "0B09AC",
@@ -2800,9 +2800,9 @@
   "jp": "呼び出し床を踏んだ。{n}モンスターが近くに現れた！{e}",
   "max": 51,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "You stepped on a summoning floor.{n}A monster appeared nearby!{e}"
  },
  {
   "id": "0B09E0",
@@ -2813,9 +2813,9 @@
   "jp": "現在の奴のダンジョンを放棄し負けになりますがよろしいですか？",
   "max": 63,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "You abandon the current Rival's Dungeon and lose. Is that all right?"
  },
  {
   "id": "0B0A20",
@@ -2826,9 +2826,9 @@
   "jp": "スリープモードに切りかわったため、{n}通信に失敗しました。{n}もう一度通信を行ってください。{e}",
   "max": 87,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "The connection failed because{n}the PSP went into Sleep Mode.{n}Please try again.{e}"
  },
  {
   "id": "0B0A78",
@@ -2853,9 +2853,9 @@
   "jp": "{s}を手に入れた。{e}",
   "max": 19,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Got {s}.{e}"
  },
  {
   "id": "0B16C0",
@@ -2866,9 +2866,9 @@
   "jp": "新しいプレートを配置しました。{e}",
   "max": 31,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Placed a new Plate.{e}"
  },
  {
   "id": "0B16E0",
@@ -2879,9 +2879,9 @@
   "jp": "プレートを削除しました。{n}削除したプレートは倉庫に戻します。{e}",
   "max": 63,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Removed the Plate. It{n}goes back to storage.{e}"
  },
  {
   "id": "0B1720",
@@ -2892,9 +2892,9 @@
   "jp": "範囲内にプレートが収まっていません。{n}設定をしなおしてください。{e}",
   "max": 67,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "The Plate doesn't fit in the{n}area. Please set it again.{e}"
  },
  {
   "id": "0B1764",
@@ -2905,9 +2905,9 @@
   "jp": "{s}を配置しました．{e}",
   "max": 19,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Placed {s}.{e}"
  },
  {
   "id": "0B1778",
@@ -2918,9 +2918,9 @@
   "jp": "このマテリアルは配置することができません。{e}",
   "max": 43,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "This Material can't be placed.{e}"
  },
  {
   "id": "0B17A4",
@@ -2931,9 +2931,9 @@
   "jp": "{p}は気絶しました。{n}モンスターに身包みを全て剥ぎ取られました。{e}",
   "max": 63,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{p} passed out.{n}The monsters stripped you bare.{e}"
  },
  {
   "id": "0B17E4",
@@ -2944,9 +2944,9 @@
   "jp": "街の入り口に戻りました。{e}",
   "max": 27,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Returned to the town entrance.{e}"
  },
  {
   "id": "0B1800",
@@ -2957,9 +2957,9 @@
   "jp": "このアイテムを使うことはできません。{e}",
   "max": 39,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "This item can't be used.{e}"
  },
  {
   "id": "0B1828",
@@ -2970,9 +2970,9 @@
   "jp": "合成して{s}が出来ました。{e}",
   "max": 27,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Combined them into {s}.{e}"
  },
  {
   "id": "0B1844",
@@ -2983,9 +2983,9 @@
   "jp": "次の階に行きますか？{n}{ask}{e}",
   "max": 23,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Go to the next floor?{n}{ask}{e}"
  },
  {
   "id": "0B185C",
@@ -2996,9 +2996,9 @@
   "jp": "今までの冒険をセーブをしますか？{n}{ask}{e}",
   "max": 35,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Save your adventure so far?{n}{ask}{e}"
  },
  {
   "id": "0B1880",
@@ -3009,9 +3009,9 @@
   "jp": "宝箱を開けますか？{n}{ask}{e}",
   "max": 23,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Open the chest?{n}{ask}{e}"
  },
  {
   "id": "0B1898",
@@ -3022,9 +3022,9 @@
   "jp": "名前を入力してください。{e}",
   "max": 27,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Please enter a name.{e}"
  },
  {
   "id": "0B18B4",
@@ -3035,9 +3035,9 @@
   "jp": "倉庫がいっぱいで削除できません。{n}削除する場合は倉庫を整理してください。{e}",
   "max": 75,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Storage is full, so it can't be removed.{n}Please sort out your storage first.{e}"
  },
  {
   "id": "0B1900",
@@ -3048,9 +3048,9 @@
   "jp": "これでよろしいですか？{n}{ask}{e}",
   "max": 27,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Is this all right?{n}{ask}{e}"
  },
  {
   "id": "0B191C",
@@ -3061,9 +3061,9 @@
   "jp": "このアイテムを使いますか？{n}{ask}{e}",
   "max": 31,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Use this item?{n}{ask}{e}"
  },
  {
   "id": "0B193C",
@@ -3074,9 +3074,9 @@
   "jp": "合成元はこのアイテムにしますか？{n}{ask}{e}",
   "max": 35,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Use this item as the base?{n}{ask}{e}"
  },
  {
   "id": "0B1960",
@@ -3087,9 +3087,9 @@
   "jp": "この２つを合成しますか？{n}{ask}{e}",
   "max": 27,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Combine these two?{n}{ask}{e}"
  },
  {
   "id": "0B197C",
@@ -3100,9 +3100,9 @@
   "jp": "これを合成することはできません。{e}",
   "max": 35,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "These can't be combined.{e}"
  },
  {
   "id": "0B19A0",
@@ -3113,9 +3113,9 @@
   "jp": "合成できるアイテムがありません。{e}",
   "max": 35,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "You have no items to combine.{e}"
  },
  {
   "id": "0B19C4",
@@ -3126,9 +3126,9 @@
   "jp": " どうしますか？{n}{q}使う{sep}捨てる{q}{e}",
   "max": 31,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": " What will you do?{n}{q}Use{sep}Throw Away{q}{e}"
  },
  {
   "id": "0B19E4",
@@ -3139,9 +3139,9 @@
   "jp": "このアイテムを捨てますか？{n}{ask}{e}",
   "max": 31,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Throw this item away?{n}{ask}{e}"
  },
  {
   "id": "0B1A04",
@@ -3152,9 +3152,9 @@
   "jp": "どうしますか？{n}{q}装備{sep}捨てる{q}{e}",
   "max": 31,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "What will you do?{n}{q}Equip{sep}Throw Away{q}{e}"
  },
  {
   "id": "0B1A24",
@@ -3165,9 +3165,9 @@
   "jp": "どうしますか？{n}{q}はずす{sep}捨てる{q}{e}",
   "max": 31,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "What will you do?{n}{q}Remove{sep}Throw Away{q}{e}"
  },
  {
   "id": "0B1A44",
@@ -3178,9 +3178,9 @@
   "jp": "装備しますか？{n}{ask}{e}",
   "max": 19,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Equip it?{n}{ask}{e}"
  },
  {
   "id": "0B1A58",
@@ -3191,9 +3191,9 @@
   "jp": "装備をはずしますか？{n}{ask}{e}",
   "max": 23,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Remove it?{n}{ask}{e}"
  },
  {
   "id": "0B1A70",
@@ -3204,9 +3204,9 @@
   "jp": "装備がはずれますがよろしいですか？{n}{ask}{e}",
   "max": 39,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "This will be unequipped. All right?{n}{ask}{e}"
  },
  {
   "id": "0B1A98",
@@ -3217,9 +3217,9 @@
   "jp": "リュックの中身が一杯です。{n}アイテムを入手できませんでした。{e}",
   "max": 63,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "The Bag is full.{n}You couldn't take the item.{e}"
  },
  {
   "id": "0B1AD8",
@@ -3230,9 +3230,9 @@
   "jp": "{s}さんと通信する{e}",
   "max": 19,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Connect with {s}-san{e}"
  },
  {
   "id": "0B1AEC",
@@ -3243,9 +3243,9 @@
   "jp": "{s}さんと通信をしますか？{n}{ask}{e}",
   "max": 27,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Connect with {s}-san?{n}{ask}{e}"
  },
  {
   "id": "0B1B08",
@@ -3256,9 +3256,9 @@
   "jp": "プレートをまだ入手しておりません。{n}プレートを入手してから来てください{e}",
   "max": 71,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "You don't have any Plates yet.{n}Please come back once you do.{e}"
  },
  {
   "id": "0B1B50",
@@ -3269,9 +3269,9 @@
   "jp": "己のダンジョンが作成されていないので、{n}ダンジョンを攻略する事ができません。{e}",
   "max": 79,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "There is no dungeon to challenge.{n}You haven't built My Dungeon yet.{e}"
  },
  {
   "id": "0B1BA0",
@@ -3282,9 +3282,9 @@
   "jp": "期限が残り{d}日となりました！{n}頑張って奴のダンジョンをクリアしましょう。{e}",
   "max": 71,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Days left until the deadline: {d}{n}Do your best on the Rival's Dungeon.{e}"
  },
  {
   "id": "0B1BE8",
@@ -3295,9 +3295,9 @@
   "jp": "奴のダンジョンの期限が過ぎました！{n}あなたの負けです。懸賞分のお金が減ります。{e}",
   "max": 79,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Time is up for the Rival's Dungeon!{n}You lose. You pay the prize money.{e}"
  },
  {
   "id": "0B1C38",
@@ -3308,9 +3308,9 @@
   "jp": "己のダンジョンの期限が過ぎました！{n}あなたの勝ちです。懸賞分のお金が増えます。{e}",
   "max": 79,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Time is up for My Dungeon!{n}You win. You get the prize money.{e}"
  },
  {
   "id": "0B1C88",
@@ -3321,9 +3321,9 @@
   "jp": "マテリアルを配置する{n}プレートを削除する{e}",
   "max": 43,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Place Materials{n}Remove Plates{e}"
  },
  {
   "id": "0B1CB4",
@@ -3334,9 +3334,9 @@
   "jp": "配置したマテリアルは外れますがよろしいですか？{n}{ask}{e}",
   "max": 51,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Placed Materials will come off. OK?{n}{ask}{e}"
  },
  {
   "id": "0B1CE8",
@@ -3347,9 +3347,9 @@
   "jp": "プレートにマテリアルを配置の編集することが{n}できます。{e}",
   "max": 55,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Edit the Materials placed on the Plates.{e}"
  },
  {
   "id": "0B1D20",
@@ -3360,9 +3360,9 @@
   "jp": "マテリアルをはずしますがよろしいですか？{n}{ask}{e}",
   "max": 43,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Remove the Material?{n}{ask}{e}"
  },
  {
   "id": "0B1D4C",
@@ -3373,9 +3373,9 @@
   "jp": "己のダンジョンを攻略しますか？{n}{ask}{e}",
   "max": 35,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Challenge My Dungeon?{n}{ask}{e}"
  },
  {
   "id": "0B1D70",
@@ -3387,9 +3387,9 @@
   "jp": "ダンジョンを脱出します。{e}",
   "max": 27,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Escaping from the dungeon.{e}"
  },
  {
   "id": "0B1D8C",
@@ -3401,9 +3401,9 @@
   "jp": "荷物が一杯です。{n}荷物を減らしてからまた来てください。{e}",
   "max": 55,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "You are carrying too much.{n}Please come back with fewer items.{e}"
  },
  {
   "id": "0B1DC4",
@@ -3414,9 +3414,9 @@
   "jp": "所持金がたりていません。{n}お金をたくさん集めてからまた来てください。{e}",
   "max": 71,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "You don't have enough money.{n}Please come back with plenty more.{e}"
  },
  {
   "id": "0B1E0C",
@@ -3427,9 +3427,9 @@
   "jp": "{i}を買いました。{e}",
   "max": 19,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Bought {i}.{e}"
  },
  {
   "id": "0B1E20",
@@ -3440,9 +3440,9 @@
   "jp": "{i}を売りました。{e}",
   "max": 19,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Sold {i}.{e}"
  },
  {
   "id": "0B1E34",
@@ -3453,9 +3453,9 @@
   "jp": "依頼を受けています。{n}《クエストをキャンセル》してからきてください。{e}",
   "max": 71,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "You are already on a quest.{n}Please [Cancel a Quest] first.{e}"
  },
  {
   "id": "0B1E7C",
@@ -3466,9 +3466,9 @@
   "jp": "受けていたクエストを破棄しました。{e}",
   "max": 35,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Gave up on the quest.{e}"
  },
  {
   "id": "0B1EA0",
@@ -3479,9 +3479,9 @@
   "jp": "荷物が一杯で、アイテムを受け取ることができませんでした。{e}",
   "max": 59,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "You are carrying too much and{n}couldn't receive the item.{e}"
  },
  {
   "id": "0B1EDC",
@@ -3492,9 +3492,9 @@
   "jp": "このアイテムは移動することはできません。{e}",
   "max": 43,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "This item can't be moved.{e}"
  },
  {
   "id": "0B1F08",
@@ -3505,9 +3505,9 @@
   "jp": "倉庫の増加を行いました。{e}",
   "max": 27,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Expanded the storage.{e}"
  },
  {
   "id": "0B1F24",
@@ -3518,9 +3518,9 @@
   "jp": "倉庫の増加を最大まで行いました。{n}これ以上、倉庫の増加はできません。{e}",
   "max": 71,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "The storage is now at its largest.{n}It can't be expanded any further.{e}"
  },
  {
   "id": "0B1F6C",
@@ -3531,9 +3531,9 @@
   "jp": "これ以上、倉庫の増加はできません。{e}",
   "max": 35,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "The storage can't be expanded further.{e}"
  },
  {
   "id": "0B1F90",
@@ -3544,9 +3544,9 @@
   "jp": "ダンジョンをクリアしたことにより、{n}新しい商品が追加されました。{e}",
   "max": 67,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "You cleared a dungeon, so{n}new goods have been added.{e}"
  },
  {
   "id": "0B1FD4",
@@ -3557,9 +3557,9 @@
   "jp": "ダンジョンをクリアしたことにより、{n}新しいクエストが追加されました。{e}",
   "max": 71,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "You cleared a dungeon, so{n}new quests have been added.{e}"
  },
  {
   "id": "0B201C",
@@ -3570,9 +3570,9 @@
   "jp": "装備していますがよろしいですか？{n}{ask}{e}",
   "max": 35,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "You have this equipped. Is that OK?{n}{ask}{e}"
  },
  {
   "id": "0B2040",
@@ -3583,9 +3583,9 @@
   "jp": "アイテムが一杯です。整理しますか？{n}{ask}{e}",
   "max": 39,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "You can't carry more. Sort your items?{n}{ask}{e}"
  },
  {
   "id": "0B2068",
@@ -3596,9 +3596,9 @@
   "jp": "選んだアイテムを移動させて、{n}捨てる物をドロップに入れかえてください。{e}",
   "max": 71,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Move the items you choose and put{n}what you throw away under Drop.{e}"
  },
  {
   "id": "0B20B0",
@@ -3609,9 +3609,9 @@
   "jp": "ドロップにあるアイテムを捨てますか？{n}{ask}{e}",
   "max": 39,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Throw away the items under Drop?{n}{ask}{e}"
  },
  {
   "id": "0B20D8",
@@ -3622,9 +3622,9 @@
   "jp": "ドロップにあるアイテムを捨てた。{e}",
   "max": 35,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Threw away the items under Drop.{e}"
  },
  {
   "id": "0B20FC",
@@ -3635,9 +3635,9 @@
   "jp": "手に入れるのをあきらめますか？{n}{ask}{e}",
   "max": 35,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Give up on taking it?{n}{ask}{e}"
  },
  {
   "id": "0B2120",
@@ -3648,9 +3648,9 @@
   "jp": "{i}をあきらめた。{e}",
   "max": 19,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Gave up on {i}.{e}"
  },
  {
   "id": "0B2134",
@@ -3661,9 +3661,9 @@
   "jp": "体内から毒が消えた。{e}",
   "max": 23,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "The poison has left your body.{e}"
  },
  {
   "id": "0B214C",
@@ -3674,9 +3674,9 @@
   "jp": "フロア内では、毒を受けなくなった。{e}",
   "max": 35,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "You can't be poisoned on this floor.{e}"
  },
  {
   "id": "0B2170",
@@ -3687,9 +3687,9 @@
   "jp": "フロア内では、ダメージを受けなくなった。{e}",
   "max": 43,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "You take no damage on this floor.{e}"
  },
  {
   "id": "0B219C",
@@ -3700,9 +3700,9 @@
   "jp": "攻撃力が２倍になった。{e}",
   "max": 23,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Your attack doubled.{e}"
  },
  {
   "id": "0B21B4",
@@ -3713,9 +3713,9 @@
   "jp": "防御力が１．５倍になった。{e}",
   "max": 27,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Your defense rose to 1.5 times.{e}"
  },
  {
   "id": "0B21D0",
@@ -3726,9 +3726,9 @@
   "jp": "ニオイが０になった。{e}",
   "max": 23,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Your Smell dropped to 0.{e}"
  },
  {
   "id": "0B21E8",
@@ -3739,9 +3739,9 @@
   "jp": "ここでは、ニオイが増えなくなった。{e}",
   "max": 35,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Your Smell no longer rises here.{e}"
  },
  {
   "id": "0B220C",
@@ -3752,9 +3752,9 @@
   "jp": "トラップがすべて見えるようになった。{e}",
   "max": 39,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "All traps are now visible.{e}"
  },
  {
   "id": "0B2234",
@@ -3765,9 +3765,9 @@
   "jp": "モンスターのレベルが見えるようになった。{e}",
   "max": 43,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Monster levels are now visible.{e}"
  },
  {
   "id": "0B2260",
@@ -3778,9 +3778,9 @@
   "jp": "宝箱のある場所が見えるようになった。{e}",
   "max": 39,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Chest locations are now visible.{e}"
  },
  {
   "id": "0B2288",
@@ -3791,9 +3791,9 @@
   "jp": "階層扉の方向を向くとスズがなります。{e}",
   "max": 39,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "A bell rings when you face{n}the door to the next floor.{e}"
  },
  {
   "id": "0B22B0",
@@ -3804,9 +3804,9 @@
   "jp": "{d}階先へ移動します。{e}",
   "max": 23,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Floors to advance: {d}{e}"
  },
  {
   "id": "0B22C8",
@@ -3817,9 +3817,9 @@
   "jp": "{d}階前へ戻ります。{e}",
   "max": 19,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Floors to go back: {d}{e}"
  },
  {
   "id": "0B22DC",
@@ -3830,9 +3830,9 @@
   "jp": "耐久度が{d}上がった。{e}",
   "max": 23,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "The durability went up by {d}.{e}"
  },
  {
   "id": "0B22F4",
@@ -3843,9 +3843,9 @@
   "jp": "耐久度が{d}下がった。{e}",
   "max": 23,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "The durability went down by {d}.{e}"
  },
  {
   "id": "0B230C",
@@ -3856,9 +3856,9 @@
   "jp": "スロットに補充された。{e}",
   "max": 23,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "The slot has been restocked.{e}"
  },
  {
   "id": "0B2324",
@@ -3869,9 +3869,9 @@
   "jp": "フロア内では、トラップに掛からなくなった。{e}",
   "max": 43,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Traps no longer catch you on this floor.{e}"
  },
  {
   "id": "0B2350",
@@ -3882,9 +3882,9 @@
   "jp": "弱いモンスターが近づかなくなりました。{e}",
   "max": 39,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Weak monsters no longer come near you.{e}"
  },
  {
   "id": "0B2378",
@@ -3895,9 +3895,9 @@
   "jp": "フロアにいるモンスターをすべて消した。{e}",
   "max": 39,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Wiped out all the monsters on the floor.{e}"
  },
  {
   "id": "0B23A0",
@@ -3908,9 +3908,9 @@
   "jp": "フロアにあるトラップを全て消した。{e}",
   "max": 35,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Wiped out all the traps on the floor.{e}"
  },
  {
   "id": "0B23C4",
@@ -3921,9 +3921,9 @@
   "jp": "トラップルーレットが回避しやすくなった。{e}",
   "max": 43,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "The Trap Roulette is{n}now easier to dodge.{e}"
  },
  {
   "id": "0B23F0",
@@ -3934,9 +3934,9 @@
   "jp": "{m}は動けなくなりました。{e}",
   "max": 27,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{m} can't move anymore.{e}"
  },
  {
   "id": "0B240C",
@@ -3947,9 +3947,9 @@
   "jp": "{m}は目が潰されました。{e}",
   "max": 23,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{m} has been blinded.{e}"
  },
  {
   "id": "0B2424",
@@ -3960,9 +3960,9 @@
   "jp": "フロア内の別の場所に移動した。{e}",
   "max": 31,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Moved somewhere else on the floor.{e}"
  },
  {
   "id": "0B2444",
@@ -3973,9 +3973,9 @@
   "jp": "敵が近づくようになった。{e}",
   "max": 27,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Enemies are now drawn to you.{e}"
  },
  {
   "id": "0B2460",
@@ -3986,9 +3986,9 @@
   "jp": "瀕死状態での攻撃力が１０倍になった。{e}",
   "max": 39,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Your attack is now 10 times{n}higher when near death.{e}"
  },
  {
   "id": "0B2488",
@@ -3999,9 +3999,9 @@
   "jp": "{m}のレベルが{d}下がった。{e}",
   "max": 23,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{m}{n}leveled down by {d}.{e}"
  },
  {
   "id": "0B24A0",
@@ -4012,9 +4012,9 @@
   "jp": "{m}のレベルが{d}上がった。{e}",
   "max": 23,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{m} leveled up by {d}.{e}"
  },
  {
   "id": "0B24B8",
@@ -4025,9 +4025,9 @@
   "jp": "ＨＰが{d}回復した。{e}",
   "max": 19,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Restored {d} HP.{e}"
  },
  {
   "id": "0B24CC",
@@ -4038,9 +4038,9 @@
   "jp": "ニオイを{d}消した。{e}",
   "max": 19,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Removed {d} Smell.{e}"
  },
  {
   "id": "0B24E0",
@@ -4051,9 +4051,9 @@
   "jp": "ＨＰが{d}減った。{e}",
   "max": 19,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Lost {d} HP.{e}"
  },
  {
   "id": "0B24F4",
@@ -4064,9 +4064,9 @@
   "jp": "ニオイが{d}増えた。{e}",
   "max": 19,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Your Smell rose by {d}.{e}"
  },
  {
   "id": "0B2508",
@@ -4077,9 +4077,9 @@
   "jp": "フロア全体が見えるようになった。{e}",
   "max": 35,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "The whole floor is now visible.{e}"
  },
  {
   "id": "0B252C",
@@ -4090,9 +4090,9 @@
   "jp": "出口が見えるようになった。{e}",
   "max": 27,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "The exit is now visible.{e}"
  },
  {
   "id": "0B2548",
@@ -4103,9 +4103,9 @@
   "jp": "違う場所へと飛ばされてしまった。{e}",
   "max": 35,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "You were sent somewhere else.{e}"
  },
  {
   "id": "0B256C",
@@ -4116,9 +4116,9 @@
   "jp": "セーブ回数が{d}回分増えた。{e}",
   "max": 27,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Your number of saves went up by {d}.{e}"
  },
  {
   "id": "0B2588",
@@ -4129,9 +4129,9 @@
   "jp": "レベルが{d}上がった。{e}",
   "max": 23,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "You leveled up by {d}.{e}"
  },
  {
   "id": "0B25A0",
@@ -4142,9 +4142,9 @@
   "jp": "レベルが{d}下がった。{e}",
   "max": 23,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "You leveled down by {d}.{e}"
  },
  {
   "id": "0B25B8",
@@ -4155,9 +4155,9 @@
   "jp": "何も起こりませんでした。{e}",
   "max": 27,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Nothing happened.{e}"
  },
  {
   "id": "0B25D4",
@@ -4168,9 +4168,9 @@
   "jp": "ダンジョンを貸していません。{e}",
   "max": 31,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "You haven't lent out a dungeon.{e}"
  },
  {
   "id": "0B25F4",
@@ -4181,9 +4181,9 @@
   "jp": "ダンジョンを借りていません。{e}",
   "max": 31,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "You haven't borrowed a dungeon.{e}"
  },
  {
   "id": "0B2614",
@@ -4194,9 +4194,9 @@
   "jp": "あなたの負けです。懸賞分のお金が減ります。{e}",
   "max": 43,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "You lose. You pay the prize money.{e}"
  },
  {
   "id": "0B2640",
@@ -4207,9 +4207,9 @@
   "jp": "あなたの勝ちです。懸賞分のお金が増えます。{e}",
   "max": 43,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "You win. You get the prize money.{e}"
  },
  {
   "id": "0B266C",
@@ -4220,9 +4220,9 @@
   "jp": "己のダンジョンが作成されていないので、{n}ダンジョンを渡す事ができません。{e}",
   "max": 75,
   "box": "messages",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "You haven't built My Dungeon yet,{n}so there is no dungeon to hand over.{e}"
  },
  {
   "id": "0B26B8",

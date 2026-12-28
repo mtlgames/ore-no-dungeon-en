@@ -8,9 +8,9 @@
   "jp": "「{p}よ、{n}ようやく、{s}のダンジョンをクリアしたな」{e}",
   "max": 51,
   "box": "elder_dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "\"{p}! So you have finally{n}cleared the {s} Dungeon.\"{e}"
  },
  {
   "id": "0AC990",
@@ -21,9 +21,9 @@
   "jp": "「次なる試練はさらなる厳しいダンジョンになるぞ。{n}心してかかれ」{e}",
   "max": 67,
   "box": "elder_dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "\"The next trial will be a harsher dungeon still. Steel yourself.\"{e}"
  },
  {
   "id": "0AC9D4",
@@ -34,9 +34,9 @@
   "jp": "「まぁ、生き返る為、精進せよ。{n}では、さらばじゃー・・・・・・」{e}",
   "max": 67,
   "box": "elder_dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "\"Now then. Strive on, if you wish to{n}live again. And so, farewell......\"{e}"
  },
  {
   "id": "0ACA18",
@@ -47,9 +47,9 @@
   "jp": "「おっと、忘れておった」{e}",
   "max": 27,
   "box": "elder_dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "\"Ah, wait. I almost forgot.\"{e}"
  },
  {
   "id": "0ACA34",
@@ -60,9 +60,9 @@
   "jp": "「ダンジョンをクリアした褒美として、{n}マテリアルプレートを渡そう」{e}",
   "max": 67,
   "box": "elder_dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "\"As your reward for clearing the{n}dungeon, I grant you a Material Plate.\"{e}"
  },
  {
   "id": "0ACA78",
@@ -73,9 +73,9 @@
   "jp": "「マテリアルプレートとは、己のダンジョンを{n}作成時に必要なアイテムになっておる」{e}",
   "max": 83,
   "box": "elder_dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "\"A Material Plate is an item you{n}will need when you build My Dungeon.\"{e}"
  },
  {
   "id": "0ACACC",
@@ -86,9 +86,9 @@
   "jp": "「私自身が説明するのは面倒なので、{n}使い方は解説書や」{e}",
   "max": 55,
   "box": "elder_dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "\"Explaining it myself would be a{n}bother, so go read the manual, or...\"{e}"
  },
  {
   "id": "0ACB04",
@@ -99,9 +99,9 @@
   "jp": "「私の家（長老の家）で確認するように・・・・・・」{e}",
   "max": 51,
   "box": "elder_dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "\"...ask about it at my place (the Elder's Home)......\"{e}"
  },
  {
   "id": "0ACB38",
@@ -112,9 +112,9 @@
   "jp": "「ここで１９１度ぐらい話を変えるが知っているか？{n}動物のカバの汗はピンク色なんだぞ」{e}",
   "max": 87,
   "box": "elder_dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "\"Now, to turn this conversation about 191 degrees:{n}did you know that the sweat of a hippo is pink?\"{e}"
  },
  {
   "id": "0ACB90",
@@ -125,9 +125,9 @@
   "jp": "「《血の汗》と呼ばれているらしくてな」{e}",
   "max": 39,
   "box": "elder_dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "\"They call it [blood sweat].\"{e}"
  },
  {
   "id": "0ACBB8",
@@ -138,9 +138,9 @@
   "jp": "「実際は汗じゃないんだけどな。{n}カバ自体は、汗腺をもっていなくてな」{e}",
   "max": 71,
   "box": "elder_dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "\"Not that it is really sweat. You see,{n}the hippo has no sweat glands at all.\"{e}"
  },
  {
   "id": "0ACC00",
@@ -151,9 +151,9 @@
   "jp": "「さらにカバの皮膚は乾燥に弱くてな。{n}水に浸かってないと、ひび割れをおこすのだ」{e}",
   "max": 83,
   "box": "elder_dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "\"What is more, its skin cannot stand{n}being dry. Out of the water, it cracks.\"{e}"
  },
  {
   "id": "0ACC54",
@@ -164,9 +164,9 @@
   "jp": "「そのために皮膚の表面からピンク色の{n}粘液を出すのだよ」{e}",
   "max": 59,
   "box": "elder_dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "\"That is why it oozes a pink slime from the surface of its skin.\"{e}"
  },
  {
   "id": "0ACC90",
@@ -177,9 +177,9 @@
   "jp": "「この粘液を使って直射日光を遮断したり、{n}水中内の汚水を殺菌する作用をもっているのだ」{e}",
   "max": 87,
   "box": "elder_dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "\"The slime blocks direct sunlight, and{n}it even kills the germs in dirty water.\"{e}"
  },
  {
   "id": "0ACCE8",
@@ -190,9 +190,9 @@
   "jp": "「どうだ？　この無駄知識？」{e}",
   "max": 31,
   "box": "elder_dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "\"Well? How is that for useless trivia?\"{e}"
  },
  {
   "id": "0ACD08",
@@ -203,9 +203,9 @@
   "jp": "「《カバ》を逆に読めば《バカ》と読むが{n}生態的には利口であろう？」{e}",
   "max": 67,
   "box": "elder_dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "\"[Hippo] may sound like the start of [hypocrite],{n}yet the beast itself is quite sincere, is it not?\"{e}"
  },
  {
   "id": "0ACD4C",
@@ -216,9 +216,9 @@
   "jp": "「お前も《バカ》にならずに《カバ》になれ」{e}",
   "max": 43,
   "box": "elder_dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "\"You too: do not be a [hypocrite]. Be a [hippo].\"{e}"
  },
  {
   "id": "0ACD78",
@@ -229,9 +229,9 @@
   "jp": "「ピンクの汗を出すのだ」{e}",
   "max": 27,
   "box": "elder_dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "\"Go forth and sweat pink.\"{e}"
  },
  {
   "id": "0ACD94",
@@ -242,9 +242,9 @@
   "jp": "「そういえば２２２度ぐらい話を変えるが。{n}どうだ？　３Ｄ酔いはしてないか？」{e}",
   "max": 79,
   "box": "elder_dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "\"By the way, to turn this conversation about 222{n}degrees: all this 3D is not making you sick, is it?\"{e}"
  },
  {
   "id": "0ACDE4",
@@ -255,9 +255,9 @@
   "jp": "「もしくは、私のこの顔に酔ったか？」{e}",
   "max": 39,
   "box": "elder_dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "\"Or is it this face of mine that turns your stomach?\"{e}"
  },
  {
   "id": "0ACE0C",
@@ -268,9 +268,9 @@
   "jp": "「なに！？　気持ち悪くて吐きそうだと！？」{e}",
   "max": 43,
   "box": "elder_dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "\"What!? You feel ill and are about to throw up!?\"{e}"
  },
  {
   "id": "0ACE38",
@@ -281,9 +281,9 @@
   "jp": "「３Ｄか！？　それとも私か！？{n}どっちで吐きそうなんだ！？」{e}",
   "max": 63,
   "box": "elder_dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "\"Is it the 3D!? Or is it me!? Which one is making you sick!?\"{e}"
  },
  {
   "id": "0ACE78",
@@ -294,9 +294,9 @@
   "jp": "「どっちもだと～～～！？」{e}",
   "max": 27,
   "box": "elder_dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "\"Bo-o-o-oth!?\"{e}"
  },
  {
   "id": "0ACE94",
@@ -307,9 +307,9 @@
   "jp": "「当たり前だ！{n}これが大人の事情ってもんだ！」{e}",
   "max": 47,
   "box": "elder_dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "\"But of course! That is what they call grown-up circumstances!\"{e}"
  },
  {
   "id": "0ACEC4",
@@ -320,9 +320,9 @@
   "jp": "「あ・・・、いや・・・すまん。{n}八つ当たりをしてしまって」{e}",
   "max": 59,
   "box": "elder_dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "\"Ah... No... Forgive me. I should not take it out on you.\"{e}"
  },
  {
   "id": "0ACF00",
@@ -333,9 +333,9 @@
   "jp": "「だがな・・・大人になれば分かるのだ。{n}世間の荒波にもまれ続けるのだ」{e}",
   "max": 71,
   "box": "elder_dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "\"But you will understand once you grow up. The rough{n}seas of the world never stop tossing you about.\"{e}"
  },
  {
   "id": "0ACF48",
@@ -346,9 +346,9 @@
   "jp": "「・・・なるもんじゃないよなぁ。{n}大人なんて・・・。（遠い目）」{e}",
   "max": 67,
   "box": "elder_dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "\"...Nobody should ever have to become one. A{n}grown-up, I mean... (stares into the distance)\"{e}"
  },
  {
   "id": "0ACF8C",
@@ -359,9 +359,9 @@
   "jp": "「そういえば、２９４度ぐらい話を変えるが、{n}次なる試練はさらなる難関だぞ」{e}",
   "max": 75,
   "box": "elder_dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "\"By the way, to turn this conversation about{n}294 degrees: the next trial will be harder yet.\"{e}"
  },
  {
   "id": "0ACFD8",
@@ -372,9 +372,9 @@
   "jp": "「なんと、階層が１００階もあるのだからな！」{e}",
   "max": 47,
   "box": "elder_dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "\"Why, it has a full 100 floors!\"{e}"
  },
  {
   "id": "0AD008",
@@ -385,9 +385,9 @@
   "jp": "「いま１００階もあると聞いて、嫌だと思ったか？{n}やる気を失ったか？　死にたいか？」{e}",
   "max": 83,
   "box": "elder_dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "\"Did you just hear 100 floors and groan? Have{n}you lost the will to go on? The will to live?\"{e}"
  },
  {
   "id": "0AD05C",
@@ -398,9 +398,9 @@
   "jp": "「ゲームソフトを外すなら今しかないぞ？{n}それでもやるか？」{e}",
   "max": 59,
   "box": "elder_dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "\"If you want to take the game out, now is{n}your only chance. Will you still go on?\"{e}"
  },
  {
   "id": "0AD098",
@@ -411,9 +411,9 @@
   "jp": "「・・・・・・・・・・・・・・・・・・・・・{n}・・・・・・・・・・・・・・・・・・・・・」{e}",
   "max": 91,
   "box": "elder_dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "\"...........................................{n}...........................................\"{e}"
  },
  {
   "id": "0AD0F4",
@@ -424,9 +424,9 @@
   "jp": "「ん？　このメッセージを見ているという事は、{n}まだ、このゲームを投げ捨てていないという事か」{e}",
   "max": 95,
   "box": "elder_dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "\"Hm? If you are seeing this message, you{n}have yet to throw this game across the room.\"{e}"
  },
  {
   "id": "0AD154",
@@ -437,9 +437,9 @@
   "jp": "「・・・・・・よく頑張るなァ。お前」{e}",
   "max": 39,
   "box": "elder_dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "\"......You really do stick at it, don't you?\"{e}"
  },
  {
   "id": "0AD17C",
@@ -450,9 +450,9 @@
   "jp": "「まぁ、生き返る為、精進せよ。{n}では、さらばじゃー・・・・・・・・」{e}",
   "max": 71,
   "box": "elder_dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "\"Now then. Strive on, if you wish to{n}live again. And so, farewell........\"{e}"
  },
  {
   "id": "0AD1C4",
@@ -463,9 +463,9 @@
   "jp": "「話を３４４度くらいかえるが{n}やっと、次で最後だな・・・」{e}",
   "max": 59,
   "box": "elder_dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "\"To turn this conversation about 344 degrees:{n}the next one is the last, at long last...\"{e}"
  },
  {
   "id": "0AD200",
@@ -476,9 +476,9 @@
   "jp": "「まだ、飽きてないか？」{e}",
   "max": 27,
   "box": "elder_dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "\"Not bored yet, are you?\"{e}"
  },
  {
   "id": "0AD21C",
@@ -489,9 +489,9 @@
   "jp": "「私は・・・・・・・・・飽きた」{e}",
   "max": 35,
   "box": "elder_dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "\"Because I.........am bored.\"{e}"
  },
  {
   "id": "0AD240",
@@ -502,9 +502,9 @@
   "jp": "「・・・・・・他のゲームを買えば良かったのにな」{e}",
   "max": 51,
   "box": "elder_dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "\"......You should have bought some other game.\"{e}"
  },
  {
   "id": "0AD274",
@@ -515,9 +515,9 @@
   "jp": "「・・・・・・後悔しているだろ？」{e}",
   "max": 35,
   "box": "elder_dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "\"......You regret it, don't you?\"{e}"
  },
  {
   "id": "0AD298",
@@ -528,9 +528,9 @@
   "jp": "「同情する」{e}",
   "max": 15,
   "box": "elder_dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "\"You have my sympathy.\"{e}"
  },
  {
   "id": "0AD2A8",
@@ -541,9 +541,9 @@
   "jp": "「そして３６０度話を変えるが・・・・・・{n}まぁ、３６０度だから話は変わらないってことだが」{e}",
   "max": 91,
   "box": "elder_dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "\"And now, to turn this conversation 360 degrees......{n}Well, that is a full circle, so nothing changes.\"{e}"
  },
  {
   "id": "0AD304",
@@ -555,9 +555,9 @@
   "jp": "「{p}よ、{n}とうとう最後のダンジョンをクリアしおったか」{e}",
   "max": 55,
   "box": "elder_dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "\"{p}! So you have cleared the{n}Final Dungeon at long last.\"{e}"
  },
  {
   "id": "0AD33C",
@@ -569,9 +569,9 @@
   "jp": "「まさか、ここまで無駄な労力を使ってくれるとは{n}思わなかったぞ」{e}",
   "max": 67,
   "box": "elder_dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "\"I never dreamed you would waste this much effort for our sake.\"{e}"
  },
  {
   "id": "0AD380",
@@ -582,9 +582,9 @@
   "jp": "「しかし、これをクリアするとは・・・」{e}",
   "max": 39,
   "box": "elder_dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "\"But to think you actually cleared it...\"{e}"
  },
  {
   "id": "0AD3A8",
@@ -595,9 +595,9 @@
   "jp": "「ホントに暇人だなぁ・・・。おまえ」{e}",
   "max": 39,
   "box": "elder_dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "\"You really do have too much time on your hands...\"{e}"
  },
  {
   "id": "0AD3D0",
@@ -608,9 +608,9 @@
   "jp": "「いや、でもホントにクリアしてくれてありがと。{n}スタッフ一同感謝しているぞ」{e}",
   "max": 79,
   "box": "elder_dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "\"No, but truly, thank you for clearing{n}it. The whole staff is grateful.\"{e}"
  },
  {
   "id": "0AD420",
@@ -621,9 +621,9 @@
   "jp": "「そして、最後の褒美じゃ。{n}マテリアルプレートも受け取るがよい」{e}",
   "max": 67,
   "box": "elder_dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "\"And now, your final reward. Take this Material Plate as well.\"{e}"
  },
  {
   "id": "0AD464",
@@ -634,9 +634,9 @@
   "jp": "「そして、もう一つの褒美・・・。{n}おまえをいま一度、生き返らせてやろうぞ」{e}",
   "max": 75,
   "box": "elder_dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "\"And one more reward... I shall bring you back to life.\"{e}"
  },
  {
   "id": "0AD4B0",
@@ -647,9 +647,9 @@
   "jp": "「だが、おまえが前に現世で生きてきた記憶、{n}そしてこの世界にいた記憶も消えてしまう」{e}",
   "max": 87,
   "box": "elder_dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "\"However, all memory of the life you led before,{n}and of your time in this world, will fade.\"{e}"
  },
  {
   "id": "0AD508",
@@ -660,9 +660,9 @@
   "jp": "「いままで行ってきた悪しき心を忘れ、{n}また新たな人生を過ごすがよい」{e}",
   "max": 71,
   "box": "elder_dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "\"Forget the wicked heart that drove{n}you until now, and live a new life.\"{e}"
  },
  {
   "id": "0AD550",
@@ -673,9 +673,9 @@
   "jp": "「いや、ホントにクリアしてくれてありがと」{e}",
   "max": 43,
   "box": "elder_dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "\"No, but truly, thank you for clearing it.\"{e}"
  },
  {
   "id": "0AD57C",
@@ -686,9 +686,9 @@
   "jp": "「{p}よ、{n}{s}のダンジョンをクリアじゃ」{e}",
   "max": 39,
   "box": "elder_dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "\"{p}! You have cleared the {s} Dungeon.\"{e}"
  },
  {
   "id": "0AD5A4",
@@ -699,9 +699,9 @@
   "jp": "「では、さらばじゃー・・・・・・・・」{e}",
   "max": 39,
   "box": "elder_dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "\"And so, farewell........\"{e}"
  },
  {
   "id": "0AD5CC",
@@ -712,9 +712,9 @@
   "jp": "「ん？　もう一度、生きかえりたいだと？」{e}",
   "max": 43,
   "box": "elder_dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "\"Hm? You want to come back to life again?\"{e}"
  },
  {
   "id": "0AD5F8",
@@ -725,9 +725,9 @@
   "jp": "「バカモノメが！　そう何度も容易く生きかえったら、{n}倫理的に問題があるだろうが！」{e}",
   "max": 83,
   "box": "elder_dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "\"You fool! If people came back to life that easily,{n}over and over, it would be an ethical nightmare!\"{e}"
  },
  {
   "id": "0AD64C",
@@ -738,9 +738,9 @@
   "jp": "「・・・というわけでだ。{n}お前は一生、ここでさまよっているがよい！」{e}",
   "max": 71,
   "box": "elder_dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "\"...And so, you can wander around{n}in here for the rest of your days!\"{e}"
  },
  {
   "id": "0AD694",
@@ -751,9 +751,9 @@
   "jp": "「己が作ったダンジョンは満足したか？{n}それとも不満足か？」{e}",
   "max": 59,
   "box": "elder_dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "\"Are you satisfied with the dungeon you built? Or are you not?\"{e}"
  },
  {
   "id": "0AD6D0",
@@ -764,9 +764,9 @@
   "jp": "「それとも、他のゲームを遊びたくなったか？」{e}",
   "max": 47,
   "box": "elder_dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "\"Or do you feel like playing some other game now?\"{e}"
  },
  {
   "id": "0AD700",
@@ -777,9 +777,9 @@
   "jp": "「どちらにせよ、さらなる難関な己のダンジョンを{n}作成すべく頑張るのじゃ」{e}",
   "max": 75,
   "box": "elder_dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "\"Either way, work hard at building an even more brutal My Dungeon.\"{e}"
  },
  {
   "id": "0AD74C",
@@ -790,9 +790,9 @@
   "jp": "「よくぞ、ここまでたどり着いた」{e}",
   "max": 35,
   "box": "elder_dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "\"You have done well to make it this far.\"{e}"
  },
  {
   "id": "0AD770",
@@ -803,9 +803,9 @@
   "jp": "「お前は、勝ったのだ。奴に勝っだ。{n}暇なぶん、お前が勝ったのじゃ！」{e}",
   "max": 71,
   "box": "elder_dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "\"You won. You beat your rival. You had{n}more time to waste, and so you won!\"{e}"
  },
  {
   "id": "0AD7B8",
@@ -816,9 +816,9 @@
   "jp": "「己に自信を持て！　ダンジョンと共に己を磨け！{n}暇な時間を持て余せ！」{e}",
   "max": 71,
   "box": "elder_dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "\"Believe in yourself! Polish yourself as you{n}polish your dungeon! Revel in your spare time!\"{e}"
  },
  {
   "id": "0AD800",
@@ -829,8 +829,8 @@
   "jp": "「・・・以上。さらなる高みを目指すがよい。{n}では、さらばじゃ～・・・・・・」{e}",
   "max": 79,
   "box": "elder_dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "\"...That is all. Aim for ever greater{n}heights. And so, farewell......\"{e}"
  }
 ]

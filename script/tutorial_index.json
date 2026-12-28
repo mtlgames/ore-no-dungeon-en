@@ -8,9 +8,9 @@
   "jp": "基本戦闘について",
   "max": 19,
   "box": "tutorial_index",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Combat Basics"
  },
  {
   "id": "0B1258",
@@ -21,9 +21,9 @@
   "jp": "ニオイについて",
   "max": 15,
   "box": "tutorial_index",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Smell"
  },
  {
   "id": "0B1268",
@@ -34,9 +34,9 @@
   "jp": "トラップについて",
   "max": 19,
   "box": "tutorial_index",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Traps"
  },
  {
   "id": "0B127C",
@@ -47,9 +47,9 @@
   "jp": "吸い込みについて",
   "max": 19,
   "box": "tutorial_index",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Inhaling"
  },
  {
   "id": "0B1290",
@@ -60,9 +60,9 @@
   "jp": "吐き出しについて",
   "max": 19,
   "box": "tutorial_index",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Spitting"
  },
  {
   "id": "0B12A4",
@@ -73,9 +73,9 @@
   "jp": "合成について",
   "max": 15,
   "box": "tutorial_index",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Combining"
  },
  {
   "id": "0B12B4",
@@ -86,9 +86,9 @@
   "jp": "己のダンジョンについて",
   "max": 23,
   "box": "tutorial_index",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "My Dungeon"
  },
  {
   "id": "0B12CC",
@@ -99,9 +99,9 @@
   "jp": "石碑について",
   "max": 15,
   "box": "tutorial_index",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Tablets"
  },
  {
   "id": "0B12DC",
@@ -112,9 +112,9 @@
   "jp": "－基本戦闘１－　戦闘概要",
   "max": 27,
   "box": "tutorial_index",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "- Combat Basics 1 -  Overview"
  },
  {
   "id": "0B12F8",
@@ -125,9 +125,9 @@
   "jp": "－基本戦闘２－　三すくみの戦闘",
   "max": 31,
   "box": "tutorial_index",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "- Combat Basics 2 -  Three-Way Combat"
  },
  {
   "id": "0B1318",
@@ -138,9 +138,9 @@
   "jp": "－基本戦闘３－　三すくみの説明",
   "max": 31,
   "box": "tutorial_index",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "- Combat Basics 3 -  Three-Way Rules"
  },
  {
   "id": "0B1338",
@@ -151,9 +151,9 @@
   "jp": "－基本戦闘４－　攻撃",
   "max": 23,
   "box": "tutorial_index",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "- Combat Basics 4 -  Attack"
  },
  {
   "id": "0B1350",
@@ -164,9 +164,9 @@
   "jp": "－基本戦闘５－　防御",
   "max": 23,
   "box": "tutorial_index",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "- Combat Basics 5 -  Guard"
  },
  {
   "id": "0B1368",
@@ -177,9 +177,9 @@
   "jp": "－基本戦闘６－　耐久度",
   "max": 23,
   "box": "tutorial_index",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "- Combat Basics 6 -  Durability"
  },
  {
   "id": "0B1380",
@@ -190,9 +190,9 @@
   "jp": "－基本戦闘７－　アイテム",
   "max": 27,
   "box": "tutorial_index",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "- Combat Basics 7 -  Items"
  },
  {
   "id": "0B139C",
@@ -203,9 +203,9 @@
   "jp": "－ニオイ１－　ニオイ",
   "max": 23,
   "box": "tutorial_index",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "- Smell 1 -  Smell"
  },
  {
   "id": "0B13B4",
@@ -216,9 +216,9 @@
   "jp": "－ニオイ２－　ニオイの影響",
   "max": 27,
   "box": "tutorial_index",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "- Smell 2 -  The Influence of Smell"
  },
  {
   "id": "0B13D0",
@@ -229,9 +229,9 @@
   "jp": "－ニオイ３－　ニオイを消す",
   "max": 27,
   "box": "tutorial_index",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "- Smell 3 -  Removing Smell"
  },
  {
   "id": "0B13EC",
@@ -242,9 +242,9 @@
   "jp": "－トラップ１－　トラップの種類",
   "max": 31,
   "box": "tutorial_index",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "- Traps 1 -  Kinds of Traps"
  },
  {
   "id": "0B140C",
@@ -255,9 +255,9 @@
   "jp": "－トラップ２－　トラップルーレット",
   "max": 35,
   "box": "tutorial_index",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "- Traps 2 -  Trap Roulette"
  },
  {
   "id": "0B1430",
@@ -268,9 +268,9 @@
   "jp": "－トラップ３－　トラップの破壊",
   "max": 31,
   "box": "tutorial_index",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "- Traps 3 -  Breaking Traps"
  },
  {
   "id": "0B1450",
@@ -281,9 +281,9 @@
   "jp": "－吸い込み１－　吸い込み",
   "max": 27,
   "box": "tutorial_index",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "- Inhaling 1 -  Inhaling"
  },
  {
   "id": "0B146C",
@@ -294,9 +294,9 @@
   "jp": "－吸い込み２－　吸い込めるもの",
   "max": 31,
   "box": "tutorial_index",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "- Inhaling 2 -  What You Can Inhale"
  },
  {
   "id": "0B148C",
@@ -307,9 +307,9 @@
   "jp": "－吸い込み３－　吸い込みと重量",
   "max": 31,
   "box": "tutorial_index",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "- Inhaling 3 -  Inhaling and Weight"
  },
  {
   "id": "0B14AC",
@@ -320,9 +320,9 @@
   "jp": "－吸い込み４－　吸い込みの中断",
   "max": 31,
   "box": "tutorial_index",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "- Inhaling 4 -  Interrupted Inhaling"
  },
  {
   "id": "0B14CC",
@@ -333,9 +333,9 @@
   "jp": "－吐き出し１－　吐き出し",
   "max": 27,
   "box": "tutorial_index",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "- Spitting 1 -  Spitting"
  },
  {
   "id": "0B14E8",
@@ -346,9 +346,9 @@
   "jp": "－吐き出し２－　モンスターを吐き出す",
   "max": 39,
   "box": "tutorial_index",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "- Spitting 2 -  Spitting Out Monsters"
  },
  {
   "id": "0B1510",
@@ -359,9 +359,9 @@
   "jp": "－吐き出し３－　トラップを吐き出す",
   "max": 35,
   "box": "tutorial_index",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "- Spitting 3 -  Spitting Out Traps"
  },
  {
   "id": "0B1534",
@@ -372,9 +372,9 @@
   "jp": "－吐き出し４－　アイテムを吐き出す",
   "max": 35,
   "box": "tutorial_index",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "- Spitting 4 -  Spitting Out Items"
  },
  {
   "id": "0B1558",
@@ -385,9 +385,9 @@
   "jp": "－吐き出し５－　魔法を吐き出す",
   "max": 31,
   "box": "tutorial_index",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "- Spitting 5 -  Spitting Out Magic"
  },
  {
   "id": "0B1578",
@@ -398,9 +398,9 @@
   "jp": "－合成１－　アイテムの合成",
   "max": 27,
   "box": "tutorial_index",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "- Combining 1 -  Combining Items"
  },
  {
   "id": "0B1594",
@@ -411,9 +411,9 @@
   "jp": "－合成２－　マテリアルの合成",
   "max": 31,
   "box": "tutorial_index",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "- Combining 2 -  Combining Materials"
  },
  {
   "id": "0B15B4",
@@ -424,9 +424,9 @@
   "jp": "－合成３－　合成できるマテリアル",
   "max": 35,
   "box": "tutorial_index",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "- Combining 3 -  Available Materials"
  },
  {
   "id": "0B15D8",
@@ -437,9 +437,9 @@
   "jp": "－合成４－　合成・例",
   "max": 23,
   "box": "tutorial_index",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "- Combining 4 -  Sample Combinations"
  },
  {
   "id": "0B15F0",
@@ -450,9 +450,9 @@
   "jp": "－己のダンジョン１－　ダンジョン生成",
   "max": 39,
   "box": "tutorial_index",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "- My Dungeon 1 -  Building a Dungeon"
  },
  {
   "id": "0B1618",
@@ -463,9 +463,9 @@
   "jp": "－己のダンジョン２－　マテリアル１",
   "max": 35,
   "box": "tutorial_index",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "- My Dungeon 2 -  Materials 1"
  },
  {
   "id": "0B163C",
@@ -476,9 +476,9 @@
   "jp": "－己のダンジョン３－　マテリアル２",
   "max": 35,
   "box": "tutorial_index",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "- My Dungeon 3 -  Materials 2"
  },
  {
   "id": "0B1660",
@@ -489,9 +489,9 @@
   "jp": "－己のダンジョン４－　マテリアル３",
   "max": 35,
   "box": "tutorial_index",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "- My Dungeon 4 -  Materials 3"
  },
  {
   "id": "0B1684",
@@ -502,8 +502,8 @@
   "jp": "－石碑－　石碑の謎解き",
   "max": 23,
   "box": "tutorial_index",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "- Tablets -  Tablet Riddles"
  }
 ]

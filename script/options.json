@@ -10,9 +10,9 @@
   "jp": "ＯＮ",
   "max": 7,
   "box": "options",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "ON"
  },
  {
   "id": "090028",
@@ -25,9 +25,9 @@
   "jp": "／",
   "max": 3,
   "box": "options",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "/"
  },
  {
   "id": "09002C",
@@ -40,9 +40,9 @@
   "jp": "ＯＦＦ",
   "max": 7,
   "box": "options",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "OFF"
  },
  {
   "id": "090034",
@@ -53,9 +53,9 @@
   "jp": "決定",
   "max": 7,
   "box": "options",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "OK"
  },
  {
   "id": "09003C",

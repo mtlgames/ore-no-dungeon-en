@@ -47,8 +47,8 @@
   "jp": "決定　　キャンセル",
   "max": 19,
   "box": "item_prompt",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "OK      Back"
  }
 ]

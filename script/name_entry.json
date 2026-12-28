@@ -11,9 +11,9 @@
   "jp": "カナ",
   "max": 7,
   "box": "name_entry",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Kata"
  },
  {
   "id": "08E830",
@@ -27,9 +27,9 @@
   "jp": "かな",
   "max": 7,
   "box": "name_entry",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Hira"
  },
  {
   "id": "08E838",
@@ -43,9 +43,9 @@
   "jp": "名前を入力してください",
   "max": 23,
   "box": "name_entry",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Please enter your name"
  },
  {
   "id": "08E850",
@@ -59,9 +59,9 @@
   "jp": "名前決定",
   "max": 11,
   "box": "name_entry",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Done"
  },
  {
   "id": "08E85C",
@@ -75,9 +75,9 @@
   "jp": "決定",
   "max": 7,
   "box": "name_entry",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Enter"
  },
  {
   "id": "08E864",
@@ -91,9 +91,9 @@
   "jp": "戻る",
   "max": 7,
   "box": "name_entry",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Back"
  },
  {
   "id": "08E86C",

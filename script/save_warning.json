@@ -11,9 +11,9 @@
   "jp": "\"メモリースティック デュオ\"が入っていません。{lf}このゲームのデータをセーブするには、{lf}300KB以上の空き容量が必要です。{lf}このまま進めますか？{lf}",
   "max": 139,
   "box": "save_warning",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "No Memory Stick Duo inserted.{lf}You need at least 300KB of{lf}free space to save this game.{lf}Continue anyway?{lf}"
  },
  {
   "id": "08E424",
@@ -27,9 +27,9 @@
   "jp": "ロードに失敗しました。{lf}\"メモリースティック デュオ\"が抜かれました。{lf}このゲームのデータをセーブするには、{lf}300KB以上の空き容量が必要です。{lf}このまま進めますか？{lf}",
   "max": 159,
   "box": "save_warning",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Loading failed.{lf}The Memory Stick Duo was{lf}removed. You need at least{lf}300KB free to save this game.{lf}Continue anyway?{lf}"
  },
  {
   "id": "08E4C4",
@@ -43,9 +43,9 @@
   "jp": "\"メモリースティック デュオ\"の{lf}空き容量が不足しています。{lf}このゲームのデータをセーブするには、{lf}300KB以上の空き容量が必要です。{lf}このまま進めますか？{lf}",
   "max": 147,
   "box": "save_warning",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "The Memory Stick Duo is too{lf}full. You need at least 300KB{lf}free to save this game.{lf}Continue anyway?{lf}"
  },
  {
   "id": "08E558",
@@ -59,9 +59,9 @@
   "jp": "ロードに失敗しました。{lf}\"メモリースティック デュオ\"の{lf}アクセスに失敗しました。{lf}このゲームのデータをセーブするには、{lf}300KB以上の空き容量が必要です。{lf}このまま進めますか？{lf}",
   "max": 171,
   "box": "save_warning",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Loading failed.{lf}Can't access the Memory Stick{lf}Duo. You need at least 300KB{lf}free to save this game.{lf}Continue anyway?{lf}"
  },
  {
   "id": "08E604",
@@ -75,9 +75,9 @@
   "jp": "ロードに失敗しました。{lf}データが壊れています。{lf}このゲームのデータをセーブするには、{lf}300KB以上の空き容量が必要です。{lf}このまま進めますか？{lf}",
   "max": 139,
   "box": "save_warning",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Loading failed.{lf}The data is corrupted.{lf}You need at least 300KB of{lf}free space to save this game.{lf}Continue anyway?{lf}"
  },
  {
   "id": "08E690",

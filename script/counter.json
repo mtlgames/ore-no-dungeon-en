@@ -11,9 +11,9 @@
   "jp": "個",
   "max": 3,
   "box": "counter",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "pcs"
  },
  {
   "id": "08F190",
@@ -27,9 +27,9 @@
   "jp": "階",
   "max": 3,
   "box": "counter",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "F"
  },
  {
   "id": "08F194",
@@ -43,8 +43,8 @@
   "jp": "回",
   "max": 3,
   "box": "counter",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "x"
  }
 ]

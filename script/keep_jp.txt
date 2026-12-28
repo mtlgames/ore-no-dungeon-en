@@ -1,0 +1,2 @@
+# id reason
+08F010 CLIMAX in full-width Latin: the name entry edits names two bytes at a time

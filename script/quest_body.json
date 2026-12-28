@@ -7,9 +7,9 @@
   "jp": "なし{e}",
   "max": 255,
   "box": "quest_body",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "None{e}"
  },
  {
   "id": "0BC8B8",
@@ -19,9 +19,9 @@
   "jp": "せっけんを切らしていてな。{n}３日間体を洗っていないんだ。{n}体を洗いたいから《せっけん》を{n}持ってきてくれ。{e}",
   "max": 255,
   "box": "quest_body",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "I'm out of soap and haven't washed{n}for three days. I want to get clean,{n}so bring me some [Soap].{e}"
  },
  {
   "id": "0BCA1C",
@@ -31,9 +31,9 @@
   "jp": "今日の３時のおやつがなくて{n}お腹が空いているんだ。{n}《回復まん》を持ってきてくれ。{e}",
   "max": 255,
   "box": "quest_body",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "There's nothing for my three o'clock{n}snack today, and I'm hungry. Bring{n}me a [Healing Bun].{e}"
  },
  {
   "id": "0BCB80",
@@ -43,9 +43,9 @@
   "jp": "毒きのこを食べてお腹の調子が{n}悪いんだ。毒を消したいから{n}《解毒まん》を持ってきてくれ。{e}",
   "max": 255,
   "box": "quest_body",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "I ate a poisonous mushroom and my{n}stomach's acting up. I need to get{n}the poison out, so bring me an{n}[Antidote Bun].{e}"
  },
  {
   "id": "0BCCE4",
@@ -55,9 +55,9 @@
   "jp": "《世界で一番おいしい毒きのこ》{n}を食べたくてな。毒におかされない{n}ために《無毒まん》を持って{n}きてくれ。{e}",
   "max": 255,
   "box": "quest_body",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "I want to eat [the tastiest{n}poisonous mushroom in the world].{n}Bring me a [Poison-Proof Bun] so the{n}poison can't touch me.{e}"
  },
  {
   "id": "0BCE48",
@@ -67,9 +67,9 @@
   "jp": "最近は物騒だから自分の身は自分で{n}守ろうと思っているんだ。{n}護身用に《ダイナマイト》を持って{n}きてくれ。{e}",
   "max": 255,
   "box": "quest_body",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Times are dangerous, so I mean to{n}look after myself. Bring me some{n}[Dynamite] for self-defense.{e}"
  },
  {
   "id": "0BCFAC",
@@ -79,9 +79,9 @@
   "jp": "街で財布を落としてしまったんだ。{n}財布を見つけるのに《どろぼう目玉》{n}を持ってきてくれ。{e}",
   "max": 255,
   "box": "quest_body",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "I dropped my wallet somewhere in{n}town. Bring me a [Thief's Eyeball]{n}so I can find it.{e}"
  },
  {
   "id": "0BD110",
@@ -91,9 +91,9 @@
   "jp": "最近、日に日に暑くなってるから{n}カキ氷を作りたいんだ。{n}《アイス玉》を持ってきてくれ。{e}",
   "max": 255,
   "box": "quest_body",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "It's getting hotter every day, so I{n}want to make shaved ice. Bring me an{n}[Ice Orb].{e}"
  },
  {
   "id": "0BD274",
@@ -103,9 +103,9 @@
   "jp": "家の暖炉が壊れてしまって{n}凍え死にそうなんだ。{n}《ファイア玉》を持ってきてくれ。{e}",
   "max": 255,
   "box": "quest_body",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "The fireplace at home is broken and{n}I'm about to freeze to death. Bring{n}me a [Fire Orb].{e}"
  },
  {
   "id": "0BD3D8",
@@ -115,9 +115,9 @@
   "jp": "何十年も住んできた家でガタが{n}きて、扉が壊れてしまったんだ。{n}代用で《ここでも扉》を持ってきて{n}くれ。{e}",
   "max": 255,
   "box": "quest_body",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "I've lived in this house for{n}decades. It's falling apart, and now{n}the door has broken. Bring me a{n}[Right-Here Door] to use instead.{e}"
  },
  {
   "id": "0BD53C",
@@ -127,9 +127,9 @@
   "jp": "最近、階段から落ちたり、お金を{n}なくしたりして運が悪いんだ、{n}《ラッキーらっきょう》を{n}持ってきてくれ。{e}",
   "max": 255,
   "box": "quest_body",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "I've been falling down stairs,{n}losing money... My luck is awful{n}lately. Bring me a [Lucky Leek].{e}"
  },
  {
   "id": "0BD6A0",
@@ -139,9 +139,9 @@
   "jp": "最近、手品の練習をしているのだが、{n}上手くいかないんだ。{n}練習用に《アンシンマジック》を{n}持ってきてくれ。{e}",
   "max": 255,
   "box": "quest_body",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "I've been practicing magic tricks,{n}but they never work. Bring me some{n}[Worry-Free Magic] to practice with.{e}"
  },
  {
   "id": "0BD804",
@@ -151,9 +151,9 @@
   "jp": "行きたいところがあるんだが、{n}その道が分からないんだ。{n}《マヨワズマップ》を持ってきて{n}くれ。{e}",
   "max": 255,
   "box": "quest_body",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "There's somewhere I want to go, but{n}I don't know the way. Bring me a{n}[Never-Lost Map].{e}"
  },
  {
   "id": "0BD968",
@@ -163,9 +163,9 @@
   "jp": "最近、太った気がするんだ。{n}美しい体にするために{n}《タウリンまん》を持ってきて{n}くれ。{e}",
   "max": 255,
   "box": "quest_body",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "I think I've put on weight lately.{n}Bring me a [Taurine Bun] so I can{n}have a beautiful body.{e}"
  },
  {
   "id": "0BDACC",
@@ -175,9 +175,9 @@
   "jp": "今日は私の誕生日なんだ。{n}《エメラルドの指輪》が欲しいから{n}持ってきてくれ。{e}",
   "max": 255,
   "box": "quest_body",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Today is my birthday. I want an{n}[Emerald Ring], so bring me one.{e}"
  },
  {
   "id": "0BDC30",
@@ -187,9 +187,9 @@
   "jp": "泥棒対策に罠を仕掛けたんだが、{n}仕掛けた場所を忘れたんだ。{n}危ないから《トラップな瞳》を{n}持ってきてくれ。{e}",
   "max": 255,
   "box": "quest_body",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "I set some traps against burglars,{n}but I forgot where I put them. It's{n}not safe, so bring me the [Eyes for{n}Traps].{e}"
  },
  {
   "id": "0BDD94",
@@ -199,9 +199,9 @@
   "jp": "アタシの一番の大好物は{n}《デラ回復まん》なんだ。{n}久しぶりに食べたいから{n}《デラ回復まん》を持ってきて{n}くれ。{e}",
   "max": 255,
   "box": "quest_body",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "My favorite food of all is the{n}[Deluxe Healing Bun]. It's been too{n}long since I had one, so bring me a{n}[Deluxe Healing Bun].{e}"
  },
  {
   "id": "0BDEF8",
@@ -211,9 +211,9 @@
   "jp": "最近、年のせいか鍛えても強く{n}ならないんだ。{n}飲めば強くなれるという{n}《レベルアップの元》を持ってきて{n}くれ。{e}",
   "max": 255,
   "box": "quest_body",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "It must be my age, but training{n}doesn't make me stronger anymore.{n}Bring me the [Level-Up Tonic] they{n}say gives you strength when you{n}drink it.{e}"
  },
  {
   "id": "0BE05C",
@@ -223,9 +223,9 @@
   "jp": "美しい顔には美しい指輪をと{n}思うんだ。{n}私のために《究極のダイヤ》を{n}持ってきてくれ。{e}",
   "max": 255,
   "box": "quest_body",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "I say a beautiful face deserves a{n}beautiful ring. Bring me the{n}[Ultimate Diamond], just for me.{e}"
  },
  {
   "id": "0BE1C0",
@@ -235,9 +235,9 @@
   "jp": "香水をつけてさらに魅力を{n}高めたいんだ。{n}《高級香水》を持ってきてくれ。{e}",
   "max": 255,
   "box": "quest_body",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "I want to wear perfume and be even{n}more charming. Bring me some [Luxury{n}Perfume].{e}"
  },
  {
   "id": "0BE324",
@@ -247,9 +247,9 @@
   "jp": "ゴミを捨てるのを忘れて、{n}部屋からくさいニオイがするんだ。{n}ニオイ消しに《デオドラント》を{n}持ってきてくれ。{e}",
   "max": 255,
   "box": "quest_body",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "I forgot to take out the trash, and{n}now my room stinks. Bring me some{n}[Deodorant] to kill the smell.{e}"
  },
  {
   "id": "0BE488",
@@ -259,9 +259,9 @@
   "jp": "どれでもいいから《宝箱を１００回》{n}開けてきてくれ。{e}",
   "max": 255,
   "box": "quest_body",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Go and open [100 chests]. Any chests{n}will do.{e}"
  },
  {
   "id": "0BE5EC",
@@ -271,9 +271,9 @@
   "jp": "ダンジョン探索の超初級編だ。{n}《ダンジョン５階》まで行って{n}来てくれ。{e}",
   "max": 255,
   "box": "quest_body",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Dungeon searching for total{n}beginners. Go down to [floor 5 of a{n}dungeon] and come back.{e}"
  },
  {
   "id": "0BE750",
@@ -283,9 +283,9 @@
   "jp": "ダンジョン探索、初級編だ。{n}《ダンジョン１０階》まで行って{n}来てくれ。{e}",
   "max": 255,
   "box": "quest_body",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Dungeon searching for beginners. Go{n}down to [floor 10 of a dungeon] and{n}come back.{e}"
  },
  {
   "id": "0BE8B4",
@@ -295,9 +295,9 @@
   "jp": "ダンジョン探索、中級編だ。{n}《ダンジョン２０階》まで行って{n}来てくれ。{e}",
   "max": 255,
   "box": "quest_body",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Dungeon searching, intermediate{n}course. Go down to [floor 20 of a{n}dungeon] and come back.{e}"
  },
  {
   "id": "0BEA18",
@@ -307,9 +307,9 @@
   "jp": "ダンジョン探索、上級編だ。{n}《ダンジョン３０階》まで行って{n}来てくれ。{e}",
   "max": 255,
   "box": "quest_body",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Dungeon searching, advanced course.{n}Go down to [floor 30 of a dungeon]{n}and come back.{e}"
  },
  {
   "id": "0BEB7C",
@@ -319,9 +319,9 @@
   "jp": "ダンジョン探索、超上級編だ。{n}《ダンジョン５０階》まで行って{n}来てくれ。{e}",
   "max": 255,
   "box": "quest_body",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Dungeon searching, expert course. Go{n}down to [floor 50 of a dungeon] and{n}come back.{e}"
  },
  {
   "id": "0BECE0",
@@ -331,9 +331,9 @@
   "jp": "ダンジョン探索、完結編だ。{n}《ダンジョン１００階》まで{n}行って来てくれ。{e}",
   "max": 255,
   "box": "quest_body",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Dungeon searching, the final{n}chapter. Go down to [floor 100 of a{n}dungeon] and come back.{e}"
  },
  {
   "id": "0BEE44",
@@ -343,9 +343,9 @@
   "jp": "街中にスライムが大量発生して{n}いるんだ。{n}《スライムを５匹》{n}倒してくれ。{e}",
   "max": 255,
   "box": "quest_body",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "There's been a huge outbreak of{n}Slimes all over town. Defeat [5{n}Slimes].{e}"
  },
  {
   "id": "0BEFA8",
@@ -355,9 +355,9 @@
   "jp": "オークの軍隊が群れをなして、{n}街中を荒らしているんだ。{n}《オークを５匹》倒してくれ。{e}",
   "max": 255,
   "box": "quest_body",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "An army of Orcs has banded together{n}and is tearing up the town. Defeat{n}[5 Orcs].{e}"
  },
  {
   "id": "0BF10C",
@@ -367,9 +367,9 @@
   "jp": "マリガエルの鳴き声がうるさくて{n}眠れないんだ。{n}《マリガエル》を{n}倒してくれ。{e}",
   "max": 255,
   "box": "quest_body",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "The croaking of a Ball Frog is so{n}loud I can't sleep. Defeat the [Ball{n}Frog].{e}"
  },
  {
   "id": "0BF270",
@@ -379,9 +379,9 @@
   "jp": "スライムが大量発生しているんだが、{n}レッドスライムが原因なんだ。{n}発生を防ぐために《レッドスライム》{n}を倒してくれ。{e}",
   "max": 255,
   "box": "quest_body",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Slimes are breaking out everywhere,{n}and a Red Slime is behind it. Defeat{n}the [Red Slime] to put a stop to it.{e}"
  },
  {
   "id": "0BF3D4",
@@ -391,9 +391,9 @@
   "jp": "バンパイアに血を抜き取られて{n}貧血気味なんだ。{n}血を取り戻すために《バンパイア》を{n}倒してくれ。{e}",
   "max": 255,
   "box": "quest_body",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "A Vampire drained my blood and left{n}me anemic. Defeat the [Vampire] so I{n}can get my blood back.{e}"
  },
  {
   "id": "0BF538",
@@ -403,9 +403,9 @@
   "jp": "モンスターに悪い信仰を説く{n}鋼の女神像がいるんだ。{n}《鋼の女神像》を倒してくれ。{e}",
   "max": 255,
   "box": "quest_body",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "There's a Steel Goddess preaching an{n}evil faith to the monsters. Defeat{n}the [Steel Goddess].{e}"
  },
  {
   "id": "0BF69C",
@@ -415,9 +415,9 @@
   "jp": "私の美しさに嫉妬する魔女がいてな。{n}嫌がらせを受けるから《ウィッチ》を{n}倒してくれ。{e}",
   "max": 255,
   "box": "quest_body",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "There's a witch who envies my{n}beauty. She keeps harassing me, so{n}defeat the [Witch].{e}"
  },
  {
   "id": "0BF800",
@@ -427,9 +427,9 @@
   "jp": "最近、悪夢を見てうなされて{n}しまうんだ。{n}《サッキュバスを５匹》倒してくれ。{e}",
   "max": 255,
   "box": "quest_body",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "I keep having nightmares that make{n}me moan in my sleep. Defeat [5{n}Succubus demons].{e}"
  },
  {
   "id": "0BF964",
@@ -439,9 +439,9 @@
   "jp": "スカラベマミーの体臭が外まで{n}臭うんだ。《スカラベマミーを{n}５匹》倒してくれ。{e}",
   "max": 255,
   "box": "quest_body",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "The body odor of the Scarab Mummy{n}pack reaches all the way outside.{n}Defeat [5 of the Scarab Mummy pack].{e}"
  },
  {
   "id": "0BFAC8",
@@ -451,9 +451,9 @@
   "jp": "街で大火事が起きたんだが、{n}原因はレッドドラゴンみたい{n}なんだ。《レッドドラゴンを３匹》{n}倒してくれ。{e}",
   "max": 255,
   "box": "quest_body",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "There was a great fire in town, and{n}it seems a Red Dragon was the cause.{n}Defeat [3 Red Dragons].{e}"
  },
  {
   "id": "0BFC2C",
@@ -463,9 +463,9 @@
   "jp": "オークが軍隊を作り出し{n}地上を占領する計画を{n}立てている。{n}《オーク大将軍を５匹》倒してくれ。{e}",
   "max": 255,
   "box": "quest_body",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "The Orcs are raising an army and{n}planning to take over the surface.{n}Defeat [5 Orc Warlords].{e}"
  },
  {
   "id": "0BFD90",
@@ -475,9 +475,9 @@
   "jp": "夜な夜な鎧魂がさまよっている{n}らしいんだ。{n}怖いから《竜神の鎧魂を５匹》{n}倒してくれ。{e}",
   "max": 255,
   "box": "quest_body",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "They say suits of living armor{n}wander around night after night. I'm{n}scared, so defeat [5 Dragon God{n}Armors].{e}"
  },
  {
   "id": "0BFEF4",
@@ -487,9 +487,9 @@
   "jp": "べろんちょの姿が気持ち悪くて{n}見たくないんだ。《べろんちょを{n}５匹》倒してくれ。{e}",
   "max": 255,
   "box": "quest_body",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "A Beroncho is so disgusting that I{n}can't stand to look at one. Defeat{n}[5 Beronchos].{e}"
  },
  {
   "id": "0C0058",
@@ -499,9 +499,9 @@
   "jp": "どれでもいいからモンスターを{n}５０匹倒してきてくれ。{e}",
   "max": 255,
   "box": "quest_body",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Go and defeat 50 monsters. Any{n}monsters will do.{e}"
  },
  {
   "id": "0C01BC",
@@ -511,9 +511,9 @@
   "jp": "モンスターを倒して１０００ＧＯＬＤ{n}貯金してみてくれ。{e}",
   "max": 255,
   "box": "quest_body",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Defeat monsters and try to save up{n}1,000 GOLD.{e}"
  },
  {
   "id": "0C0320",
@@ -523,9 +523,9 @@
   "jp": "どれでもいいからトラップに{n}１０回ひっかかってきてくれ。{e}",
   "max": 255,
   "box": "quest_body",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Go and get caught in traps 10 times.{n}Any traps will do.{e}"
  },
  {
   "id": "0C0484",
@@ -535,9 +535,9 @@
   "jp": "どれでもいいからモンスターを{n}２０匹倒してくれ。{e}",
   "max": 255,
   "box": "quest_body",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Defeat 20 monsters. Any monsters{n}will do.{e}"
  },
  {
   "id": "0C05E8",
@@ -547,9 +547,9 @@
   "jp": "どれでもいいから石碑の謎を{n}１回解いてきてくれ。{e}",
   "max": 255,
   "box": "quest_body",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Go and solve 1 tablet riddle. Any{n}tablet will do.{e}"
  },
  {
   "id": "0C074C",
@@ -559,9 +559,9 @@
   "jp": "どれでもいいからアイテムを{n}１０回吐き出してくれ。{e}",
   "max": 255,
   "box": "quest_body",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Go and spit out 10 items. Any items{n}will do.{e}"
  },
  {
   "id": "0C08B0",
@@ -571,9 +571,9 @@
   "jp": "７回倒れても人は起きあがれるか？{n}見てみたいから７回気絶してくれ。{e}",
   "max": 255,
   "box": "quest_body",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Can a person get back up after{n}falling 7 times? I want to see it,{n}so pass out 7 times.{e}"
  },
  {
   "id": "0C0A14",
@@ -583,9 +583,9 @@
   "jp": "どれでもいいから石碑の謎を{n}１０回解いてきてくれ。{e}",
   "max": 255,
   "box": "quest_body",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Go and solve 10 tablet riddles. Any{n}tablets will do.{e}"
  },
  {
   "id": "0C0B78",
@@ -595,9 +595,9 @@
   "jp": "モンスターを倒して１００万ＧＯＬＤ{n}貯金してみてくれ。{e}",
   "max": 255,
   "box": "quest_body",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Defeat monsters and try to save up{n}1,000,000 GOLD.{e}"
  },
  {
   "id": "0C0CDC",
@@ -607,9 +607,9 @@
   "jp": "どれでもいいから石碑の謎を{n}２０回解いてきてくれ。{e}",
   "max": 255,
   "box": "quest_body",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Go and solve 20 tablet riddles. Any{n}tablets will do.{e}"
  },
  {
   "id": "0C0E40",
@@ -619,9 +619,9 @@
   "jp": "奴のダンジョンを{n}１回遊んできてくれ。{e}",
   "max": 255,
   "box": "quest_body",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Go and play a Rival's Dungeon once.{e}"
  },
  {
   "id": "0C0FA4",
@@ -631,9 +631,9 @@
   "jp": "どれでもいいから石碑の謎を{n}５０回解いてきてくれ。{e}",
   "max": 255,
   "box": "quest_body",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Go and solve 50 tablet riddles. Any{n}tablets will do.{e}"
  },
  {
   "id": "0C1108",
@@ -643,9 +643,9 @@
   "jp": "どれでもいいからトラップに{n}５０回ひっかかってきてくれ。{e}",
   "max": 255,
   "box": "quest_body",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Go and get caught in traps 50 times.{n}Any traps will do.{e}"
  },
  {
   "id": "0C126C",
@@ -655,9 +655,9 @@
   "jp": "どれでもいいからトラップに{n}１００回ひっかかってきてくれ。{e}",
   "max": 255,
   "box": "quest_body",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Go and get caught in traps 100{n}times. Any traps will do.{e}"
  },
  {
   "id": "0C13D0",
@@ -667,9 +667,9 @@
   "jp": "３０回倒れても人は起きあがれるか？{n}見てみたいから３０回気絶してくれ。{e}",
   "max": 255,
   "box": "quest_body",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Can a person get back up after{n}falling 30 times? I want to see it,{n}so pass out 30 times.{e}"
  },
  {
   "id": "0C1534",
@@ -679,9 +679,9 @@
   "jp": "どれでもいいから{n}１００回吐き出してきてくれ。{e}",
   "max": 255,
   "box": "quest_body",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Go and spit 100 times. Anything at{n}all will do.{e}"
  },
  {
   "id": "0C1698",
@@ -691,9 +691,9 @@
   "jp": "モンスターを倒して{n}１０万ＧＯＬＤ貯金してみてくれ。{e}",
   "max": 255,
   "box": "quest_body",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Defeat monsters and try to save up{n}100,000 GOLD.{e}"
  },
  {
   "id": "0C17FC",
@@ -703,9 +703,9 @@
   "jp": "どれでもいいからモンスターを{n}２００匹倒してくれ。{e}",
   "max": 255,
   "box": "quest_body",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Defeat 200 monsters. Any monsters{n}will do.{e}"
  },
  {
   "id": "0C1960",
@@ -715,9 +715,9 @@
   "jp": "どれでもいいからモンスターを{n}１００匹倒してくれ。{e}",
   "max": 255,
   "box": "quest_body",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Defeat 100 monsters. Any monsters{n}will do.{e}"
  },
  {
   "id": "0C1AC4",
@@ -727,8 +727,8 @@
   "jp": "モンスターを倒して１万ＧＯＬＤ{n}貯金してみてくれ。{e}",
   "max": 255,
   "box": "quest_body",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Defeat monsters and try to save up{n}10,000 GOLD.{e}"
  }
 ]

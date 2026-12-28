@@ -21,6 +21,7 @@ OUT = Path("work/qa/marker")
 ISO = Path("build/marker.iso")
 LIMITS = windows.limits()
 METADATA = {"disc_title", "save_title"}
+encode = latin.encode_script
 
 
 def rows():
@@ -81,13 +82,6 @@ def marker(r):
         n = 8
     parts = re.split(r"(\{(?:n|lf|ask|e)\})", jp.rstrip())
     return "".join(part if i % 2 else (fill(n) if part else "") for i, part in enumerate(parts))
-
-
-def encode(text):
-    controls = {c: c.encode() for c in "nadefghimpqsy"}
-    controls.update(lf=b"\n", sep=b"|", ask=b"?")
-    return b"".join(controls[part[1:-1]] if part.startswith("{")
-                    else latin.encode(part) for part in re.split(r"(\{[a-z]+\})", text) if part)
 
 
 def prepare(files):
