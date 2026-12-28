@@ -1307,7 +1307,7 @@
   "box": "messages",
   "status": "done",
   "notes": "",
-  "en": "\"Ow, ow, ow, ow... Why do I have to go through this?\"{e}"
+  "en": "\"Ow, ow, ow, ow... What did I do to deserve this?\"{e}"
  },
  {
   "id": "0ADE30",
@@ -1437,7 +1437,7 @@
   "box": "messages",
   "status": "done",
   "notes": "",
-  "en": "\"That is the trial you two must face.\"{e}"
+  "en": "\"That's the trial you two are up against.\"{e}"
  },
  {
   "id": "0AE130",
@@ -2425,7 +2425,7 @@
   "box": "messages",
   "status": "done",
   "notes": "",
-  "en": "The Smell of {p} rose by {d}!{e}"
+  "en": "{p}'s Smell rose by {d}!{e}"
  },
  {
   "id": "0B0514",
@@ -2737,7 +2737,7 @@
   "box": "messages",
   "status": "done",
   "notes": "",
-  "en": "Connect with s-san?{n}{ask}{e}"
+  "en": "Connect with this player?{n}{ask}{e}"
  },
  {
   "id": "0B08E4",

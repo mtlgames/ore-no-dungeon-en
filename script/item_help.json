@@ -2109,7 +2109,7 @@
   "box": "item_help",
   "status": "done",
   "notes": "",
-  "en": "An Influence Lv1 Material."
+  "en": "An Influence Level 1 Material."
  },
  {
   "id": "0CA2CC",
@@ -2121,7 +2121,7 @@
   "box": "item_help",
   "status": "done",
   "notes": "",
-  "en": "An Influence Lv2 Material."
+  "en": "An Influence Level 2 Material."
  },
  {
   "id": "0CA390",
@@ -2133,7 +2133,7 @@
   "box": "item_help",
   "status": "done",
   "notes": "",
-  "en": "An Influence Lv3 Material."
+  "en": "An Influence Level 3 Material."
  },
  {
   "id": "0CA454",
@@ -2145,7 +2145,7 @@
   "box": "item_help",
   "status": "done",
   "notes": "",
-  "en": "An Influence Lv4 Material."
+  "en": "An Influence Level 4 Material."
  },
  {
   "id": "0CA518",
@@ -2157,7 +2157,7 @@
   "box": "item_help",
   "status": "done",
   "notes": "",
-  "en": "An Influence Lv5 Material."
+  "en": "An Influence Level 5 Material."
  },
  {
   "id": "0CA5DC",
@@ -2169,7 +2169,7 @@
   "box": "item_help",
   "status": "done",
   "notes": "",
-  "en": "An Influence Lv6 Material."
+  "en": "An Influence Level 6 Material."
  },
  {
   "id": "0CA6A0",
@@ -2181,7 +2181,7 @@
   "box": "item_help",
   "status": "done",
   "notes": "",
-  "en": "An Influence Lv7 Material."
+  "en": "An Influence Level 7 Material."
  },
  {
   "id": "0CA764",
@@ -2193,7 +2193,7 @@
   "box": "item_help",
   "status": "done",
   "notes": "",
-  "en": "An Influence Lv8 Material."
+  "en": "An Influence Level 8 Material."
  },
  {
   "id": "0CA828",
@@ -2205,7 +2205,7 @@
   "box": "item_help",
   "status": "done",
   "notes": "",
-  "en": "An Influence Lv9 Material."
+  "en": "An Influence Level 9 Material."
  },
  {
   "id": "0CA8EC",
@@ -2217,7 +2217,7 @@
   "box": "item_help",
   "status": "done",
   "notes": "",
-  "en": "An Influence Lv10 Material."
+  "en": "An Influence Level 10 Material."
  },
  {
   "id": "0CA9B0",
@@ -2289,7 +2289,7 @@
   "box": "item_help",
   "status": "done",
   "notes": "",
-  "en": "Weapon: Sword, attack 1. No special effect. (Lv. 1)"
+  "en": "[Weapon] Level 1 sword, attack 1. No special effect."
  },
  {
   "id": "0CAE48",
@@ -2301,7 +2301,7 @@
   "box": "item_help",
   "status": "done",
   "notes": "",
-  "en": "Weapon: Sword, attack 3. No special effect. (Lv. 1)"
+  "en": "[Weapon] Level 1 sword, attack 3. No special effect."
  },
  {
   "id": "0CAF0C",
@@ -2313,7 +2313,7 @@
   "box": "item_help",
   "status": "done",
   "notes": "",
-  "en": "Weapon: Sword, attack 2. No special effect. (Lv. 1)"
+  "en": "[Weapon] Level 1 sword, attack 2. No special effect."
  },
  {
   "id": "0CAFD0",
@@ -2325,7 +2325,7 @@
   "box": "item_help",
   "status": "done",
   "notes": "",
-  "en": "Weapon: Sword, attack 6. No special effect. (Lv. 1)"
+  "en": "[Weapon] Level 1 sword, attack 6. No special effect."
  },
  {
   "id": "0CB094",
@@ -2337,7 +2337,7 @@
   "box": "item_help",
   "status": "done",
   "notes": "",
-  "en": "Weapon: Sword, attack 4. No special effect. (Lv. 1)"
+  "en": "[Weapon] Level 1 sword, attack 4. No special effect."
  },
  {
   "id": "0CB158",
@@ -2349,7 +2349,7 @@
   "box": "item_help",
   "status": "done",
   "notes": "",
-  "en": "Weapon: Sword, attack 1. No special effect. (Lv. 1)"
+  "en": "[Weapon] Level 1 sword, attack 1. No special effect."
  },
  {
   "id": "0CB21C",
@@ -2361,7 +2361,7 @@
   "box": "item_help",
   "status": "done",
   "notes": "",
-  "en": "Weapon: Sword, attack 2. No special effect. (Lv. 1)"
+  "en": "[Weapon] Level 1 sword, attack 2. No special effect."
  },
  {
   "id": "0CB2E0",
@@ -2373,7 +2373,7 @@
   "box": "item_help",
   "status": "done",
   "notes": "",
-  "en": "Weapon: Sword, attack 3. No special effect. (Lv. 1)"
+  "en": "[Weapon] Level 1 sword, attack 3. No special effect."
  },
  {
   "id": "0CB3A4",
@@ -2385,7 +2385,7 @@
   "box": "item_help",
   "status": "done",
   "notes": "",
-  "en": "Weapon: Sword, attack 7. No special effect. (Lv. 1)"
+  "en": "[Weapon] Level 1 sword, attack 7. No special effect."
  },
  {
   "id": "0CB468",
@@ -2397,7 +2397,7 @@
   "box": "item_help",
   "status": "done",
   "notes": "",
-  "en": "Weapon: Sword, attack 8. No special effect. (Lv. 1)"
+  "en": "[Weapon] Level 1 sword, attack 8. No special effect."
  },
  {
   "id": "0CB52C",
@@ -2409,7 +2409,7 @@
   "box": "item_help",
   "status": "done",
   "notes": "",
-  "en": "Weapon: Sword, attack 5. No special effect. (Lv. 1)"
+  "en": "[Weapon] Level 1 sword, attack 5. No special effect."
  },
  {
   "id": "0CB5F0",
@@ -2421,7 +2421,7 @@
   "box": "item_help",
   "status": "done",
   "notes": "",
-  "en": "Weapon: Sword, attack 10. No special effect. (Lv. 1)"
+  "en": "[Weapon] Level 1 sword, attack 10. No special effect."
  },
  {
   "id": "0CB6B4",
@@ -2433,7 +2433,7 @@
   "box": "item_help",
   "status": "done",
   "notes": "",
-  "en": "Weapon: Sword, attack 3. No special effect. (Lv. 1)"
+  "en": "[Weapon] Level 1 sword, attack 3. No special effect."
  },
  {
   "id": "0CB778",
@@ -2445,7 +2445,7 @@
   "box": "item_help",
   "status": "done",
   "notes": "",
-  "en": "Weapon: Sword, attack 4. No special effect. (Lv. 1)"
+  "en": "[Weapon] Level 1 sword, attack 4. No special effect."
  },
  {
   "id": "0CB83C",
@@ -2457,7 +2457,7 @@
   "box": "item_help",
   "status": "done",
   "notes": "",
-  "en": "Weapon: Sword, attack 10. No special effect. (Lv. 1)"
+  "en": "[Weapon] Level 1 sword, attack 10. No special effect."
  },
  {
   "id": "0CB900",
@@ -2469,7 +2469,7 @@
   "box": "item_help",
   "status": "done",
   "notes": "",
-  "en": "Weapon: Sword, attack 4. No special effect. (Lv. 1)"
+  "en": "[Weapon] Level 1 sword, attack 4. No special effect."
  },
  {
   "id": "0CB9C4",
@@ -2481,7 +2481,7 @@
   "box": "item_help",
   "status": "done",
   "notes": "",
-  "en": "Weapon: Sword, attack 10. Strong vs. Orc types. (Lv. 1)"
+  "en": "[Weapon] Level 1 sword, attack 10. Strong against Orc types."
  },
  {
   "id": "0CBA88",
@@ -2493,7 +2493,7 @@
   "box": "item_help",
   "status": "done",
   "notes": "",
-  "en": "Weapon: Sword, attack 6. Strong vs. Succubus types. (Lv. 1)"
+  "en": "[Weapon] Level 1 sword, attack 6. Strong against Succubus types."
  },
  {
   "id": "0CBB4C",
@@ -2505,7 +2505,7 @@
   "box": "item_help",
   "status": "done",
   "notes": "",
-  "en": "Weapon: Sword, attack 5. No special effect. (Lv. 1)"
+  "en": "[Weapon] Level 1 sword, attack 5. No special effect."
  },
  {
   "id": "0CBC10",
@@ -2517,7 +2517,7 @@
   "box": "item_help",
   "status": "done",
   "notes": "",
-  "en": "Weapon: Sword, attack 22. Strong vs. Medusa types. (Lv. 2)"
+  "en": "[Weapon] Level 2 sword, attack 22. Strong against Medusa types."
  },
  {
   "id": "0CBCD4",
@@ -2529,7 +2529,7 @@
   "box": "item_help",
   "status": "done",
   "notes": "",
-  "en": "Weapon: Sword, attack 20. Strong vs. Demon types. (Lv. 2)"
+  "en": "[Weapon] Level 2 sword, attack 20. Strong against Demon types."
  },
  {
   "id": "0CBD98",
@@ -2541,7 +2541,7 @@
   "box": "item_help",
   "status": "done",
   "notes": "",
-  "en": "Weapon: Sword, attack 26. No special effect. (Lv. 2)"
+  "en": "[Weapon] Level 2 sword, attack 26. No special effect."
  },
  {
   "id": "0CBE5C",
@@ -2553,7 +2553,7 @@
   "box": "item_help",
   "status": "done",
   "notes": "",
-  "en": "Weapon: Sword, attack 32. Strong vs. Slime types. (Lv. 2)"
+  "en": "[Weapon] Level 2 sword, attack 32. Strong against Slime types."
  },
  {
   "id": "0CBF20",
@@ -2565,7 +2565,7 @@
   "box": "item_help",
   "status": "done",
   "notes": "",
-  "en": "Weapon: Sword, attack 40. Strong vs. Lady Devil types. (Lv. 2)"
+  "en": "[Weapon] Level 2 sword, attack 40. Strong against Lady Devil types."
  },
  {
   "id": "0CBFE4",
@@ -2577,7 +2577,7 @@
   "box": "item_help",
   "status": "done",
   "notes": "",
-  "en": "Weapon: Sword, attack 35. Strong vs. Golem types. (Lv. 2)"
+  "en": "[Weapon] Level 2 sword, attack 35. Strong against Golem types."
  },
  {
   "id": "0CC0A8",
@@ -2589,7 +2589,7 @@
   "box": "item_help",
   "status": "done",
   "notes": "",
-  "en": "Weapon: Sword, attack 40. Strong vs. Dragon types. (Lv. 2)"
+  "en": "[Weapon] Level 2 sword, attack 40. Strong against Dragon types."
  },
  {
   "id": "0CC16C",
@@ -2601,7 +2601,7 @@
   "box": "item_help",
   "status": "done",
   "notes": "",
-  "en": "Weapon: Sword, attack 22. Strong vs. Mummy types. (Lv. 2)"
+  "en": "[Weapon] Level 2 sword, attack 22. Strong against Mummy types."
  },
  {
   "id": "0CC230",
@@ -2613,7 +2613,7 @@
   "box": "item_help",
   "status": "done",
   "notes": "",
-  "en": "Weapon: Sword, attack 24. No special effect. (Lv. 2)"
+  "en": "[Weapon] Level 2 sword, attack 24. No special effect."
  },
  {
   "id": "0CC2F4",
@@ -2625,7 +2625,7 @@
   "box": "item_help",
   "status": "done",
   "notes": "",
-  "en": "Weapon: Sword, attack 20. Strong vs. Magic Apprentice types. (Lv. 2)"
+  "en": "[Weapon] Level 2 sword, attack 20. Strong against Magic Apprentice types."
  },
  {
   "id": "0CC3B8",
@@ -2637,7 +2637,7 @@
   "box": "item_help",
   "status": "done",
   "notes": "",
-  "en": "Weapon: Sword, attack 35. No special effect. (Lv. 2)"
+  "en": "[Weapon] Level 2 sword, attack 35. No special effect."
  },
  {
   "id": "0CC47C",
@@ -2649,7 +2649,7 @@
   "box": "item_help",
   "status": "done",
   "notes": "",
-  "en": "Weapon: Sword, attack 18. Strong vs. Armor Soul types. (Lv. 2)"
+  "en": "[Weapon] Level 2 sword, attack 18. Strong against Armor Soul types."
  },
  {
   "id": "0CC540",
@@ -2661,7 +2661,7 @@
   "box": "item_help",
   "status": "done",
   "notes": "",
-  "en": "Weapon: Sword, attack 40. No special effect. (Lv. 2)"
+  "en": "[Weapon] Level 2 sword, attack 40. No special effect."
  },
  {
   "id": "0CC604",
@@ -2673,7 +2673,7 @@
   "box": "item_help",
   "status": "done",
   "notes": "",
-  "en": "Weapon: Sword, attack 99. Strong vs. Knight types. (Lv. 3)"
+  "en": "[Weapon] Level 3 sword, attack 99. Strong against Knight types."
  },
  {
   "id": "0CC6C8",
@@ -2685,7 +2685,7 @@
   "box": "item_help",
   "status": "done",
   "notes": "",
-  "en": "Weapon: Sword, attack 70. No special effect. (Lv. 3)"
+  "en": "[Weapon] Level 3 sword, attack 70. No special effect."
  },
  {
   "id": "0CC78C",
@@ -2697,7 +2697,7 @@
   "box": "item_help",
   "status": "done",
   "notes": "",
-  "en": "Weapon: Sword, attack 65. Strong vs. Lord types. (Lv. 3)"
+  "en": "[Weapon] Level 3 sword, attack 65. Strong against Lord types."
  },
  {
   "id": "0CC850",
@@ -2709,7 +2709,7 @@
   "box": "item_help",
   "status": "done",
   "notes": "",
-  "en": "Weapon: Sword, attack 40. Strong vs. Magician types. (Lv. 3)"
+  "en": "[Weapon] Level 3 sword, attack 40. Strong against Magician types."
  },
  {
   "id": "0CC914",
@@ -2721,7 +2721,7 @@
   "box": "item_help",
   "status": "done",
   "notes": "",
-  "en": "Weapon: Sword, attack 50. Strong vs. Medusa types. (Lv. 3)"
+  "en": "[Weapon] Level 3 sword, attack 50. Strong against Medusa types."
  },
  {
   "id": "0CC9D8",
@@ -2733,7 +2733,7 @@
   "box": "item_help",
   "status": "done",
   "notes": "",
-  "en": "Weapon: Sword, attack 55. Strong vs. Goddess types. (Lv. 3)"
+  "en": "[Weapon] Level 3 sword, attack 55. Strong against Goddess types."
  },
  {
   "id": "0CCA9C",
@@ -2745,7 +2745,7 @@
   "box": "item_help",
   "status": "done",
   "notes": "",
-  "en": "Weapon: Sword, attack 65. Strong vs. Dragon types. (Lv. 3)"
+  "en": "[Weapon] Level 3 sword, attack 65. Strong against Dragon types."
  },
  {
   "id": "0CCB60",
@@ -2757,7 +2757,7 @@
   "box": "item_help",
   "status": "done",
   "notes": "",
-  "en": "Weapon: Sword, attack 75. Strong vs. Beroncho types. (Lv. 3)"
+  "en": "[Weapon] Level 3 sword, attack 75. Strong against Beroncho types."
  },
  {
   "id": "0CCC24",
@@ -2769,7 +2769,7 @@
   "box": "item_help",
   "status": "done",
   "notes": "",
-  "en": "Weapon: Axe, attack 1. No special effect. (Lv. 1)"
+  "en": "[Weapon] Level 1 axe, attack 1. No special effect."
  },
  {
   "id": "0CCCE8",
@@ -2781,7 +2781,7 @@
   "box": "item_help",
   "status": "done",
   "notes": "",
-  "en": "Weapon: Axe, attack 4. No special effect. (Lv. 1)"
+  "en": "[Weapon] Level 1 axe, attack 4. No special effect."
  },
  {
   "id": "0CCDAC",
@@ -2793,7 +2793,7 @@
   "box": "item_help",
   "status": "done",
   "notes": "",
-  "en": "Weapon: Axe, attack 3. No special effect. (Lv. 1)"
+  "en": "[Weapon] Level 1 axe, attack 3. No special effect."
  },
  {
   "id": "0CCE70",
@@ -2805,7 +2805,7 @@
   "box": "item_help",
   "status": "done",
   "notes": "",
-  "en": "Weapon: Axe, attack 5. No special effect. (Lv. 1)"
+  "en": "[Weapon] Level 1 axe, attack 5. No special effect."
  },
  {
   "id": "0CCF34",
@@ -2817,7 +2817,7 @@
   "box": "item_help",
   "status": "done",
   "notes": "",
-  "en": "Weapon: Axe, attack 4. No special effect. (Lv. 1)"
+  "en": "[Weapon] Level 1 axe, attack 4. No special effect."
  },
  {
   "id": "0CCFF8",
@@ -2829,7 +2829,7 @@
   "box": "item_help",
   "status": "done",
   "notes": "",
-  "en": "Weapon: Axe, attack 3. No special effect. (Lv. 1)"
+  "en": "[Weapon] Level 1 axe, attack 3. No special effect."
  },
  {
   "id": "0CD0BC",
@@ -2841,7 +2841,7 @@
   "box": "item_help",
   "status": "done",
   "notes": "",
-  "en": "Weapon: Axe, attack 3. No special effect. (Lv. 1)"
+  "en": "[Weapon] Level 1 axe, attack 3. No special effect."
  },
  {
   "id": "0CD180",
@@ -2853,7 +2853,7 @@
   "box": "item_help",
   "status": "done",
   "notes": "",
-  "en": "Weapon: Axe, attack 10. No special effect. (Lv. 1)"
+  "en": "[Weapon] Level 1 axe, attack 10. No special effect."
  },
  {
   "id": "0CD244",
@@ -2865,7 +2865,7 @@
   "box": "item_help",
   "status": "done",
   "notes": "",
-  "en": "Weapon: Axe, attack 1. No special effect. (Lv. 1)"
+  "en": "[Weapon] Level 1 axe, attack 1. No special effect."
  },
  {
   "id": "0CD308",
@@ -2877,7 +2877,7 @@
   "box": "item_help",
   "status": "done",
   "notes": "",
-  "en": "Weapon: Axe, attack 10. No special effect. (Lv. 1)"
+  "en": "[Weapon] Level 1 axe, attack 10. No special effect."
  },
  {
   "id": "0CD3CC",
@@ -2889,7 +2889,7 @@
   "box": "item_help",
   "status": "done",
   "notes": "",
-  "en": "Weapon: Axe, attack 8. No special effect. (Lv. 1)"
+  "en": "[Weapon] Level 1 axe, attack 8. No special effect."
  },
  {
   "id": "0CD490",
@@ -2901,7 +2901,7 @@
   "box": "item_help",
   "status": "done",
   "notes": "",
-  "en": "Weapon: Axe, attack 7. No special effect. (Lv. 1)"
+  "en": "[Weapon] Level 1 axe, attack 7. No special effect."
  },
  {
   "id": "0CD554",
@@ -2913,7 +2913,7 @@
   "box": "item_help",
   "status": "done",
   "notes": "",
-  "en": "Weapon: Axe, attack 6. No special effect. (Lv. 1)"
+  "en": "[Weapon] Level 1 axe, attack 6. No special effect."
  },
  {
   "id": "0CD618",
@@ -2925,7 +2925,7 @@
   "box": "item_help",
   "status": "done",
   "notes": "",
-  "en": "Weapon: Axe, attack 10. No special effect. (Lv. 1)"
+  "en": "[Weapon] Level 1 axe, attack 10. No special effect."
  },
  {
   "id": "0CD6DC",
@@ -2937,7 +2937,7 @@
   "box": "item_help",
   "status": "done",
   "notes": "",
-  "en": "Weapon: Axe, attack 5. No special effect. (Lv. 1)"
+  "en": "[Weapon] Level 1 axe, attack 5. No special effect."
  },
  {
   "id": "0CD7A0",
@@ -2949,7 +2949,7 @@
   "box": "item_help",
   "status": "done",
   "notes": "",
-  "en": "Weapon: Axe, attack 4. No special effect. (Lv. 1)"
+  "en": "[Weapon] Level 1 axe, attack 4. No special effect."
  },
  {
   "id": "0CD864",
@@ -2961,7 +2961,7 @@
   "box": "item_help",
   "status": "done",
   "notes": "",
-  "en": "Weapon: Axe, attack 3. No special effect. (Lv. 1)"
+  "en": "[Weapon] Level 1 axe, attack 3. No special effect."
  },
  {
   "id": "0CD928",
@@ -2973,7 +2973,7 @@
   "box": "item_help",
   "status": "done",
   "notes": "",
-  "en": "Weapon: Axe, attack 4. No special effect. (Lv. 1)"
+  "en": "[Weapon] Level 1 axe, attack 4. No special effect."
  },
  {
   "id": "0CD9EC",
@@ -2985,7 +2985,7 @@
   "box": "item_help",
   "status": "done",
   "notes": "",
-  "en": "Weapon: Axe, attack 7. No special effect. (Lv. 1)"
+  "en": "[Weapon] Level 1 axe, attack 7. No special effect."
  },
  {
   "id": "0CDAB0",
@@ -2997,7 +2997,7 @@
   "box": "item_help",
   "status": "done",
   "notes": "",
-  "en": "Weapon: Axe, attack 6. No special effect. (Lv. 1)"
+  "en": "[Weapon] Level 1 axe, attack 6. No special effect."
  },
  {
   "id": "0CDB74",
@@ -3009,7 +3009,7 @@
   "box": "item_help",
   "status": "done",
   "notes": "",
-  "en": "Weapon: Axe, attack 15. Strong vs. Slime types. (Lv. 1)"
+  "en": "[Weapon] Level 1 axe, attack 15. Strong against Slime types."
  },
  {
   "id": "0CDC38",
@@ -3021,7 +3021,7 @@
   "box": "item_help",
   "status": "done",
   "notes": "",
-  "en": "Weapon: Axe, attack 15. Strong vs. Orc types. (Lv. 1)"
+  "en": "[Weapon] Level 1 axe, attack 15. Strong against Orc types."
  },
  {
   "id": "0CDCFC",
@@ -3033,7 +3033,7 @@
   "box": "item_help",
   "status": "done",
   "notes": "",
-  "en": "Weapon: Axe, attack 25. Strong vs. Hellhound types. (Lv. 2)"
+  "en": "[Weapon] Level 2 axe, attack 25. Strong against Hellhound types."
  },
  {
   "id": "0CDDC0",
@@ -3045,7 +3045,7 @@
   "box": "item_help",
   "status": "done",
   "notes": "",
-  "en": "Weapon: Axe, attack 30. Strong vs. Golem types. (Lv. 2)"
+  "en": "[Weapon] Level 2 axe, attack 30. Strong against Golem types."
  },
  {
   "id": "0CDE84",
@@ -3057,7 +3057,7 @@
   "box": "item_help",
   "status": "done",
   "notes": "",
-  "en": "Weapon: Axe, attack 35. Strong vs. Demon types. (Lv. 2)"
+  "en": "[Weapon] Level 2 axe, attack 35. Strong against Demon types."
  },
  {
   "id": "0CDF48",
@@ -3069,7 +3069,7 @@
   "box": "item_help",
   "status": "done",
   "notes": "",
-  "en": "Weapon: Axe, attack 40. No special effect. (Lv. 2)"
+  "en": "[Weapon] Level 2 axe, attack 40. No special effect."
  },
  {
   "id": "0CE00C",
@@ -3081,7 +3081,7 @@
   "box": "item_help",
   "status": "done",
   "notes": "",
-  "en": "Weapon: Axe, attack 45. Strong vs. Beroncho types. (Lv. 2)"
+  "en": "[Weapon] Level 2 axe, attack 45. Strong against Beroncho types."
  },
  {
   "id": "0CE0D0",
@@ -3093,7 +3093,7 @@
   "box": "item_help",
   "status": "done",
   "notes": "",
-  "en": "Weapon: Axe, attack 24. No special effect. (Lv. 2)"
+  "en": "[Weapon] Level 2 axe, attack 24. No special effect."
  },
  {
   "id": "0CE194",
@@ -3105,7 +3105,7 @@
   "box": "item_help",
   "status": "done",
   "notes": "",
-  "en": "Weapon: Axe, attack 32. No special effect. (Lv. 2)"
+  "en": "[Weapon] Level 2 axe, attack 32. No special effect."
  },
  {
   "id": "0CE258",
@@ -3117,7 +3117,7 @@
   "box": "item_help",
   "status": "done",
   "notes": "",
-  "en": "Weapon: Axe, attack 45. Strong vs. Mummy types. (Lv. 2)"
+  "en": "[Weapon] Level 2 axe, attack 45. Strong against Mummy types."
  },
  {
   "id": "0CE31C",
@@ -3129,7 +3129,7 @@
   "box": "item_help",
   "status": "done",
   "notes": "",
-  "en": "Weapon: Axe, attack 27. No special effect. (Lv. 2)"
+  "en": "[Weapon] Level 2 axe, attack 27. No special effect."
  },
  {
   "id": "0CE3E0",
@@ -3141,7 +3141,7 @@
   "box": "item_help",
   "status": "done",
   "notes": "",
-  "en": "Weapon: Axe, attack 37. No special effect. (Lv. 2)"
+  "en": "[Weapon] Level 2 axe, attack 37. No special effect."
  },
  {
   "id": "0CE4A4",
@@ -3153,7 +3153,7 @@
   "box": "item_help",
   "status": "done",
   "notes": "",
-  "en": "Weapon: Axe, attack 28. No special effect. (Lv. 2)"
+  "en": "[Weapon] Level 2 axe, attack 28. No special effect."
  },
  {
   "id": "0CE568",
@@ -3165,7 +3165,7 @@
   "box": "item_help",
   "status": "done",
   "notes": "",
-  "en": "Weapon: Axe, attack 40. No special effect. (Lv. 2)"
+  "en": "[Weapon] Level 2 axe, attack 40. No special effect."
  },
  {
   "id": "0CE62C",
@@ -3177,7 +3177,7 @@
   "box": "item_help",
   "status": "done",
   "notes": "",
-  "en": "Weapon: Axe, attack 50. No special effect. (Lv. 3)"
+  "en": "[Weapon] Level 3 axe, attack 50. No special effect."
  },
  {
   "id": "0CE6F0",
@@ -3189,7 +3189,7 @@
   "box": "item_help",
   "status": "done",
   "notes": "",
-  "en": "Weapon: Axe, attack 55. Strong vs. Orc types. (Lv. 3)"
+  "en": "[Weapon] Level 3 axe, attack 55. Strong against Orc types."
  },
  {
   "id": "0CE7B4",
@@ -3201,7 +3201,7 @@
   "box": "item_help",
   "status": "done",
   "notes": "",
-  "en": "Weapon: Axe, attack 60. No special effect. (Lv. 3)"
+  "en": "[Weapon] Level 3 axe, attack 60. No special effect."
  },
  {
   "id": "0CE878",
@@ -3213,7 +3213,7 @@
   "box": "item_help",
   "status": "done",
   "notes": "",
-  "en": "Weapon: Axe, attack 45. Strong vs. Armor Soul types. (Lv. 3)"
+  "en": "[Weapon] Level 3 axe, attack 45. Strong against Armor Soul types."
  },
  {
   "id": "0CE93C",
@@ -3225,7 +3225,7 @@
   "box": "item_help",
   "status": "done",
   "notes": "",
-  "en": "Weapon: Axe, attack 65. No special effect. (Lv. 3)"
+  "en": "[Weapon] Level 3 axe, attack 65. No special effect."
  },
  {
   "id": "0CEA00",
@@ -3237,7 +3237,7 @@
   "box": "item_help",
   "status": "done",
   "notes": "",
-  "en": "Weapon: Axe, attack 75. Strong vs. Beroncho types. (Lv. 3)"
+  "en": "[Weapon] Level 3 axe, attack 75. Strong against Beroncho types."
  },
  {
   "id": "0CEAC4",
@@ -3249,7 +3249,7 @@
   "box": "item_help",
   "status": "done",
   "notes": "",
-  "en": "Weapon: Spear, attack 4. No special effect. (Lv. 1)"
+  "en": "[Weapon] Level 1 spear, attack 4. No special effect."
  },
  {
   "id": "0CEB88",
@@ -3261,7 +3261,7 @@
   "box": "item_help",
   "status": "done",
   "notes": "",
-  "en": "Weapon: Spear, attack 2. No special effect. (Lv. 1)"
+  "en": "[Weapon] Level 1 spear, attack 2. No special effect."
  },
  {
   "id": "0CEC4C",
@@ -3273,7 +3273,7 @@
   "box": "item_help",
   "status": "done",
   "notes": "",
-  "en": "Weapon: Spear, attack 3. No special effect. (Lv. 1)"
+  "en": "[Weapon] Level 1 spear, attack 3. No special effect."
  },
  {
   "id": "0CED10",
@@ -3285,7 +3285,7 @@
   "box": "item_help",
   "status": "done",
   "notes": "",
-  "en": "Weapon: Spear, attack 4. No special effect. (Lv. 1)"
+  "en": "[Weapon] Level 1 spear, attack 4. No special effect."
  },
  {
   "id": "0CEDD4",
@@ -3297,7 +3297,7 @@
   "box": "item_help",
   "status": "done",
   "notes": "",
-  "en": "Weapon: Spear, attack 6. No special effect. (Lv. 1)"
+  "en": "[Weapon] Level 1 spear, attack 6. No special effect."
  },
  {
   "id": "0CEE98",
@@ -3309,7 +3309,7 @@
   "box": "item_help",
   "status": "done",
   "notes": "",
-  "en": "Weapon: Spear, attack 1. No special effect. (Lv. 1)"
+  "en": "[Weapon] Level 1 spear, attack 1. No special effect."
  },
  {
   "id": "0CEF5C",
@@ -3321,7 +3321,7 @@
   "box": "item_help",
   "status": "done",
   "notes": "",
-  "en": "Weapon: Spear, attack 8. No special effect. (Lv. 1)"
+  "en": "[Weapon] Level 1 spear, attack 8. No special effect."
  },
  {
   "id": "0CF020",
@@ -3333,7 +3333,7 @@
   "box": "item_help",
   "status": "done",
   "notes": "",
-  "en": "Weapon: Spear, attack 5. No special effect. (Lv. 1)"
+  "en": "[Weapon] Level 1 spear, attack 5. No special effect."
  },
  {
   "id": "0CF0E4",
@@ -3345,7 +3345,7 @@
   "box": "item_help",
   "status": "done",
   "notes": "",
-  "en": "Weapon: Spear, attack 10. No special effect. (Lv. 1)"
+  "en": "[Weapon] Level 1 spear, attack 10. No special effect."
  },
  {
   "id": "0CF1A8",
@@ -3357,7 +3357,7 @@
   "box": "item_help",
   "status": "done",
   "notes": "",
-  "en": "Weapon: Spear, attack 10. No special effect. (Lv. 1)"
+  "en": "[Weapon] Level 1 spear, attack 10. No special effect."
  },
  {
   "id": "0CF26C",
@@ -3369,7 +3369,7 @@
   "box": "item_help",
   "status": "done",
   "notes": "",
-  "en": "Weapon: Spear, attack 10. No special effect. (Lv. 1)"
+  "en": "[Weapon] Level 1 spear, attack 10. No special effect."
  },
  {
   "id": "0CF330",
@@ -3381,7 +3381,7 @@
   "box": "item_help",
   "status": "done",
   "notes": "",
-  "en": "Weapon: Spear, attack 8. No special effect. (Lv. 1)"
+  "en": "[Weapon] Level 1 spear, attack 8. No special effect."
  },
  {
   "id": "0CF3F4",
@@ -3393,7 +3393,7 @@
   "box": "item_help",
   "status": "done",
   "notes": "",
-  "en": "Weapon: Spear, attack 6. No special effect. (Lv. 1)"
+  "en": "[Weapon] Level 1 spear, attack 6. No special effect."
  },
  {
   "id": "0CF4B8",
@@ -3405,7 +3405,7 @@
   "box": "item_help",
   "status": "done",
   "notes": "",
-  "en": "Weapon: Spear, attack 8. No special effect. (Lv. 1)"
+  "en": "[Weapon] Level 1 spear, attack 8. No special effect."
  },
  {
   "id": "0CF57C",
@@ -3417,7 +3417,7 @@
   "box": "item_help",
   "status": "done",
   "notes": "",
-  "en": "Weapon: Spear, attack 6. No special effect. (Lv. 1)"
+  "en": "[Weapon] Level 1 spear, attack 6. No special effect."
  },
  {
   "id": "0CF640",
@@ -3429,7 +3429,7 @@
   "box": "item_help",
   "status": "done",
   "notes": "",
-  "en": "Weapon: Spear, attack 2. No special effect. (Lv. 1)"
+  "en": "[Weapon] Level 1 spear, attack 2. No special effect."
  },
  {
   "id": "0CF704",
@@ -3441,7 +3441,7 @@
   "box": "item_help",
   "status": "done",
   "notes": "",
-  "en": "Weapon: Spear, attack 7. No special effect. (Lv. 1)"
+  "en": "[Weapon] Level 1 spear, attack 7. No special effect."
  },
  {
   "id": "0CF7C8",
@@ -3453,7 +3453,7 @@
   "box": "item_help",
   "status": "done",
   "notes": "",
-  "en": "Weapon: Spear, attack 6. No special effect. (Lv. 1)"
+  "en": "[Weapon] Level 1 spear, attack 6. No special effect."
  },
  {
   "id": "0CF88C",
@@ -3465,7 +3465,7 @@
   "box": "item_help",
   "status": "done",
   "notes": "",
-  "en": "Weapon: Spear, attack 1. No special effect. (Lv. 1)"
+  "en": "[Weapon] Level 1 spear, attack 1. No special effect."
  },
  {
   "id": "0CF950",
@@ -3477,7 +3477,7 @@
   "box": "item_help",
   "status": "done",
   "notes": "",
-  "en": "Weapon: Spear, attack 1. No special effect. (Lv. 1)"
+  "en": "[Weapon] Level 1 spear, attack 1. No special effect."
  },
  {
   "id": "0CFA14",
@@ -3489,7 +3489,7 @@
   "box": "item_help",
   "status": "done",
   "notes": "",
-  "en": "Weapon: Spear, attack 20. Strong vs. Frog types. (Lv. 2)"
+  "en": "[Weapon] Level 2 spear, attack 20. Strong against Frog types."
  },
  {
   "id": "0CFAD8",
@@ -3501,7 +3501,7 @@
   "box": "item_help",
   "status": "done",
   "notes": "",
-  "en": "Weapon: Spear, attack 22. Strong vs. Succubus types. (Lv. 2)"
+  "en": "[Weapon] Level 2 spear, attack 22. Strong against Succubus types."
  },
  {
   "id": "0CFB9C",
@@ -3513,7 +3513,7 @@
   "box": "item_help",
   "status": "done",
   "notes": "",
-  "en": "Weapon: Spear, attack 30. No special effect. (Lv. 2)"
+  "en": "[Weapon] Level 2 spear, attack 30. No special effect."
  },
  {
   "id": "0CFC60",
@@ -3525,7 +3525,7 @@
   "box": "item_help",
   "status": "done",
   "notes": "",
-  "en": "Weapon: Spear, attack 25. Strong vs. Knight types. (Lv. 2)"
+  "en": "[Weapon] Level 2 spear, attack 25. Strong against Knight types."
  },
  {
   "id": "0CFD24",
@@ -3537,7 +3537,7 @@
   "box": "item_help",
   "status": "done",
   "notes": "",
-  "en": "Weapon: Spear, attack 35. Strong vs. Vampire types. (Lv. 2)"
+  "en": "[Weapon] Level 2 spear, attack 35. Strong against Vampire types."
  },
  {
   "id": "0CFDE8",
@@ -3549,7 +3549,7 @@
   "box": "item_help",
   "status": "done",
   "notes": "",
-  "en": "Weapon: Spear, attack 38. No special effect. (Lv. 2)"
+  "en": "[Weapon] Level 2 spear, attack 38. No special effect."
  },
  {
   "id": "0CFEAC",
@@ -3561,7 +3561,7 @@
   "box": "item_help",
   "status": "done",
   "notes": "",
-  "en": "Weapon: Spear, attack 40. Strong vs. Bone Footman types. (Lv. 2)"
+  "en": "[Weapon] Level 2 spear, attack 40. Strong against Bone Footman types."
  },
  {
   "id": "0CFF70",
@@ -3573,7 +3573,7 @@
   "box": "item_help",
   "status": "done",
   "notes": "",
-  "en": "Weapon: Spear, attack 35. Strong vs. Bone Thief types. (Lv. 2)"
+  "en": "[Weapon] Level 2 spear, attack 35. Strong against Bone Thief types."
  },
  {
   "id": "0D0034",
@@ -3585,7 +3585,7 @@
   "box": "item_help",
   "status": "done",
   "notes": "",
-  "en": "Weapon: Spear, attack 18. Strong vs. Goddess types. (Lv. 2)"
+  "en": "[Weapon] Level 2 spear, attack 18. Strong against Goddess types."
  },
  {
   "id": "0D00F8",
@@ -3597,7 +3597,7 @@
   "box": "item_help",
   "status": "done",
   "notes": "",
-  "en": "Weapon: Spear, attack 25. No special effect. (Lv. 2)"
+  "en": "[Weapon] Level 2 spear, attack 25. No special effect."
  },
  {
   "id": "0D01BC",
@@ -3609,7 +3609,7 @@
   "box": "item_help",
   "status": "done",
   "notes": "",
-  "en": "Weapon: Spear, attack 60. No special effect. (Lv. 3)"
+  "en": "[Weapon] Level 3 spear, attack 60. No special effect."
  },
  {
   "id": "0D0280",
@@ -3621,7 +3621,7 @@
   "box": "item_help",
   "status": "done",
   "notes": "",
-  "en": "Weapon: Spear, attack 40. Strong vs. Hellhound types. (Lv. 2)"
+  "en": "[Weapon] Level 2 spear, attack 40. Strong against Hellhound types."
  },
  {
   "id": "0D0344",
@@ -3633,7 +3633,7 @@
   "box": "item_help",
   "status": "done",
   "notes": "",
-  "en": "Weapon: Spear, attack 50. Strong vs. Vampire types. (Lv. 3)"
+  "en": "[Weapon] Level 3 spear, attack 50. Strong against Vampire types."
  },
  {
   "id": "0D0408",
@@ -3645,7 +3645,7 @@
   "box": "item_help",
   "status": "done",
   "notes": "",
-  "en": "Weapon: Spear, attack 58. Strong vs. Frog types. (Lv. 3)"
+  "en": "[Weapon] Level 3 spear, attack 58. Strong against Frog types."
  },
  {
   "id": "0D04CC",
@@ -3657,7 +3657,7 @@
   "box": "item_help",
   "status": "done",
   "notes": "",
-  "en": "Weapon: Spear, attack 60. No special effect. (Lv. 3)"
+  "en": "[Weapon] Level 3 spear, attack 60. No special effect."
  },
  {
   "id": "0D0590",
@@ -3669,7 +3669,7 @@
   "box": "item_help",
   "status": "done",
   "notes": "",
-  "en": "Weapon: Spear, attack 55. No special effect. (Lv. 3)"
+  "en": "[Weapon] Level 3 spear, attack 55. No special effect."
  },
  {
   "id": "0D0654",
@@ -3681,7 +3681,7 @@
   "box": "item_help",
   "status": "done",
   "notes": "",
-  "en": "Weapon: Spear, attack 60. Strong vs. Lord types. (Lv. 3)"
+  "en": "[Weapon] Level 3 spear, attack 60. Strong against Lord types."
  },
  {
   "id": "0D0718",
@@ -3693,7 +3693,7 @@
   "box": "item_help",
   "status": "done",
   "notes": "",
-  "en": "Weapon: Spear, attack 51. Strong vs. Lady Devil types. (Lv. 3)"
+  "en": "[Weapon] Level 3 spear, attack 51. Strong against Lady Devil types."
  },
  {
   "id": "0D07DC",
@@ -3705,7 +3705,7 @@
   "box": "item_help",
   "status": "done",
   "notes": "",
-  "en": "Weapon: Spear, attack 65. No special effect. (Lv. 3)"
+  "en": "[Weapon] Level 3 spear, attack 65. No special effect."
  },
  {
   "id": "0D08A0",
@@ -3717,7 +3717,7 @@
   "box": "item_help",
   "status": "done",
   "notes": "",
-  "en": "Weapon: Spear, attack 75. Strong vs. Beroncho types. (Lv. 3)"
+  "en": "[Weapon] Level 3 spear, attack 75. Strong against Beroncho types."
  },
  {
   "id": "0D0964",
@@ -3729,7 +3729,7 @@
   "box": "item_help",
   "status": "done",
   "notes": "",
-  "en": "Shield: defense 2. No special effect. (Lv. 1)"
+  "en": "[Shield] Level 1, defense 2. No special effect."
  },
  {
   "id": "0D0A28",
@@ -3741,7 +3741,7 @@
   "box": "item_help",
   "status": "done",
   "notes": "",
-  "en": "Shield: defense 1. No special effect. (Lv. 1)"
+  "en": "[Shield] Level 1, defense 1. No special effect."
  },
  {
   "id": "0D0AEC",
@@ -3753,7 +3753,7 @@
   "box": "item_help",
   "status": "done",
   "notes": "",
-  "en": "Shield: defense 3. No special effect. (Lv. 1)"
+  "en": "[Shield] Level 1, defense 3. No special effect."
  },
  {
   "id": "0D0BB0",
@@ -3765,7 +3765,7 @@
   "box": "item_help",
   "status": "done",
   "notes": "",
-  "en": "Shield: defense 4. No special effect. (Lv. 1)"
+  "en": "[Shield] Level 1, defense 4. No special effect."
  },
  {
   "id": "0D0C74",
@@ -3777,7 +3777,7 @@
   "box": "item_help",
   "status": "done",
   "notes": "",
-  "en": "Shield: defense 5. No special effect. (Lv. 1)"
+  "en": "[Shield] Level 1, defense 5. No special effect."
  },
  {
   "id": "0D0D38",
@@ -3789,7 +3789,7 @@
   "box": "item_help",
   "status": "done",
   "notes": "",
-  "en": "Shield: defense 3. No special effect. (Lv. 1)"
+  "en": "[Shield] Level 1, defense 3. No special effect."
  },
  {
   "id": "0D0DFC",
@@ -3801,7 +3801,7 @@
   "box": "item_help",
   "status": "done",
   "notes": "",
-  "en": "Shield: defense 7. No special effect. (Lv. 1)"
+  "en": "[Shield] Level 1, defense 7. No special effect."
  },
  {
   "id": "0D0EC0",
@@ -3813,7 +3813,7 @@
   "box": "item_help",
   "status": "done",
   "notes": "",
-  "en": "Shield: defense 15. No special effect. (Lv. 1)"
+  "en": "[Shield] Level 1, defense 15. No special effect."
  },
  {
   "id": "0D0F84",
@@ -3825,7 +3825,7 @@
   "box": "item_help",
   "status": "done",
   "notes": "",
-  "en": "Shield: defense 3. No special effect. (Lv. 1)"
+  "en": "[Shield] Level 1, defense 3. No special effect."
  },
  {
   "id": "0D1048",
@@ -3837,7 +3837,7 @@
   "box": "item_help",
   "status": "done",
   "notes": "",
-  "en": "Shield: defense 8. No special effect. (Lv. 1)"
+  "en": "[Shield] Level 1, defense 8. No special effect."
  },
  {
   "id": "0D110C",
@@ -3849,7 +3849,7 @@
   "box": "item_help",
   "status": "done",
   "notes": "",
-  "en": "Shield: defense 10. No special effect. (Lv. 1)"
+  "en": "[Shield] Level 1, defense 10. No special effect."
  },
  {
   "id": "0D11D0",
@@ -3861,7 +3861,7 @@
   "box": "item_help",
   "status": "done",
   "notes": "",
-  "en": "Shield: defense 7. No special effect. (Lv. 1)"
+  "en": "[Shield] Level 1, defense 7. No special effect."
  },
  {
   "id": "0D1294",
@@ -3873,7 +3873,7 @@
   "box": "item_help",
   "status": "done",
   "notes": "",
-  "en": "Shield: defense 13. No special effect. (Lv. 1)"
+  "en": "[Shield] Level 1, defense 13. No special effect."
  },
  {
   "id": "0D1358",
@@ -3885,7 +3885,7 @@
   "box": "item_help",
   "status": "done",
   "notes": "",
-  "en": "Shield: defense 18. No special effect. (Lv. 1)"
+  "en": "[Shield] Level 1, defense 18. No special effect."
  },
  {
   "id": "0D141C",
@@ -3897,7 +3897,7 @@
   "box": "item_help",
   "status": "done",
   "notes": "",
-  "en": "Shield: defense 15. No special effect. (Lv. 1)"
+  "en": "[Shield] Level 1, defense 15. No special effect."
  },
  {
   "id": "0D14E0",
@@ -3909,7 +3909,7 @@
   "box": "item_help",
   "status": "done",
   "notes": "",
-  "en": "Shield: defense 14. No special effect. (Lv. 1)"
+  "en": "[Shield] Level 1, defense 14. No special effect."
  },
  {
   "id": "0D15A4",
@@ -3921,7 +3921,7 @@
   "box": "item_help",
   "status": "done",
   "notes": "",
-  "en": "Shield: defense 20. No special effect. (Lv. 1)"
+  "en": "[Shield] Level 1, defense 20. No special effect."
  },
  {
   "id": "0D1668",
@@ -3933,7 +3933,7 @@
   "box": "item_help",
   "status": "done",
   "notes": "",
-  "en": "Shield: defense 6. No special effect. (Lv. 1)"
+  "en": "[Shield] Level 1, defense 6. No special effect."
  },
  {
   "id": "0D172C",
@@ -3945,7 +3945,7 @@
   "box": "item_help",
   "status": "done",
   "notes": "",
-  "en": "Shield: defense 8. No special effect. (Lv. 1)"
+  "en": "[Shield] Level 1, defense 8. No special effect."
  },
  {
   "id": "0D17F0",
@@ -3957,7 +3957,7 @@
   "box": "item_help",
   "status": "done",
   "notes": "",
-  "en": "Shield: defense 30. Counts the chests on the floor. (Lv. 2)"
+  "en": "[Shield] Level 2, defense 30. Counts the chests on the floor."
  },
  {
   "id": "0D18B4",
@@ -3969,7 +3969,7 @@
   "box": "item_help",
   "status": "done",
   "notes": "",
-  "en": "Shield: defense 25. No special effect. (Lv. 2)"
+  "en": "[Shield] Level 2, defense 25. No special effect."
  },
  {
   "id": "0D1978",
@@ -3981,7 +3981,7 @@
   "box": "item_help",
   "status": "done",
   "notes": "",
-  "en": "Shield: defense 34. Cannot be stolen. (Lv. 2)"
+  "en": "[Shield] Level 2, defense 34. Cannot be stolen."
  },
  {
   "id": "0D1A3C",
@@ -3993,7 +3993,7 @@
   "box": "item_help",
   "status": "done",
   "notes": "",
-  "en": "Shield: defense 28. Reveals traps. (Lv. 2)"
+  "en": "[Shield] Level 2, defense 28. Reveals traps."
  },
  {
   "id": "0D1B00",
@@ -4005,7 +4005,7 @@
   "box": "item_help",
   "status": "done",
   "notes": "",
-  "en": "Shield: defense 26. Blocks poison. (Lv. 2)"
+  "en": "[Shield] Level 2, defense 26. Blocks poison."
  },
  {
   "id": "0D1BC4",
@@ -4017,7 +4017,7 @@
   "box": "item_help",
   "status": "done",
   "notes": "",
-  "en": "Shield: defense 28. Weakens normal ice-element attacks. (Lv. 2)"
+  "en": "[Shield] Level 2, defense 28. Weakens normal ice-element attacks."
  },
  {
   "id": "0D1C88",
@@ -4029,7 +4029,7 @@
   "box": "item_help",
   "status": "done",
   "notes": "",
-  "en": "Shield: defense 28. Weakens normal thunder-element attacks. (Lv. 2)"
+  "en": "[Shield] Level 2, defense 28. Weakens normal thunder-element attacks."
  },
  {
   "id": "0D1D4C",
@@ -4041,7 +4041,7 @@
   "box": "item_help",
   "status": "done",
   "notes": "",
-  "en": "Shield: defense 28. Weakens normal poison-element attacks. (Lv. 2)"
+  "en": "[Shield] Level 2, defense 28. Weakens normal poison-element attacks."
  },
  {
   "id": "0D1E10",
@@ -4053,7 +4053,7 @@
   "box": "item_help",
   "status": "done",
   "notes": "",
-  "en": "Shield: defense 28. Weakens normal fire-element attacks. (Lv. 2)"
+  "en": "[Shield] Level 2, defense 28. Weakens normal fire-element attacks."
  },
  {
   "id": "0D1ED4",
@@ -4065,7 +4065,7 @@
   "box": "item_help",
   "status": "done",
   "notes": "",
-  "en": "Shield: defense 20. No special effect. (Lv. 2)"
+  "en": "[Shield] Level 2, defense 20. No special effect."
  },
  {
   "id": "0D1F98",
@@ -4077,7 +4077,7 @@
   "box": "item_help",
   "status": "done",
   "notes": "",
-  "en": "Shield: defense 30. Shows monster levels. (Lv. 2)"
+  "en": "[Shield] Level 2, defense 30. Shows monster levels."
  },
  {
   "id": "0D205C",
@@ -4089,7 +4089,7 @@
   "box": "item_help",
   "status": "done",
   "notes": "",
-  "en": "Shield: defense 25. Blocks blinding. (Lv. 2)"
+  "en": "[Shield] Level 2, defense 25. Blocks blinding."
  },
  {
   "id": "0D2120",
@@ -4101,7 +4101,7 @@
   "box": "item_help",
   "status": "done",
   "notes": "",
-  "en": "Shield: defense 38. No special effect. (Lv. 2)"
+  "en": "[Shield] Level 2, defense 38. No special effect."
  },
  {
   "id": "0D21E4",
@@ -4113,7 +4113,7 @@
   "box": "item_help",
   "status": "done",
   "notes": "",
-  "en": "Shield: defense 30. Raises luck. (Lv. 2)"
+  "en": "[Shield] Level 2, defense 30. Raises luck."
  },
  {
   "id": "0D22A8",
@@ -4125,7 +4125,7 @@
   "box": "item_help",
   "status": "done",
   "notes": "",
-  "en": "Shield: defense 25. No special effect. (Lv. 2)"
+  "en": "[Shield] Level 2, defense 25. No special effect."
  },
  {
   "id": "0D236C",
@@ -4137,7 +4137,7 @@
   "box": "item_help",
   "status": "done",
   "notes": "",
-  "en": "Shield: defense 35. Weakens normal iron-element attacks. (Lv. 2)"
+  "en": "[Shield] Level 2, defense 35. Weakens normal iron-element attacks."
  },
  {
   "id": "0D2430",
@@ -4149,7 +4149,7 @@
   "box": "item_help",
   "status": "done",
   "notes": "",
-  "en": "Shield: defense 30. No special effect. (Lv. 3)"
+  "en": "[Shield] Level 3, defense 30. No special effect."
  },
  {
   "id": "0D24F4",
@@ -4161,7 +4161,7 @@
   "box": "item_help",
   "status": "done",
   "notes": "",
-  "en": "Shield: defense 35. No special effect. (Lv. 3)"
+  "en": "[Shield] Level 3, defense 35. No special effect."
  },
  {
   "id": "0D25B8",
@@ -4173,7 +4173,7 @@
   "box": "item_help",
   "status": "done",
   "notes": "",
-  "en": "Shield: defense 40. No special effect. (Lv. 3)"
+  "en": "[Shield] Level 3, defense 40. No special effect."
  },
  {
   "id": "0D267C",
@@ -4185,7 +4185,7 @@
   "box": "item_help",
   "status": "done",
   "notes": "",
-  "en": "Shield: defense 45. Reveals the whole map. (Lv. 3)"
+  "en": "[Shield] Level 3, defense 45. Reveals the whole map."
  },
  {
   "id": "0D2740",
@@ -4197,7 +4197,7 @@
   "box": "item_help",
   "status": "done",
   "notes": "",
-  "en": "Shield: defense 40. Its durability never drops. (Lv. 3)"
+  "en": "[Shield] Level 3, defense 40. Its durability never drops."
  },
  {
   "id": "0D2804",

@@ -65,7 +65,7 @@ HELP = {
     "そのフロアのマップが見える": "Reveals the map of this floor.",
     "そのフロアのモンスターを消し去る": "Wipes out the monsters on this floor.",
     "そのフロアのトラップを全て消し去る": "Wipes out all the traps on this floor.",
-    "そのフロアのトラップにかかりづらくなる": "Makes the traps on this floor easier to escape.",
+    "そのフロアのトラップにかかりづらくなる": "Helps you avoid the traps on this floor.",
     "吐き出すと小ダメージを与えられる": "Spit it out to deal light damage.",
     "吐き出すと中ダメージを与えられる": "Spit it out to deal medium damage.",
     "吐き出すと大ダメージを与えられる": "Spit it out to deal heavy damage.",
@@ -74,7 +74,7 @@ HELP = {
     "吐き出すと敵にダメージを与える": "Spit it out to damage an enemy.",
     "同じフロアの別の場所に出る": "Takes you somewhere else on the same floor.",
     "そのフロアの脱出扉がマップに表示される": "Shows this floor's exit door on the map.",
-    "高価なお宝（売るとけっこうな値段になる）": "An expensive treasure. (It sells for quite a price.)",
+    "高価なお宝（売るとけっこうな値段になる）": "A valuable treasure. (It sells for quite a price.)",
     "ダイヤのニセモノ": "A fake diamond.",
     "宝箱の出現を禁止するマテリアル": "A Material that stops chests from appearing.",
     "回復を禁止するマテリアル": "A Material that forbids healing.",
@@ -89,7 +89,7 @@ HELP = {
     "踏むと近くの罠を作動させる": "Step on it to set off a nearby trap.",
     "ＨＰが完全回復する": "Restores all HP.",
     "同じフロアの別の場所に移動する": "Moves you somewhere else on the same floor.",
-    "火がつく": "It can be lit.",
+    "火がつく": "It lights up.",
     "ドア": "A door.",
     "ドアが爆発して、ダメージを受ける": "The door explodes and hurts you.",
     "壁のように見えるが通りに抜けできる": "Looks like a wall, but you can walk through it.",
@@ -98,7 +98,7 @@ HELP = {
     "邪魔で通り抜けできない": "It is in the way, so you cannot get past.",
     "当たるとダメージを受ける": "Hurts you if it hits you.",
     "メッセージを表示する": "Shows a message.",
-    "魔法をひとつ吸い込む": "Inhales one spell.",
+    "魔法をひとつ吸い込む": "You inhale one spell.",
     "毒にかかる": "Poisons you.",
     "使用不可": "Cannot be used.",
 }
@@ -132,7 +132,7 @@ def name(jp):
     if jp.endswith("ＭＰ"):
         return look(T["Plate"], jp[:-2].strip()) + " MP"
     if m := re.fullmatch("影響Ｌｖ(.+)Ｍ", jp):
-        return f"Influence Lv{unicodedata.normalize('NFKC', m[1])} M"
+        return f"Influence Level {unicodedata.normalize('NFKC', m[1])} M"
     if jp.endswith("Ｍ"):
         return look(MATERIALS, jp[:-1]) + " M"
     return look(NAMES, jp)
@@ -150,18 +150,18 @@ def help_line(jp):
     plain = unicodedata.normalize("NFKC", jp)
     if m := re.fullmatch(r"《武器》:攻撃力(\d+)の(.)。(.+?)。\(L[vV]\.(\d)\)", plain):
         family = re.fullmatch(r"(.+)族に(?:対して)?強い", m[3])
-        effect = (f"Strong vs. {FAMILIES.get(family[1]) or look(T['Monster'], family[1])} types" if family
+        effect = (f"Strong against {FAMILIES.get(family[1]) or look(T['Monster'], family[1])} types" if family
                   else look(SHIELDS, m[3]))
-        return f"Weapon: {KINDS[m[2]]}, attack {m[1]}. {effect}. (Lv. {m[4]})"
+        return f"[Weapon] Level {m[4]} {KINDS[m[2]].lower()}, attack {m[1]}. {effect}."
     if m := re.fullmatch(r"《盾》:防御力(\d+)の盾。(.+?)。\(Lv\.(\d)\)", plain):
         element = re.fullmatch("属性・(.)の通常攻撃ダメージを低下", m[2])
-        effect = f"Weakens {ELEMENTS[element[1]]}-element attacks" if element else look(SHIELDS, m[2])
-        return f"Shield: defense {m[1]}. {effect}. (Lv. {m[3]})"
+        effect = f"Weakens normal {ELEMENTS[element[1]]}-element attacks" if element else look(SHIELDS, m[2])
+        return f"[Shield] Level {m[3]}, defense {m[1]}. {effect}."
     if m := re.fullmatch("(トラップ|モンスター|属性)『(.+)』のマテリアル", jp):
         kind = {"トラップ": "trap", "モンスター": "monster", "属性": "element"}[m[1]]
         return f"A Material for the {kind} '{look(MATERIALS, m[2])}'."
     if m := re.fullmatch("影響Ｌｖ(.+)のマテリアル", jp):
-        return f"An Influence Lv{unicodedata.normalize('NFKC', m[1])} Material."
+        return f"An Influence Level {unicodedata.normalize('NFKC', m[1])} Material."
     if m := re.fullmatch("(.+)のような形をしたプレート", jp):
         return f"A Plate shaped like {'the ' if m[1][-1] == '星' else ''}{look(T['Plate'], m[1])}."
     return look(HELP, jp)

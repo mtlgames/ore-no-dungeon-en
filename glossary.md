@@ -8,7 +8,8 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 - Romanisation source: official English names where they exist, else an earlier fan patch, else Hepburn without macrons.
   No official English or earlier patch was found for this game.
 - Credits: English.
-- Abbreviations: full names and terms everywhere; prefer engine changes over shortening.
+- Abbreviations: full names and terms everywhere; prefer engine changes over shortening. No "Lv.", no "vs.".
+- Equipment help: "[Weapon] Level 2 sword, attack 20. Strong against Orc types.", "[Shield] Level 2, defense 28. ..."
 
 ## Style rules
 - Punctuation map: 「」 -> "...", 『』 -> '...', 《》 -> [...], ・・・ -> ..., ！？ -> !?, ―― -> --, ※ -> *, ASCII only.

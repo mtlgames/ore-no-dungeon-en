@@ -12,6 +12,8 @@ Updated at the end of every session. Keep it to what the next session needs; his
   (about 3 minutes). A caption edit needs `tools/movie.py ID..`; 8e and 8f replay the opening's lines.
 - **Translation:** 2,628 entries, lint clean; glossary in `glossary.md`, voices in `docs/style-reference.md`, plot in
   `docs/synopsis.md`. Codex reviewed all 17 batches and 8 story chapters; findings are fixed or waived (`docs/polish.md`).
+  The harness's phase 6 review is answered: equipment help is unabbreviated and bracketed, movie 93's captions are
+  shorter, and `tools/translated.py` fails when a reviewed chapter no longer matches the script.
   Edit through a TSV: `tools/wrap.py IN OUT`, then `tools/batches.py fix OUT --since none`. A script edit re-opens its
   story chapter: `batches.py chapters`, `qa_gate.py init`, review, `qa_gate.py verdict`; gate `tools/translated.py`.
 - **Marker gate:** `python -X utf8 tools/marker.py check`; build, tour and byte limits in [marker.md](re/marker.md).

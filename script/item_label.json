@@ -2109,7 +2109,7 @@
   "box": "item_label",
   "status": "done",
   "notes": "",
-  "en": "Influence Lv1{lf}M"
+  "en": "Influence{lf}Level 1 M"
  },
  {
   "id": "0CA2AC",
@@ -2121,7 +2121,7 @@
   "box": "item_label",
   "status": "done",
   "notes": "",
-  "en": "Influence Lv2{lf}M"
+  "en": "Influence{lf}Level 2 M"
  },
  {
   "id": "0CA370",
@@ -2133,7 +2133,7 @@
   "box": "item_label",
   "status": "done",
   "notes": "",
-  "en": "Influence Lv3{lf}M"
+  "en": "Influence{lf}Level 3 M"
  },
  {
   "id": "0CA434",
@@ -2145,7 +2145,7 @@
   "box": "item_label",
   "status": "done",
   "notes": "",
-  "en": "Influence Lv4{lf}M"
+  "en": "Influence{lf}Level 4 M"
  },
  {
   "id": "0CA4F8",
@@ -2157,7 +2157,7 @@
   "box": "item_label",
   "status": "done",
   "notes": "",
-  "en": "Influence Lv5{lf}M"
+  "en": "Influence{lf}Level 5 M"
  },
  {
   "id": "0CA5BC",
@@ -2169,7 +2169,7 @@
   "box": "item_label",
   "status": "done",
   "notes": "",
-  "en": "Influence Lv6{lf}M"
+  "en": "Influence{lf}Level 6 M"
  },
  {
   "id": "0CA680",
@@ -2181,7 +2181,7 @@
   "box": "item_label",
   "status": "done",
   "notes": "",
-  "en": "Influence Lv7{lf}M"
+  "en": "Influence{lf}Level 7 M"
  },
  {
   "id": "0CA744",
@@ -2193,7 +2193,7 @@
   "box": "item_label",
   "status": "done",
   "notes": "",
-  "en": "Influence Lv8{lf}M"
+  "en": "Influence{lf}Level 8 M"
  },
  {
   "id": "0CA808",
@@ -2205,7 +2205,7 @@
   "box": "item_label",
   "status": "done",
   "notes": "",
-  "en": "Influence Lv9{lf}M"
+  "en": "Influence{lf}Level 9 M"
  },
  {
   "id": "0CA8CC",
@@ -2217,7 +2217,7 @@
   "box": "item_label",
   "status": "done",
   "notes": "",
-  "en": "Influence Lv10{lf}M"
+  "en": "Influence{lf}Level 10 M"
  },
  {
   "id": "0CA990",
