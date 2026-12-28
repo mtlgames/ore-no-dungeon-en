@@ -16,4 +16,5 @@ D1-D8 come from the harness prompt's standing answers for one-shot runs (2026-12
 | D6 | 2026-12-27 | Specs and plans | need approval, pre-approved | Pre-approved: go through every checkpoint without asking |
 | D7 | 2026-12-27 | Existing saves, memory cards, savestates | user supplies, none | None provided: build the debug tool |
 | D8 | 2026-12-27 | Review agent | claude, codex, opencode, antigravity | codex (`review_agent.py`, `vqa.py`) |
-| D9 | 2026-12-27 | Publishing | - | Commit and push to main. Never `gh release create`, never change repo visibility: the run ends at a built, verified release zip |
+| D9 | 2026-12-27 | Publishing | - | (replaced by D10) Commit and push to main. Never `gh release create`, never change repo visibility: the run ends at a built, verified release zip |
+| D10 | 2026-12-28 | Publish v1.0, and repo visibility | public, stay private | Publish v1.0 with lowercase name entry and make the repo public, once the release gates pass |

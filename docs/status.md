@@ -2,20 +2,15 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 9. Release 1.0 built and verified locally on 2026-12-28. Unpublished.
-- **After 1.0 (not packaged):** name entry has lowercase letters: page 1 letters and digits, page 2 kana; glyphs draw 4
-  rows taller for the tails (`insert.keyboard`, `engine.py` 0x2D44C, [text.md](re/text.md)). `check.py` passes. Tour cases
-  name_entry, pause and save_load reran and were looked at; a lowercase name saves, loads and shows in dialogue.
-  `build/ore-no-dungeon_en.iso` is this build, so the package, hashes, tour, verdicts and marker disc below are 1.0's.
-  Next: full tour with sheets and verdicts, marker build and tour, then `tools/release.py`.
-- **Package:** `release/Ore_no_Dungeon_EN_v1.0.zip` (12,997,811 bytes) contains the xdelta patch and README.
-  The release command passed, including the PPSSPP smoke test, clean reapplication and patch audit.
-  Reapplying the ZIP's own patch also reproduced the English ISO byte for byte. Publishing is the user's call.
-  The first verified ZIP had SHA-256 `f25868f45b2940118f51d1fb73c3e905148b9e45603d3b1dbdad2305c823866b`.
-  Rerunning the gate updates ZIP timestamps.
-- **Disc:** `build/ore-no-dungeon_en.iso` (146,311,168 bytes), CRC32 `7613030F`,
-  SHA-1 `3da1fb4670b3e86469bf75588ddad1d7547d0143`. Repeat the release gate with
-  `python -X utf8 tools/release.py --version 1.0 --force`. This overwrites the local package.
+- **Phase:** 9. Complete. v1.0 published on 2026-12-28 (GitHub release `v1.0`, public repo, D10).
+- **Name entry:** lowercase letters since the last pre-release build: page 1 letters and digits, page 2 kana; glyphs draw
+  4 rows taller for the tails (`insert.keyboard`, `engine.py` 0x2D44C, [text.md](re/text.md)). The full tour and marker
+  tour reran on this disc; 50 sheets changed and codex passed them. A lowercase name saves, loads and shows in dialogue.
+- **Package:** `release/Ore_no_Dungeon_EN_v1.0.zip` (12,997,908 bytes), SHA-256
+  `4f1ad5030c3fd34c038265bb5a232dc17671bffca95788120b2d9bef2ac2b4f5`: the xdelta patch and README. The release command
+  passed, including the PPSSPP smoke test, clean reapplication and patch audit. Don't rerun it for 1.0: the ZIP changes.
+- **Disc:** `build/ore-no-dungeon_en.iso` (146,311,168 bytes), CRC32 `B6D0BF0B`,
+  SHA-1 `bb2cee3b2e05f3dc35c0ae8d12409942439e35b7`.
 - **Build:** `tools/build.py` = `insert.link` (engine patch, strings, PARAM.SFO) + `gfx.encode` + `pmf.swap`, signed, read
   back. BOOT.BIN on the disc stays the original; the game runs EBOOT.BIN. `tests/test_build.py` checks the write ranges
   and that every pointer reaches its English. Signing is random, so two builds differ; `build/boot_en.elf` doesn't.

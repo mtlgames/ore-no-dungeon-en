@@ -3,8 +3,7 @@
 Unofficial English fan translation of **Ore no Dungeon** (己のダンジョン), developed by Climax Entertainment and
 [released by Sega in 2006](https://www.play-asia.com/en/ore-no-dungeon/13/701l0a) for the PSP.
 
-The patch goes on the [releases page](../../releases) once it is published. This repository holds no game data you can
-play; you need your own dump of the Japanese game. Tested in PPSSPP, not yet on a real PSP. Start from a cold boot, not
+Get the patch from the [releases page](../../releases). This repository holds no game data you can play; you need your own dump of the Japanese game. Tested in PPSSPP, not yet on a real PSP. Start from a cold boot, not
 from a savestate of the Japanese version; normal saves from it load.
 
 **Found a bug?** [Report it](../../issues/new/choose): untranslated text, typos, overflow, crashes. Attaching a savestate

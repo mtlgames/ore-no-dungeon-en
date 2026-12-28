@@ -21,5 +21,5 @@
 0AE756  spaced, every 4B
 0AED9C  spaced, every 4B
 0B1D9C  spaced, every 4B
-168144  spaced, every 8B
-1681B4  spaced, every 8B
+168194  spaced, every 8B; relocation table, moves when the added data grows
+168204  spaced, every 8B; the same
