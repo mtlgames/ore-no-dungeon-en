@@ -47,6 +47,8 @@ Standing non-bugs, `ok`:
 - vertical tabs (BAG, STOCK, STORAGE, PLATES, DROP) in the game's own full-width letters;
 - a two-line text is centred as one block with its lines left-aligned, in the bar, popups and the blue stock label, as in
   the original;
+- centring that is off by up to 3 px (6 px on a sheet): text sits on the engine's 6 px grid;
+- a hairline beside a letter in the savedata warnings (`warnings*`): the emulator's own system font;
 - the name-entry keyboard: its kana pages are the original's; letters and digits are on the page as well.
 
 ## Verdicts

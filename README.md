@@ -3,8 +3,9 @@
 Unofficial English fan translation of **Ore no Dungeon** (己のダンジョン, PSP, developed by Climax Entertainment, published by Sega, 2008): the source text and tools
 that build the patch.
 
-**Work in progress: there is no patch to download yet.** This repository holds no game data you can play; you need your
-own dump of the Japanese game.
+The patch goes on the [releases page](../../releases) once it is published. This repository holds no game data you can
+play; you need your own dump of the Japanese game. Tested in PPSSPP, not yet on a real PSP. Start from a cold boot, not
+from a savestate of the Japanese version; normal saves from it load.
 
 **Found a bug?** [Report it](../../issues/new/choose): untranslated text, typos, overflow, crashes. Attaching a savestate
 helps most.
@@ -13,9 +14,11 @@ helps most.
 
 | Part | Status |
 |---|---|
-| Dialogue / story | Not started |
-| Menus, items, skills, system messages | Not started |
-| Title screen, logos, graphics with text | Not started |
+| Dialogue, quests, lessons | English |
+| Menus, items, monsters, system messages | English |
+| Movies | English captions in place of the Japanese ones |
+| Graphics with text | English, except the title logo, which stays Japanese |
+| Name entry | Letters and digits, beside the original kana pages |
 
 Current progress: [docs/status.md](docs/status.md).
 
@@ -35,7 +38,7 @@ Current progress: [docs/status.md](docs/status.md).
 
 ## Build your own patched ISO
 
-Needs Python 3.12+ and your own dump of the Japanese game (the build script arrives with the identity build).
+Needs Python 3.12+, ffmpeg with libx264, and your own dump of the Japanese game.
 
 ```sh
 git clone https://github.com/mtlgames/ore-no-dungeon-en
@@ -43,6 +46,10 @@ cd ore-no-dungeon-en
 git config core.hooksPath tools/hooks
 # copy your dump to: rom/Ore no Dungeon.iso
 #   (144,736,256 bytes, SHA-1 548edf172e886f6e91c472fe215c25cd3911d394; the build refuses any other dump, see rom.sha1)
+pip install pyeboot numpy pillow opencv-python pytest
+python -X utf8 tools/iso9660.py x "rom/Ore no Dungeon.iso" work/disc
+python -X utf8 tools/pmf.py extract
+python -X utf8 tools/movie.py                          # captions into the movies, a few minutes
 python -X utf8 tools/build.py                          # -> build/ore-no-dungeon_en.iso
 python -X utf8 tools/check.py                          # tests + text lint
 ```
