@@ -69,7 +69,7 @@
   "box": "riddle",
   "status": "done",
   "notes": "",
-  "en": "Silence is a sin. Gather round, everyone!!{e}"
+  "en": "Silence is a sin.{n}Gather round, everyone!!{e}"
  },
  {
   "id": "0DF95C",
@@ -81,7 +81,7 @@
   "box": "riddle",
   "status": "done",
   "notes": "",
-  "en": "The price of the treasure is half your life!{e}"
+  "en": "The price of the treasure{n}is half your life!{e}"
  },
  {
   "id": "0DFA08",
@@ -105,7 +105,7 @@
   "box": "riddle",
   "status": "done",
   "notes": "",
-  "en": "Be brimming with life and gain the treasure.{e}"
+  "en": "Be brimming with life{n}and gain the treasure.{e}"
  },
  {
   "id": "0DFB60",
@@ -189,7 +189,7 @@
   "box": "riddle",
   "status": "done",
   "notes": "",
-  "en": "East-west race now on. Prize for the{n}winner. The starting line is in the west.{e}"
+  "en": "East-west race on now. A prize for the{n}winner. The start is in the west.{e}"
  },
  {
   "id": "0E0014",
@@ -213,7 +213,7 @@
   "box": "riddle",
   "status": "done",
   "notes": "",
-  "en": "North-south race now on. Prize for the{n}winner. The starting line is in the south.{e}"
+  "en": "North-south race on now. A prize for the{n}winner. The start is in the south.{e}"
  },
  {
   "id": "0E016C",
@@ -357,7 +357,7 @@
   "box": "riddle",
   "status": "done",
   "notes": "",
-  "en": "Face to face with the knight of darkness!!{e}"
+  "en": "Face to face with the{n}knight of darkness!!{e}"
  },
  {
   "id": "0E097C",
@@ -417,7 +417,7 @@
   "box": "riddle",
   "status": "done",
   "notes": "",
-  "en": "Defeat the demon who calls himself a star.{e}"
+  "en": "Defeat the demon who{n}calls himself a star.{e}"
  },
  {
   "id": "0E0CD8",
@@ -465,7 +465,7 @@
   "box": "riddle",
   "status": "done",
   "notes": "",
-  "en": "The one to defeat is the watchdog of hell.{e}"
+  "en": "The one to defeat is{n}the watchdog of hell.{e}"
  },
  {
   "id": "0E0F88",
@@ -525,7 +525,7 @@
   "box": "riddle",
   "status": "done",
   "notes": "",
-  "en": "An aged Magician who will not stop fighting.{e}"
+  "en": "An aged Magician who{n}will not stop fighting.{e}"
  },
  {
   "id": "0E12E4",
@@ -549,7 +549,7 @@
   "box": "riddle",
   "status": "done",
   "notes": "",
-  "en": "Defeat the red dragon, and a legend is born.{e}"
+  "en": "Defeat the red dragon,{n}and a legend is born.{e}"
  },
  {
   "id": "0E143C",
@@ -645,7 +645,7 @@
   "box": "riddle",
   "status": "done",
   "notes": "",
-  "en": "Blessed are those who do not care to fight.{e}"
+  "en": "Blessed are those who{n}do not care to fight.{e}"
  },
  {
   "id": "0E199C",

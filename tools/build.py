@@ -16,6 +16,7 @@ import pmf
 ROOT = Path(__file__).resolve().parents[1]
 ISO = ROOT / "rom/Ore no Dungeon.iso"
 OUTPUT = ROOT / "build/ore-no-dungeon_en.iso"
+STRINGS = ROOT / "build/strings.tsv"  # id, address the game reads it from (tools/tour.py, textcover.py)
 PCK = "/PSP_GAME/USRDIR/data.pck"
 MOVIES = ROOT / "work/movies/en"
 
@@ -73,7 +74,9 @@ def archive(pck):
 
 def english(files):
     """Put the English files into files; the plain ELF stays outside, since signing is not reproducible."""
-    elf, _ = insert.link(files, script())
+    elf, index = insert.link(files, script())
+    STRINGS.parent.mkdir(exist_ok=True)
+    STRINGS.write_text("".join(f"{key}\t{at:X}\n" for key, at in index.items()), encoding="utf-8", newline="\n")
     files[PCK] = archive(files[PCK])
     return elf
 

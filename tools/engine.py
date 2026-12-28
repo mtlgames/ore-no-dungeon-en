@@ -169,6 +169,8 @@ def patch(boot):
     emit(0x2DD2C, "move $v0, $zero")
     for pc in [0x2DDA8, 0x2DDEC, 0x2DE2C]:
         emit(pc, "move $a0, $zero")
+    # Status page: the tags start six cells in, less 14px. Six cells are now 36px, not 72: keep the original x of 220.
+    emit(0x45F18, "addiu $a0, $a0, 22")
 
     # q...|...q options: byte stride and lengths. Keep a 24px cursor gutter.
     emit(0x384F0, "addiu $a2, $a2, 4")

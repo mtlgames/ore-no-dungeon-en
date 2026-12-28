@@ -23,11 +23,27 @@ Neither is in the ISO yet: phase 7 inserts them (`gfx.encode`, `pmf.swap`).
 No Japanese: HUD sheet 0x5c42000, SAFE/OUT 0x5c75000, LV medals, shop/town backgrounds, portraits, model textures.
 
 ## Status tags
-The sprite table at BOOT.BIN file offset 0x98572 (36-byte records: w, h, u, v, ...) holds the tags as records 54-62
-(無 逆 ム タ 岩 香 デ ラ 毒) and 78, 80-82 (方 フ 暗 死). The character is the first of the item behind the effect:
-無毒まん, 逆転一撃まん, ムテキンまん, タウリンまん, 岩石まん, 高級香水, デオドラント, ラッキーらっきょう; 毒 is poisoned.
-This is inferred from the item names, not read from code. 方 is taken as the door bell, 暗 as darkness, 死 as death;
-フ is unknown and stays "F". Phase 8: trigger them and correct the words.
+Drawn on the dungeon's status page (Triangle, Status; 0x45b90), read from code and seen in the game (`tour.py run tags`).
+0x11bc0 builds a 12-bit mask from the dungeon object: bits 0-4 of +0x732dc, then seven timers at +0x732c0 (4 bytes each:
+left, full). The table at 0xb82e0 maps bit to sprite of the sheet at 0x98380 (offsets at +0x20, 82 sprites):
+
+| bit | sprite | JP | set by | English |
+|---|---|---|---|---|
+| 0 | 60 | デ | デオドラント, Smell stops rising | NO SML |
+| 1 | 54 | 無 | 無毒まん, no poison | NO PSN |
+| 2 | 81 | 死 | 死神の目玉, monster levels visible | SEE LV |
+| 3 | 56 | ム | ムテキンまん, no damage | NO DMG |
+| 4 | 61 | ラ | ラッキーらっきょう, traps | LUC KY |
+| 5 | 62 | 毒 | poisoned | POI SON |
+| 6 | 79 | フ | フラッシュ, the screen flashes white | FLA SH |
+| 7 | 55 | 逆 | 逆転一撃まん, attack x10 near death | ATK X10 |
+| 8 | 57 | タ | タウリンまん, attack x2 | ATK X2 |
+| 9 | 58 | 岩 | 岩石まん, defense x1.5 | DEF UP |
+| 10 | 80 | 暗 | blinded | BLI ND |
+| 11 | 77 | 方 | 反転, movement reversed | REV |
+
+香 (sprite 59) is not in the table. The tags' x was six text cells in; the engine patch at 0x45f18 keeps it at 220.
+Loading speech: 0x4c-scene object +0x24 = 1 shows it, +0x28 picks the message (1 build, 2 back to town, 3 loading).
 
 ## Movies
 - H.264 Main, full range (yuvj420p), 480x272, 30000/1001 fps, a keyframe every 59 frames, one reference frame. Feeding

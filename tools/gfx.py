@@ -29,18 +29,19 @@ BANNERS = {
     0x5CA4000: ("TRAP!", (250, 225, 225), (170, 120, 125), (200, 16, 40), (4, 0, 196, 52)),
 }
 MENU = [("New Game", 72), ("Continue", 88)]
-# loading-screen speech: x limit of the original strip, y, text
-SPEECH = [(192, 144, "Building the dungeon..."), (192, 160, "Sorry to keep you waiting..."),
+# loading-screen speech: width the game draws (sprite records at BOOT.BIN vaddr 0x995f0-0x997fc), y, text
+SPEECH = [(112, 144, "Making dungeon..."), (160, 160, "Sorry to keep you waiting."),
           (160, 176, "Loading... Time is money,"), (216, 192, "they say, but do waste a bit of it."),
-          (224, 208, "Back to town! Time spent on this game"), (104, 224, "won't come back.")]
-# 16x16 status tags: (x, y) in 0x5C78000, rows of 3x5 letters. The Japanese is the first letter of the item that gives
-# the effect: poison-proof, comeback (attack x10), invincible, taurine (attack x2), rock (defense x1.5), perfume,
-# deodorant (Smell stops rising), lucky leek (traps), poison, direction bell. The last three have no known source.
+          (224, 208, "Back to town! Time spent on this game"), (104, 224, " won't come back.")]
+# 16x16 status tags: (x, y) in 0x5C78000, rows of 3x5 letters. The Japanese is the first letter of the item or attack
+# behind the effect: poison-proof, comeback (attack x10), invincible, taurine (attack x2), rock (defense x1.5), perfume
+# (never shown), deodorant (Smell stops rising), lucky leek (traps), poison, reversed controls, flash, blind, Reaper's
+# Eyeball (monster levels). Read from the status page's code: docs/re/graphics.md.
 TAGS = {(48, 120): "NO PSN", (64, 120): "ATK X10", (80, 120): "NO DMG", (96, 120): "ATK X2", (112, 120): "DEF UP",
-        (128, 120): "PER FUM", (144, 120): "NO SML", (160, 120): "LUC KY", (176, 120): "POI SON", (104, 136): "DIR",
-        (136, 136): "F",(152, 136): "DRK", (168, 136): "DTH"}
-TINY = dict(zip("ACDEFGHIKLMNOPRSTUXY0123", (
-    "25755 34443 65556 74647 74644 34553 55755 72227 55655 44447 57755 75555 75557 65644 65655 34216 72222 55557 55255 55222 "
+        (128, 120): "PER FUM", (144, 120): "NO SML", (160, 120): "LUC KY", (176, 120): "POI SON", (104, 136): "REV",
+        (136, 136): "FLA SH", (152, 136): "BLI ND", (168, 136): "SEE LV"}
+TINY = dict(zip("ABCDEFGHIKLMNOPRSTUVXY0123", (
+    "25755 65656 34443 65556 74647 74644 34553 55755 72227 55655 44447 57755 75555 75557 65644 65655 34216 72222 55557 55522 55255 55222 "
     "75557 26227 71747 71317").split()))
 
 
@@ -88,11 +89,12 @@ def speech(im):
     for width, y, text in SPEECH:
         assert 1 + 6 * len(text) <= width + 1, text
         im.paste(CREAM, (0, y, width, y + 16))
+        top = y + (2 if y == 160 else 4)    # the game draws this strip 2px lower than the one beside it
         for i, c in enumerate(text):
             for row, bits in enumerate(bytes.fromhex(latin.GLYPHS[ord(c) - 32])):
                 for col in range(5):
                     if bits & 16 >> col:
-                        im.putpixel((1 + 6 * i + col, y + 4 + row), (0, 0, 0, 255))
+                        im.putpixel((1 + 6 * i + col, top + row), (0, 0, 0, 255))
 
 
 def tags(im):

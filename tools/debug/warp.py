@@ -30,10 +30,10 @@ SCENES = {
 
 
 class Game:
-    def __init__(self, iso, out):
+    def __init__(self, iso, out, state=None):
         ms = os.path.abspath(os.path.join(out, 'memstick'))
         shutil.rmtree(ms, ignore_errors=True)
-        self.run = psp.Run(psp.find_emu(None), iso, out, memstick=ms)
+        self.run = psp.Run(psp.find_emu(None), iso, out, state, memstick=ms)
         self.run.ws.s.settimeout(600)
         self.f = 0
 
